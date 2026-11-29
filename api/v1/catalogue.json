@@ -4,9 +4,9 @@
   "counts": {
     "by_audience": {
       "b2b": {
-        "none_yet": 75,
+        "none_yet": 76,
         "ok": 158,
-        "partial": 104
+        "partial": 103
       },
       "b2c": {
         "none_yet": 24,
@@ -20,12 +20,12 @@
       }
     },
     "entries": 500,
-    "none_yet": 120,
+    "none_yet": 121,
     "ok": 212,
-    "partial": 168,
-    "support_records": 380
+    "partial": 167,
+    "support_records": 379
   },
-  "dataset_version": "44825db3c02e03e1",
+  "dataset_version": "d63ec2190d9a658f",
   "demand": {
     "status": "available",
     "telemetry": "no_product_dimension"
@@ -207,7 +207,7 @@
         "job_defined": true,
         "licence_review": 1,
         "not_recommended": 0,
-        "outside_launch": 9,
+        "outside_launch": 8,
         "share_alike_only": 0
       },
       "match": [
@@ -3424,7 +3424,7 @@
       "domain": "loom.com",
       "evidence": {
         "awaiting": 0,
-        "corpus_pairings": 3,
+        "corpus_pairings": 4,
         "job_defined": true,
         "licence_review": 0,
         "not_recommended": 0,
@@ -4513,8 +4513,8 @@
         "corpus_pairings": 0,
         "job_defined": true,
         "licence_review": 0,
-        "not_recommended": 1,
-        "outside_launch": 1,
+        "not_recommended": 2,
+        "outside_launch": 0,
         "share_alike_only": 0
       },
       "match": [
@@ -9390,7 +9390,7 @@
         "job_defined": true,
         "licence_review": 0,
         "not_recommended": 1,
-        "outside_launch": 5,
+        "outside_launch": 6,
         "share_alike_only": 0
       },
       "match": [
@@ -11466,8 +11466,8 @@
         "corpus_pairings": 0,
         "job_defined": true,
         "licence_review": 0,
-        "not_recommended": 0,
-        "outside_launch": 1,
+        "not_recommended": 1,
+        "outside_launch": 0,
         "share_alike_only": 0
       },
       "match": [
@@ -16521,8 +16521,8 @@
         "corpus_pairings": 0,
         "job_defined": true,
         "licence_review": 1,
-        "not_recommended": 2,
-        "outside_launch": 0,
+        "not_recommended": 1,
+        "outside_launch": 1,
         "share_alike_only": 0
       },
       "match": [
@@ -16536,9 +16536,10 @@
       "name": "Shogun",
       "path": null,
       "rank": 495,
-      "reason": "2 fully evaluated relationships did not qualify as recommendations; 1 candidate relationships are waiting on a licence decision",
+      "reason": "1 fully evaluated relationships did not qualify as recommendations; 1 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision; 1 candidate relationships are waiting on a licence decision",
       "reasons": [
         "evaluated_not_recommended",
+        "outside_launch_selection",
         "licence_review"
       ],
       "recommended": 0,
@@ -16556,7 +16557,7 @@
         "job_defined": true,
         "licence_review": 0,
         "not_recommended": 0,
-        "outside_launch": 0,
+        "outside_launch": 1,
         "share_alike_only": 0
       },
       "match": [
@@ -16569,15 +16570,15 @@
         }
       ],
       "name": "Stack Overflow for Teams",
-      "path": "saas/stack-overflow-for-teams.json",
+      "path": null,
       "rank": 496,
-      "reason": "1 of the 3 recommendations needed have passed the full evaluation",
+      "reason": "1 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision",
       "reasons": [
-        "fewer_than_minimum"
+        "outside_launch_selection"
       ],
-      "recommended": 1,
+      "recommended": 0,
       "saas_id": "stack-overflow-for-teams",
-      "status": "partial"
+      "status": "none_yet"
     },
     {
       "audience": "b2b",
