@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-11-29T23:57:53Z",
+  "as_of": "2026-11-30T16:10:35Z",
   "attribution": "The Source (github.com/keithdealwis-ui/the-source), by Keith de Alwis",
-  "corpus_version": "de4e0afe78ab6ee0",
+  "corpus_version": "6fa18a55c2c6ac9d",
   "counts": {
-    "archived": 109,
+    "archived": 115,
     "by_lane": {
       "discover": 25042,
       "replace": 485
     },
-    "host_not_found": 147,
+    "host_not_found": 151,
     "identity": {
       "collapsed": 9,
       "collapsed_by_reason": {
@@ -19,10 +19,10 @@
       "forks_of_corpus_projects": 0,
       "mirrors": 58,
       "mirrors_of_corpus_projects": 0,
-      "renamed": 164,
+      "renamed": 167,
       "sibling_groups": 146,
       "sibling_repositories": 313,
-      "with_identity": 541
+      "with_identity": 544
     },
     "licence_classification": {
       "missing": 590,
@@ -55,8 +55,8 @@
     "scope": "rows classified open_core"
   },
   "files": {
-    "live.jsonl": "8a89c5db2410382bbe7b627a4532c8d7b2666aa1a323fa0f1c98683967b28002",
-    "projects.jsonl": "f6f72e1ace582d05275bc29cc85ef02ac4fb5499789018c4efcbd7b158f8919c"
+    "live.jsonl": "442d40be21e6989057ef8774f8fe70767ccf676d7138841653d7918621d05b34",
+    "projects.jsonl": "8f57a7b70a17c9140c46db0cdc0da4e8e03c854a95711635443df4ed3b5674f4"
   },
   "identity": {
     "facts": {
@@ -76,7 +76,7 @@
     "scope": "rows with licence.status == 'issue'"
   },
   "live_observed_as_of": {
-    "newest": "2026-11-29T23:57:53Z",
+    "newest": "2026-11-30T16:10:35Z",
     "oldest": "2026-10-23T09:33:53Z"
   },
   "membership": {
@@ -114,6 +114,27 @@
   },
   "refresh": {
     "cadence": "weekly",
+    "in_progress": {
+      "cursor": "github.com/crazy-max/windowsspyblocker",
+      "done": 5000,
+      "method": "GitHub GraphQL, 50 repositories per request; REST only to follow a rename; GitLab and Codeberg through hosts.py; resumable chunks of 2500 rows inside a 40 min budget per run",
+      "runs": 1,
+      "started_at": "2026-11-30T16:10:35Z",
+      "stats": {
+        "batches": 97,
+        "changed_metadata": 244,
+        "not_found": 42,
+        "not_on_github": 0,
+        "renamed": 7,
+        "requests": 790,
+        "resolved": 4958,
+        "unresolved": 0,
+        "waited_seconds": 576
+      },
+      "stopped": "unresolved: 550 of 25342 repositories unresolved in this pass (2.2%), 550 of 2500 in chunk github.com/crazyykhllc-bit/cyberppt .. github.com/feitangyuan/onetake; not promoted",
+      "total": 25342,
+      "updated_at": "2026-11-30T16:10:35Z"
+    },
     "last": {
       "at": "2026-11-23T15:21:35Z",
       "batches": 501,
