@@ -57,7 +57,7 @@ The catalogue has several levels of evidence. Finding a project is the beginning
 <!-- source-stats:start -->
 | Published coverage | What it means |
 |---|---|
-| **25,333 discovered projects** | The broad discovery corpus: public project records with evidence dates and licensing information or warnings. |
+| **25,342 discovered projects** | The broad discovery corpus: public project records with evidence dates and licensing information or warnings. |
 | **675 projects in the assessed layer** | Projects with the fuller assessment of health and replacement fit where applicable. |
 | **1,277 recommended product–project pairings** | Specific relationships that pass the recommendation rules. One project can replace more than one product. |
 | **379 products with published alternative records** | Product coverage in the read API; the number of alternatives varies. |

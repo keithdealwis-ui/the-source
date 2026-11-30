@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T00:26:36Z",
+  "as_of": "2026-11-29T23:57:53Z",
   "checks": [
     {
       "criterion": 1,
@@ -57,7 +57,7 @@
         "not_a_repository": 8,
         "not_found": 15,
         "saas_not_in_catalogue": 241,
-        "unmaintained": 63
+        "unmaintained": 62
       },
       "ok": true
     },
@@ -209,7 +209,7 @@
       "failures": 0,
       "id": "activity.recommended_within_12_months",
       "kind": "assertion",
-      "observed": 1455,
+      "observed": 1456,
       "ok": true
     },
     {
@@ -219,7 +219,7 @@
       "failures": 0,
       "id": "activity.evidence_is_not_docs_only",
       "kind": "assertion",
-      "observed": 5355,
+      "observed": 5357,
       "ok": true
     },
     {
@@ -249,7 +249,7 @@
       "failures": 0,
       "id": "licence.recommended_have_recognised_licence",
       "kind": "assertion",
-      "observed": 1455,
+      "observed": 1456,
       "ok": true
     },
     {
@@ -305,8 +305,8 @@
       "observed": {
         "oss_projects": {
           "licence_exception": 29,
-          "recommendable": 1455,
-          "rejected": 127
+          "recommendable": 1456,
+          "rejected": 126
         },
         "relationships": {
           "licence_exception": 34,
@@ -334,9 +334,9 @@
       "id": "maintenance.classification_matches_definition",
       "kind": "assertion",
       "observed": {
-        "active": 1366,
-        "maintained": 131,
-        "stale": 92,
+        "active": 1368,
+        "maintained": 130,
+        "stale": 91,
         "unverified": 22
       },
       "ok": true
@@ -368,7 +368,7 @@
       "failures": 0,
       "id": "strategy.every_rejection_is_recorded",
       "kind": "assertion",
-      "observed": 156,
+      "observed": 155,
       "ok": true
     },
     {
@@ -505,14 +505,14 @@
       "kind": "observation",
       "observed": {
         "examples": [
-          "github.com/stirling-tools/stirling-pdf (97662 stars: no_recognised_open_source_licence)",
-          "github.com/opendatalab/mineru (84468 stars: no_recognised_open_source_licence)",
-          "github.com/nomic-ai/gpt4all (77340 stars: stale_no_meaningful_activity_12_months)",
-          "github.com/pi-hole/pi-hole (62272 stars: no_recognised_open_source_licence)",
-          "github.com/pocketbase/pocketbase (61593 stars: archived)"
+          "github.com/stirling-tools/stirling-pdf (97710 stars: no_recognised_open_source_licence)",
+          "github.com/opendatalab/mineru (84500 stars: no_recognised_open_source_licence)",
+          "github.com/nomic-ai/gpt4all (77337 stars: stale_no_meaningful_activity_12_months)",
+          "github.com/pi-hole/pi-hole (62291 stars: no_recognised_open_source_licence)",
+          "github.com/pocketbase/pocketbase (61600 stars: archived)"
         ],
         "launch_projects_under_500_stars": 110,
-        "rejected_with_10k_plus_stars": 36
+        "rejected_with_10k_plus_stars": 35
       }
     },
     {
@@ -523,8 +523,8 @@
       "observed": {
         "entries_read": 3641,
         "oss_candidates": 1611,
-        "oss_recommendable": 1455,
-        "rejections_recorded": 3278,
+        "oss_recommendable": 1456,
+        "rejections_recorded": 3277,
         "relationship_claims_read": 6020,
         "relationships_validated": 2124
       }
