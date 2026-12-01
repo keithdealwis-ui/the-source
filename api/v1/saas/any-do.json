@@ -9,10 +9,10 @@
     ],
     "status": "ok"
   },
-  "dataset_version": "d0a181704baa76ab",
+  "dataset_version": "499fd2b0850a8d3b",
   "last_checked": {
-    "newest": "2026-11-29T23:57:53Z",
-    "oldest": "2026-11-29T23:57:53Z"
+    "newest": "2026-12-01T10:40:10Z",
+    "oldest": "2026-12-01T10:40:10Z"
   },
   "more_available": 0,
   "provenance": {
@@ -34,10 +34,16 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-11-29T23:57:53Z"
+          "validated_as_of": "2026-12-01T10:40:10Z"
         },
         "replacement_fit": {
-          "caps": [],
+          "caps": [
+            {
+              "cap": 80.0,
+              "id": "uncorroborated_pairing",
+              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Any.do as what it replaces"
+            }
+          ],
           "core_gate": "passed",
           "corroboration": {
             "basis": [],
@@ -52,13 +58,14 @@
             "feature_equivalence": 73.3,
             "integrations_extensibility": 50.0,
             "migration_friction": 66.7,
-            "production_commercial_readiness": 60.0
+            "production_commercial_readiness": 80.0
           },
           "evidence_families": [
             "api",
             "data_ownership",
             "demo",
             "import",
+            "multi_user",
             "plugins",
             "quickstart",
             "support"
@@ -73,7 +80,7 @@
         "tag": "v20.2.0"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-11-29T23:57:53Z",
+      "live_checked_at": "2026-12-01T10:40:10Z",
       "maintenance_status": "active",
       "name": "Super Productivity",
       "note": {
@@ -89,16 +96,22 @@
       "project_health": {
         "band": "Exceptional",
         "confidence": 92.1,
-        "score": 95.5,
+        "score": 95.9,
         "trajectory": "Stable"
       },
       "rank": 1,
       "replacement_fit": {
-        "caps": [],
+        "caps": [
+          {
+            "cap": 80.0,
+            "id": "uncorroborated_pairing",
+            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Any.do as what it replaces"
+          }
+        ],
         "confidence": 84.5,
-        "evaluated_at": "2026-11-08T02:18:54Z",
-        "score": 79.2,
-        "score_version": "1.3.0"
+        "evaluated_at": "2026-12-01T10:40:10Z",
+        "score": 80.0,
+        "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/super-productivity/super-productivity",
       "self_hosting": {
@@ -108,7 +121,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 24190
+      "stars": 24244
     },
     {
       "evidence": {
@@ -122,7 +135,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-11-29T23:57:53Z"
+          "validated_as_of": "2026-12-01T10:40:10Z"
         },
         "replacement_fit": {
           "caps": [
@@ -167,7 +180,7 @@
         "tag": "v2.8.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-11-29T23:57:53Z",
+      "live_checked_at": "2026-12-01T10:40:10Z",
       "maintenance_status": "active",
       "name": "Vikunja",
       "note": {
@@ -208,7 +221,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 6208
+      "stars": 6226
     },
     {
       "evidence": {
@@ -222,7 +235,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-11-29T23:57:53Z"
+          "validated_as_of": "2026-12-01T10:40:10Z"
         },
         "replacement_fit": {
           "caps": [
@@ -263,7 +276,7 @@
         "tag": "v3.6.0"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-11-29T23:57:53Z",
+      "live_checked_at": "2026-12-01T10:40:10Z",
       "maintenance_status": "active",
       "name": "taskwarrior",
       "note": {
@@ -304,7 +317,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 6191
+      "stars": 6193
     },
     {
       "evidence": {
@@ -318,7 +331,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-11-29T23:57:53Z"
+          "validated_as_of": "2026-12-01T10:40:10Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -359,7 +372,7 @@
         "tag": "v4.21.0"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-11-29T23:57:53Z",
+      "live_checked_at": "2026-12-01T10:40:10Z",
       "maintenance_status": "active",
       "name": "planify",
       "note": {
@@ -394,7 +407,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 5824
+      "stars": 5829
     },
     {
       "evidence": {
@@ -408,7 +421,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-11-29T23:57:53Z"
+          "validated_as_of": "2026-12-01T10:40:10Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -444,7 +457,7 @@
         "tag": "0.16"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-11-29T23:57:53Z",
+      "live_checked_at": "2026-12-01T10:40:10Z",
       "maintenance_status": "active",
       "name": "topydo",
       "note": {
@@ -482,7 +495,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 947
+      "stars": 948
     }
   ],
   "saas": {
@@ -496,7 +509,8 @@
   "scoring": {
     "methodology": "docs/METHODOLOGY.md",
     "score_version": [
-      "1.3.0"
+      "1.3.0",
+      "1.4.0"
     ]
   },
   "status": "ok"

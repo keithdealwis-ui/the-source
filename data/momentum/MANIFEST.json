@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T23:57:53Z",
+  "as_of": "2026-12-01T10:40:10Z",
   "counts": {
     "measured_any_window": 1614,
     "projects": 1636
@@ -8,41 +8,40 @@
     "1": {
       "acceleration": {
         "labels": {
-          "accelerating": 237,
-          "decelerating": 168,
-          "steady": 1207
+          "accelerating": 279,
+          "decelerating": 170,
+          "steady": 1165
         },
         "measurable_from": "2026-10-04",
         "prior_base": {
-          "base_day": "2026-11-28",
+          "base_day": "2026-11-29",
           "base_gap_days": 0,
           "exact": true,
-          "target_day": "2026-11-28"
+          "target_day": "2026-11-29"
         },
         "projects": {
           "identity_changed": 0,
           "insufficient_history": 0,
-          "measured": 1612,
-          "no_baseline": 1,
-          "not_observed": 1,
+          "measured": 1614,
+          "no_baseline": 0,
+          "not_observed": 0,
           "suppressed": 0
         },
         "status": "measured"
       },
       "base": {
-        "base_day": "2026-11-29",
+        "base_day": "2026-11-30",
         "base_gap_days": 0,
         "exact": true,
-        "target_day": "2026-11-29",
+        "target_day": "2026-11-30",
         "tolerance_days": 0
       },
       "calendar_days_in_window": 2,
       "measurable_from": "2026-10-03",
       "momentum": {
-        "declining": 2,
-        "flat": 1245,
-        "rising": 314,
-        "surging": 53
+        "flat": 1185,
+        "rising": 359,
+        "surging": 70
       },
       "projects": {
         "identity_changed": 0,
@@ -57,36 +56,42 @@
     },
     "30": {
       "acceleration": {
-        "labels": {},
+        "labels": {
+          "accelerating": 95,
+          "decelerating": 72,
+          "steady": 399
+        },
         "measurable_from": "2026-12-01",
         "prior_base": {
-          "reason": "no snapshot on or before 2026-10-01; oldest held is 2026-10-02",
-          "target_day": "2026-10-01"
+          "base_day": "2026-10-02",
+          "base_gap_days": 0,
+          "exact": true,
+          "target_day": "2026-10-02"
         },
         "projects": {
           "identity_changed": 0,
-          "insufficient_history": 1494,
-          "measured": 0,
-          "no_baseline": 0,
+          "insufficient_history": 0,
+          "measured": 566,
+          "no_baseline": 928,
           "not_observed": 0,
           "suppressed": 0
         },
-        "status": "insufficient_history"
+        "status": "measured"
       },
       "base": {
-        "base_day": "2026-10-31",
+        "base_day": "2026-11-01",
         "base_gap_days": 0,
         "exact": true,
-        "target_day": "2026-10-31",
+        "target_day": "2026-11-01",
         "tolerance_days": 3
       },
       "calendar_days_in_window": 31,
       "measurable_from": "2026-11-01",
       "momentum": {
-        "declining": 9,
-        "flat": 837,
-        "rising": 562,
-        "surging": 86
+        "declining": 11,
+        "flat": 836,
+        "rising": 560,
+        "surging": 87
       },
       "projects": {
         "identity_changed": 1,
@@ -102,47 +107,47 @@
     "7": {
       "acceleration": {
         "labels": {
-          "accelerating": 283,
-          "decelerating": 223,
-          "steady": 1089
+          "accelerating": 285,
+          "decelerating": 222,
+          "steady": 1088
         },
         "measurable_from": "2026-10-16",
         "prior_base": {
-          "base_day": "2026-11-16",
+          "base_day": "2026-11-17",
           "base_gap_days": 0,
           "exact": true,
-          "target_day": "2026-11-16"
+          "target_day": "2026-11-17"
         },
         "projects": {
           "identity_changed": 0,
           "insufficient_history": 0,
           "measured": 1595,
-          "no_baseline": 2,
+          "no_baseline": 9,
           "not_observed": 0,
           "suppressed": 0
         },
         "status": "measured"
       },
       "base": {
-        "base_day": "2026-11-23",
+        "base_day": "2026-11-24",
         "base_gap_days": 0,
         "exact": true,
-        "target_day": "2026-11-23",
+        "target_day": "2026-11-24",
         "tolerance_days": 1
       },
       "calendar_days_in_window": 8,
       "measurable_from": "2026-10-09",
       "momentum": {
-        "declining": 14,
-        "flat": 995,
-        "rising": 513,
-        "surging": 75
+        "declining": 12,
+        "flat": 1016,
+        "rising": 498,
+        "surging": 78
       },
       "projects": {
         "identity_changed": 0,
         "insufficient_history": 0,
-        "measured": 1597,
-        "no_baseline": 17,
+        "measured": 1604,
+        "no_baseline": 10,
         "not_observed": 22,
         "suppressed": 0
       },
@@ -165,8 +170,8 @@
         "status": "insufficient_history"
       },
       "base": {
-        "reason": "no snapshot on or before 2026-09-01; oldest held is 2026-10-02",
-        "target_day": "2026-09-01",
+        "reason": "no snapshot on or before 2026-09-02; oldest held is 2026-10-02",
+        "target_day": "2026-09-02",
         "tolerance_days": 7
       },
       "calendar_days_in_window": null,
@@ -185,12 +190,40 @@
     }
   },
   "files": {
-    "live.json": "78f11cc49730a825237de34315007fe56908a8c712a12ccc0a4be69012fbf3ee",
-    "projects.jsonl": "5978c34f732abc4a3366a04b09846c4d2e30e290c3c41446960eb78e9cb6981f"
+    "live.json": "96887a98755e28f7605ff7b14d1aa4fb1fd83fed102e5c35102d90bcfe34f9fa",
+    "projects.jsonl": "3d96e282da0cb80e4c4b7039a2711c0316ab6997dfcb3f2b6b5cb1d7fa61bb2b"
   },
   "history": {
-    "dataset_version": "d0a181704baa76ab",
+    "dataset_version": "499fd2b0850a8d3b",
     "day_sha256": {
+      "2026-10-02": "c84bec1212e708518e23b7660977304ba82ccf02f4300bb7a9637c920af77e42",
+      "2026-10-03": "1fa4fbc66dce0baa18d2137ccdf6d402a3ec0908597a199bcfdd5a3caf3267bb",
+      "2026-10-04": "7d014f220b9ea1de9db075f9ef04e3369a31690da58b4d9f3b084e90f4fbe69d",
+      "2026-10-05": "0e85ed8bcf6246b600c7644bf7a8a96f421501bc8aac3b0675d6a6589a27cf40",
+      "2026-10-06": "732cfe7b8b49f8495d603994d4f22ec243e12c46fab8b0f9fe284e2fe0b430ec",
+      "2026-10-07": "5eacab70e9aba853157d171edd1e8f34472ef5b13cb11a54407715191e459265",
+      "2026-10-08": "34af132680cde4a0b3cd73bbab419fedef6c44d31bf6aff5456a962b86bba895",
+      "2026-10-09": "89e2f50a3c7aa392ede2b92b59da29bb2f02b1203356d5373b87488663dde577",
+      "2026-10-10": "33ceab8f292e959cd92b8f478dd020b83179b0526c52ab07fa76925f0ed54fd2",
+      "2026-10-11": "b1c756c420e09ffa6400e1dfd0ed2f90441146ffbc3349147c9ccbe24fbbb944",
+      "2026-10-12": "9aecf58e145da524d47386b3cb876d9f3fa7c856d68e59d06973107e6b5de275",
+      "2026-10-13": "f4e5a7481f8bef19f2e83ef24737386d0482f217fc471ef32d6aa28e515fb97a",
+      "2026-10-14": "2e115a1a24fdd9b15013cfb47887205e813673e0464ab76932f74256424f9b0f",
+      "2026-10-15": "d2df51c372c62dd3a9ab86ea3642f0db30f9452984e129a209ae063ca50dd9a6",
+      "2026-10-16": "cdfe1b05937b0462573ba5e5a47c16b2bd197261b000fcf97cdf229593e91dbd",
+      "2026-10-17": "f241102c2ab9cf2562f0928580a91fca9615d4520e353059bc719860b64263d0",
+      "2026-10-18": "5b28e6550ae5a251fa4e5903a1657e916fd8eeacaaecc630563a13ff83bddac7",
+      "2026-10-19": "20e56df6a9b2bd7a12a80e60771c8f6d9b2a633b66528b743934c94ab5e41984",
+      "2026-10-20": "15f6956e150420f08ac7c632a32645730a115ea7ab0b095c0d59318d4efe6fe3",
+      "2026-10-21": "a98c75f470abed527f178c980e762f10b1c3aa9aa589aab2836c126634270ce4",
+      "2026-10-22": "22bb73a44279d1f889258122b3f6633ed347ce987229a799d7ea6c2e139f3caa",
+      "2026-10-23": "1bcdbbceb341a768c2fd00b9934141c42c23a5db0a317e7e601c6c2d620b3723",
+      "2026-10-24": "f5d3e398f23d4f8120abfc342159d406c5d5c99737c863710a911fe01746ba91",
+      "2026-10-25": "e1d6faf2c8a02c59964eb0783b49d604c6fb4dedb936afc7967c82f559414fd2",
+      "2026-10-26": "97ae9ec90a20a29992eca75469ecfcacfa205f8d7779402fdd0e8a58eb5ab8fb",
+      "2026-10-27": "1db3ae565f329cf9b57354efc2b1267ae3afe5b77289284051bc00422e5b2978",
+      "2026-10-28": "be386fef2eda3a0dc607d6815a7c88e0244fd1311fe129d4828ef6b831ab27bd",
+      "2026-10-29": "4bd5dc32dd7f335666d7239beb69a9be68065c411e93cf4b21ad3ca48b7f289c",
       "2026-10-30": "a8e58b8ac5dcc85d7d9c454d988706e7e3c363a05cca7c9243ca5c1c38b91f99",
       "2026-10-31": "a9389f77ab3d5df86d2201121ec793d3a700310376d7aa8e70836916b87c2c29",
       "2026-11-01": "9026e04413c05ef9730504a028e9d2da28e79182694460d288f366aa08f07bb4",
@@ -222,10 +255,39 @@
       "2026-11-27": "433504f42d598dfba011e8b9b44a4441222b88d15fe2e63d84f739b62448f4f1",
       "2026-11-28": "9510ef190c77fe1afe860424959ebd9ec05e389e48c865af8344c874b36ce356",
       "2026-11-29": "bc0c335048d21b808d6d7f9a77e90aca61f2829bbe161ec709994362c0e2cdcc",
-      "2026-11-30": "6ddc715343bc4c449e3b8855b780e3613dd1f615abcd6b62edeae17c8b5c9fe6"
+      "2026-11-30": "6ddc715343bc4c449e3b8855b780e3613dd1f615abcd6b62edeae17c8b5c9fe6",
+      "2026-12-01": "ab41fc8c585d86db32cd34c46e116fad18720d28afbf621045ebc269455e6fff"
     },
-    "days_held": 60,
+    "days_held": 61,
     "days_read": [
+      "2026-10-02",
+      "2026-10-03",
+      "2026-10-04",
+      "2026-10-05",
+      "2026-10-06",
+      "2026-10-07",
+      "2026-10-08",
+      "2026-10-09",
+      "2026-10-10",
+      "2026-10-11",
+      "2026-10-12",
+      "2026-10-13",
+      "2026-10-14",
+      "2026-10-15",
+      "2026-10-16",
+      "2026-10-17",
+      "2026-10-18",
+      "2026-10-19",
+      "2026-10-20",
+      "2026-10-21",
+      "2026-10-22",
+      "2026-10-23",
+      "2026-10-24",
+      "2026-10-25",
+      "2026-10-26",
+      "2026-10-27",
+      "2026-10-28",
+      "2026-10-29",
       "2026-10-30",
       "2026-10-31",
       "2026-11-01",
@@ -257,11 +319,12 @@
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
-    "newest": "2026-11-30",
+    "newest": "2026-12-01",
     "oldest": "2026-10-02",
-    "run_id": "2026-11-30-schedule-a1"
+    "run_id": "2026-12-01-schedule-a1"
   },
   "methodology": {
     "doc": "docs/MOMENTUM.md",
@@ -269,14 +332,14 @@
     "parameters_sha256": "01af1682dfe9465e76bead08cab61e44e88e95f3301671879d98082dd94a8e65",
     "version": "1.1.0"
   },
-  "on": "2026-11-30",
+  "on": "2026-12-01",
   "sanity": {
     "live": {
-      "as_of": "2026-11-29T23:57:53Z",
-      "endpoint_as_of": "2026-11-29T23:57:53Z",
+      "as_of": "2026-12-01T10:40:10Z",
+      "endpoint_as_of": "2026-12-01T10:40:10Z",
       "lag_hours": 0.0,
       "max_lag_hours": 6,
-      "sha256": "3d7e2ebba7a3e254bb0c8c56a971efe6a34a530ada0c9da0e91562ac604f43f2",
+      "sha256": "b89a0d378d0794b930b19eb6c40a84c0e6a2d9a0b76f3c5e9b2ce495d4b488b6",
       "status": "compared"
     },
     "parameters": {

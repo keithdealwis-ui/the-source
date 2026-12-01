@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T23:57:53Z",
+  "as_of": "2026-12-01T10:40:10Z",
   "checks": [
     {
       "criterion": 1,
@@ -52,7 +52,7 @@
         "archived": 20,
         "host_unverifiable": 7,
         "identity_unverified": 7,
-        "licence_not_open": 44,
+        "licence_not_open": 43,
         "not_a_replacement": 2873,
         "not_a_repository": 8,
         "not_found": 15,
@@ -209,7 +209,7 @@
       "failures": 0,
       "id": "activity.recommended_within_12_months",
       "kind": "assertion",
-      "observed": 1456,
+      "observed": 1457,
       "ok": true
     },
     {
@@ -219,7 +219,7 @@
       "failures": 0,
       "id": "activity.evidence_is_not_docs_only",
       "kind": "assertion",
-      "observed": 5357,
+      "observed": 5362,
       "ok": true
     },
     {
@@ -249,7 +249,7 @@
       "failures": 0,
       "id": "licence.recommended_have_recognised_licence",
       "kind": "assertion",
-      "observed": 1456,
+      "observed": 1457,
       "ok": true
     },
     {
@@ -259,7 +259,7 @@
       "failures": 0,
       "id": "licence_lane.every_licence_issue_is_described",
       "kind": "assertion",
-      "observed": 125,
+      "observed": 124,
       "ok": true
     },
     {
@@ -269,7 +269,7 @@
       "failures": 0,
       "id": "licence_lane.retained_not_discarded",
       "kind": "assertion",
-      "observed": 29,
+      "observed": 28,
       "ok": true
     },
     {
@@ -280,8 +280,8 @@
       "id": "licence_lane.never_recommended",
       "kind": "assertion",
       "observed": {
-        "projects": 29,
-        "relationships": 34
+        "projects": 28,
+        "relationships": 33
       },
       "ok": true
     },
@@ -304,13 +304,13 @@
       "kind": "assertion",
       "observed": {
         "oss_projects": {
-          "licence_exception": 29,
-          "recommendable": 1456,
+          "licence_exception": 28,
+          "recommendable": 1457,
           "rejected": 126
         },
         "relationships": {
-          "licence_exception": 34,
-          "recommendable": 2124,
+          "licence_exception": 33,
+          "recommendable": 2125,
           "rejected": 3042
         }
       },
@@ -334,8 +334,8 @@
       "id": "maintenance.classification_matches_definition",
       "kind": "assertion",
       "observed": {
-        "active": 1368,
-        "maintained": 130,
+        "active": 1365,
+        "maintained": 133,
         "stale": 91,
         "unverified": 22
       },
@@ -368,7 +368,7 @@
       "failures": 0,
       "id": "strategy.every_rejection_is_recorded",
       "kind": "assertion",
-      "observed": 155,
+      "observed": 154,
       "ok": true
     },
     {
@@ -505,14 +505,14 @@
       "kind": "observation",
       "observed": {
         "examples": [
-          "github.com/stirling-tools/stirling-pdf (97710 stars: no_recognised_open_source_licence)",
-          "github.com/opendatalab/mineru (84500 stars: no_recognised_open_source_licence)",
-          "github.com/nomic-ai/gpt4all (77337 stars: stale_no_meaningful_activity_12_months)",
-          "github.com/pi-hole/pi-hole (62291 stars: no_recognised_open_source_licence)",
-          "github.com/pocketbase/pocketbase (61600 stars: archived)"
+          "github.com/stirling-tools/stirling-pdf (97836 stars: no_recognised_open_source_licence)",
+          "github.com/opendatalab/mineru (84580 stars: no_recognised_open_source_licence)",
+          "github.com/nomic-ai/gpt4all (77335 stars: stale_no_meaningful_activity_12_months)",
+          "github.com/pi-hole/pi-hole (62314 stars: no_recognised_open_source_licence)",
+          "github.com/pocketbase/pocketbase (61612 stars: archived)"
         ],
         "launch_projects_under_500_stars": 110,
-        "rejected_with_10k_plus_stars": 35
+        "rejected_with_10k_plus_stars": 36
       }
     },
     {
@@ -523,10 +523,10 @@
       "observed": {
         "entries_read": 3641,
         "oss_candidates": 1611,
-        "oss_recommendable": 1456,
-        "rejections_recorded": 3277,
+        "oss_recommendable": 1457,
+        "rejections_recorded": 3276,
         "relationship_claims_read": 6020,
-        "relationships_validated": 2124
+        "relationships_validated": 2125
       }
     }
   ],

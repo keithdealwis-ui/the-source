@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T23:57:53Z",
+  "as_of": "2026-12-01T10:40:10Z",
   "field_origin": {
     "derived": "computed by The Source from live fields and config/policy.yaml",
     "imported": "copied from an upstream list at harvest; never refreshed; each value names its source",
@@ -123,13 +123,13 @@
   },
   "lanes": {
     "oss_projects": {
-      "licence_exception": 29,
-      "recommendable": 1456,
+      "licence_exception": 28,
+      "recommendable": 1457,
       "rejected": 126
     },
     "relationships": {
-      "licence_exception": 34,
-      "recommendable": 2124,
+      "licence_exception": 33,
+      "recommendable": 2125,
       "rejected": 3042
     }
   },
@@ -423,8 +423,8 @@
     "oss_projects": 675,
     "preserve_served": {
       "kept": 381,
-      "not_kept": 0,
-      "served_before": 381
+      "not_kept": 1,
+      "served_before": 382
     },
     "relationships": 1631,
     "relationships_corroborated_by_2plus_sources": 218,
@@ -448,7 +448,7 @@
   },
   "licence_exception_lane": {
     "by_issue_category": {
-      "missing": 7,
+      "missing": 6,
       "open_core": 9,
       "restricted": 5,
       "source_available": 4,
@@ -457,16 +457,16 @@
     },
     "named_exceptions_approved": 77,
     "note": "retained and flagged; recommendation_eligible is false for every record; none is in the launch set or in any export; retention establishes no reuse rights",
-    "oss_projects": 29,
+    "oss_projects": 28,
     "oss_with_licence_issue_also_rejected_for_other_reasons": 20,
-    "relationships_flagged": 34,
+    "relationships_flagged": 33,
     "retained_under": {
       "decided_at": "2026-09-27",
       "decided_by": "keith",
       "decision_ref": "Linear KEI-805 comment 258b38dd-a288-4b6e-bbe6-9fae7220d4fd",
       "scope": "schema inclusion and flagged retention only; not recommendation, publication or redistribution"
     },
-    "saas_products_touched": 32
+    "saas_products_touched": 31
   },
   "publication_status": "public",
   "reconciled": {
@@ -481,7 +481,7 @@
       "archived": 20,
       "host_unverifiable": 7,
       "identity_unverified": 7,
-      "licence_not_open": 44,
+      "licence_not_open": 43,
       "not_a_replacement": 2873,
       "not_a_repository": 8,
       "not_found": 15,
@@ -493,7 +493,7 @@
       "eligibility:archived;no_recognised_open_source_licence;stale_no_meaningful_activity_12_months": 2,
       "eligibility:archived;stale_no_meaningful_activity_12_months": 11,
       "eligibility:host_not_independently_verifiable": 7,
-      "eligibility:no_recognised_open_source_licence": 29,
+      "eligibility:no_recognised_open_source_licence": 28,
       "eligibility:no_recognised_open_source_licence;repository_identity_changed_since_listed": 1,
       "eligibility:no_recognised_open_source_licence;stale_no_meaningful_activity_12_months": 15,
       "eligibility:no_recognised_open_source_licence;stale_no_meaningful_activity_12_months;repository_identity_changed_since_listed": 1,
@@ -2376,7 +2376,7 @@
       "plausibility_review:workbench front end for third-party image model APIs": 1,
       "plausibility_review:workflow engine programmed in code; not a no-code automation product": 1
     },
-    "total": 3277
+    "total": 3276
   },
   "review_queue": {
     "open": 7,
@@ -2386,16 +2386,16 @@
   "schema_version": "1.0.0",
   "verified": {
     "maintenance_status": {
-      "active": 1368,
-      "maintained": 130,
+      "active": 1365,
+      "maintained": 133,
       "stale": 91,
       "unverified": 22
     },
-    "oss_recommendable": 1456,
-    "oss_rejected": 155,
-    "relationships_flagged_licence_exception": 34,
+    "oss_recommendable": 1457,
+    "oss_rejected": 154,
+    "relationships_flagged_licence_exception": 33,
     "relationships_rejected": 3042,
-    "relationships_validated": 2124,
+    "relationships_validated": 2125,
     "saas_with_validated_alternatives": 499
   }
 }
