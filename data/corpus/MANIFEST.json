@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-01T10:40:10Z",
+  "as_of": "2026-12-01T23:09:38Z",
   "attribution": "The Source (github.com/keithdealwis-ui/the-source), by Keith de Alwis",
-  "corpus_version": "be947c545666412a",
+  "corpus_version": "fb1ef18e64e21adc",
   "counts": {
-    "archived": 115,
+    "archived": 132,
     "by_lane": {
       "discover": 25054,
       "replace": 485
     },
-    "host_not_found": 151,
+    "host_not_found": 181,
     "identity": {
       "collapsed": 9,
       "collapsed_by_reason": {
@@ -19,10 +19,10 @@
       "forks_of_corpus_projects": 0,
       "mirrors": 58,
       "mirrors_of_corpus_projects": 0,
-      "renamed": 167,
+      "renamed": 180,
       "sibling_groups": 146,
       "sibling_repositories": 313,
-      "with_identity": 544
+      "with_identity": 557
     },
     "licence_classification": {
       "missing": 590,
@@ -40,7 +40,7 @@
     "licence_issue": 4285,
     "maintainer_seeded": 68,
     "projects": 25354,
-    "with_description": 24890
+    "with_description": 24889
   },
   "edition_check": {
     "generated_exceptions": "config/licence_exceptions.generated.yaml",
@@ -55,8 +55,8 @@
     "scope": "rows classified open_core"
   },
   "files": {
-    "live.jsonl": "696f938ffe9698db4b9a85964d123cff9dc7c12f39c685fe723990fa264ac2d5",
-    "projects.jsonl": "ac796ecf5766b08c159b97fe007a41d67d182d5d0e06ac489666cb1dec5748b1"
+    "live.jsonl": "6aebc870d21be61d12b9b244252afb6aef13a0bef66e17a06b4d7a69b5bad756",
+    "projects.jsonl": "73ff79f7f4f44ea4017a8e6465bacff180208f2b8c01bc6c660be63043936673"
   },
   "identity": {
     "facts": {
@@ -76,7 +76,7 @@
     "scope": "rows with licence.status == 'issue'"
   },
   "live_observed_as_of": {
-    "newest": "2026-12-01T10:40:10Z",
+    "newest": "2026-12-01T23:09:38Z",
     "oldest": "2026-10-23T09:33:53Z"
   },
   "membership": {
@@ -114,41 +114,20 @@
   },
   "refresh": {
     "cadence": "weekly",
-    "in_progress": {
-      "cursor": "github.com/crazy-max/windowsspyblocker",
-      "done": 5000,
-      "method": "GitHub GraphQL, 50 repositories per request; REST only to follow a rename; GitLab and Codeberg through hosts.py; resumable chunks of 2500 rows inside a 40 min budget per run",
-      "runs": 1,
-      "started_at": "2026-11-30T16:10:35Z",
-      "stats": {
-        "batches": 97,
-        "changed_metadata": 244,
-        "not_found": 42,
-        "not_on_github": 0,
-        "renamed": 7,
-        "requests": 790,
-        "resolved": 4958,
-        "unresolved": 0,
-        "waited_seconds": 576
-      },
-      "stopped": "unresolved: 550 of 25342 repositories unresolved in this pass (2.2%), 550 of 2500 in chunk github.com/crazyykhllc-bit/cyberppt .. github.com/feitangyuan/onetake; not promoted",
-      "total": 25342,
-      "updated_at": "2026-11-30T16:10:35Z"
-    },
     "last": {
-      "at": "2026-11-23T15:21:35Z",
-      "batches": 501,
-      "changed_metadata": 864,
-      "completed_at": "2026-11-23T15:21:35Z",
+      "at": "2026-11-30T16:10:35Z",
+      "batches": 502,
+      "changed_metadata": 1259,
+      "completed_at": "2026-12-01T23:09:38Z",
       "method": "GitHub GraphQL, 50 repositories per request; REST only to follow a rename; GitLab and Codeberg through hosts.py; resumable chunks of 2500 rows inside a 40 min budget per run",
-      "not_found": 147,
+      "not_found": 181,
       "not_on_github": 0,
-      "renamed": 30,
-      "requests": 1546,
-      "resolved": 25004,
-      "runs": 1,
-      "unresolved": 127,
-      "waited_seconds": 2214
+      "renamed": 34,
+      "requests": 1530,
+      "resolved": 25092,
+      "runs": 2,
+      "unresolved": 77,
+      "waited_seconds": 648
     },
     "stale_after_days": 10
   },
