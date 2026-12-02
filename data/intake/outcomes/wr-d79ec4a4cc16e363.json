@@ -1,0 +1,139 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-02T17:26:05Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "kanbn/subscriber.dev",
+      "created_at": "2025-12-19T20:16:48Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-02T17:26:05Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1119767736,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU Affero General Public License v3.0",
+      "licence_spdx": "AGPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 249,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 10,
+        "releases_seen": 1,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-01T13:46:02Z",
+      "stars": 8
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-01T13:46:00Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Marketing automation",
+        "excerpt": "the open source customer.io alternative.",
+        "field": "description",
+        "matched": "customer.io alternative",
+        "saas_id": "customer-io",
+        "saas_name": "Customer.io"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 0
+    }
+  },
+  "note": "waiting-room batch wr-20261201; 1 observation(s)",
+  "oss_id": "github.com/kanbn/subscriber.dev",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced",
+    "hinted SaaS 'customerio' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/kanbn/subscriber.dev",
+  "request_id": "wr-d79ec4a4cc16e363",
+  "saas_hint": "customerio",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 90.0,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-02T17:26:05Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/kanbn/subscriber.dev",
+      "score": 72.9,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "failed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": false,
+        "dimensions": {
+          "core_use_case_coverage": 50.0,
+          "deployment_ownership": 87.5,
+          "ease_of_adoption": 63.4,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 50.0,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 66.7
+        },
+        "evaluated_at": "2026-12-02T17:26:05Z",
+        "evidence_families": [
+          "api",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host"
+        ],
+        "oss_id": "github.com/kanbn/subscriber.dev",
+        "publish": false,
+        "refusal_reasons": [
+          "core use case not evidenced (core gate failed)"
+        ],
+        "saas_id": "customer-io",
+        "score": 45.0,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 67.9
+      }
+    ]
+  },
+  "submitted_at": "2026-12-01T16:29:55Z",
+  "submitted_by": "waiting-room:grokbot"
+}
