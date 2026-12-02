@@ -25,7 +25,7 @@
     "partial": 167,
     "support_records": 379
   },
-  "dataset_version": "499fd2b0850a8d3b",
+  "dataset_version": "6ccd4c88e2accdc5",
   "demand": {
     "status": "available",
     "telemetry": "no_product_dimension"
@@ -11466,7 +11466,7 @@
         "corpus_pairings": 0,
         "job_defined": true,
         "licence_review": 0,
-        "not_recommended": 1,
+        "not_recommended": 2,
         "outside_launch": 0,
         "share_alike_only": 0
       },
@@ -16521,8 +16521,8 @@
         "corpus_pairings": 0,
         "job_defined": true,
         "licence_review": 1,
-        "not_recommended": 1,
-        "outside_launch": 1,
+        "not_recommended": 2,
+        "outside_launch": 0,
         "share_alike_only": 0
       },
       "match": [
@@ -16536,10 +16536,9 @@
       "name": "Shogun",
       "path": null,
       "rank": 495,
-      "reason": "1 fully evaluated relationships did not qualify as recommendations; 1 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision; 1 candidate relationships are waiting on a licence decision",
+      "reason": "2 fully evaluated relationships did not qualify as recommendations; 1 candidate relationships are waiting on a licence decision",
       "reasons": [
         "evaluated_not_recommended",
-        "outside_launch_selection",
         "licence_review"
       ],
       "recommended": 0,
