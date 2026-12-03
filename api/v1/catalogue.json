@@ -4,9 +4,9 @@
   "counts": {
     "by_audience": {
       "b2b": {
-        "none_yet": 76,
+        "none_yet": 75,
         "ok": 158,
-        "partial": 103
+        "partial": 104
       },
       "b2c": {
         "none_yet": 24,
@@ -20,12 +20,12 @@
       }
     },
     "entries": 500,
-    "none_yet": 121,
+    "none_yet": 120,
     "ok": 212,
-    "partial": 167,
-    "support_records": 379
+    "partial": 168,
+    "support_records": 380
   },
-  "dataset_version": "6ccd4c88e2accdc5",
+  "dataset_version": "daa73ea34fc7ed62",
   "demand": {
     "status": "available",
     "telemetry": "no_product_dimension"
@@ -393,7 +393,7 @@
         "job_defined": true,
         "licence_review": 0,
         "not_recommended": 0,
-        "outside_launch": 6,
+        "outside_launch": 5,
         "share_alike_only": 0
       },
       "match": [
@@ -11231,12 +11231,12 @@
       "name": "Runway",
       "path": "saas/runway.json",
       "rank": 336,
-      "reason": "2 of the 3 recommendations needed have passed the full evaluation; 1 candidate relationships are waiting on a licence decision",
+      "reason": "1 of the 3 recommendations needed have passed the full evaluation; 1 candidate relationships are waiting on a licence decision",
       "reasons": [
         "fewer_than_minimum",
         "licence_review"
       ],
-      "recommended": 2,
+      "recommended": 1,
       "saas_id": "runway",
       "status": "partial"
     },
@@ -13303,7 +13303,7 @@
         "job_defined": true,
         "licence_review": 0,
         "not_recommended": 1,
-        "outside_launch": 1,
+        "outside_launch": 2,
         "share_alike_only": 0
       },
       "match": [
@@ -13317,7 +13317,7 @@
       "name": "Customer.io",
       "path": null,
       "rank": 398,
-      "reason": "1 fully evaluated relationships did not qualify as recommendations; 1 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision",
+      "reason": "1 fully evaluated relationships did not qualify as recommendations; 2 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision",
       "reasons": [
         "evaluated_not_recommended",
         "outside_launch_selection"
@@ -16556,7 +16556,7 @@
         "job_defined": true,
         "licence_review": 0,
         "not_recommended": 0,
-        "outside_launch": 1,
+        "outside_launch": 0,
         "share_alike_only": 0
       },
       "match": [
@@ -16569,15 +16569,15 @@
         }
       ],
       "name": "Stack Overflow for Teams",
-      "path": null,
+      "path": "saas/stack-overflow-for-teams.json",
       "rank": 496,
-      "reason": "1 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision",
+      "reason": "1 of the 3 recommendations needed have passed the full evaluation",
       "reasons": [
-        "outside_launch_selection"
+        "fewer_than_minimum"
       ],
-      "recommended": 0,
+      "recommended": 1,
       "saas_id": "stack-overflow-for-teams",
-      "status": "none_yet"
+      "status": "partial"
     },
     {
       "audience": "b2b",
