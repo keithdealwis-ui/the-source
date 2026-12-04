@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T11:17:14Z",
+  "as_of": "2026-12-04T07:45:54Z",
   "field_origin": {
     "derived": "computed by The Source from live fields and config/policy.yaml",
     "imported": "copied from an upstream list at harvest; never refreshed; each value names its source",
@@ -9,12 +9,12 @@
     "by_source": {
       "altstack": {
         "decision": "allow_with_conditions",
-        "entries": 74,
-        "entries_with_saas_claim": 74,
+        "entries": 77,
+        "entries_with_saas_claim": 77,
         "harvested": true,
         "licence_file_sha256": "c76f488fd52bf3c9bac423df8456156f997835d1bc012f4786d07c1208aad409",
-        "pinned_commit": "588139d853f9eab183368cfa2eaa8d6c1640fc74",
-        "relationship_claims": 81,
+        "pinned_commit": "d0a17b81988f2ebd3f05369d51f76e27417d07e9",
+        "relationship_claims": 87,
         "unparseable_files": 0
       },
       "awesome-selfhosted": {
@@ -23,7 +23,7 @@
         "entries_with_saas_claim": 93,
         "harvested": true,
         "licence_file_sha256": "34d1847bcb6c290b476a37bbb1aaab22e83af45f3af6ee20624d66c183249957",
-        "pinned_commit": "2fa28f05f8ff51c6945c333b95bca85b5135b549",
+        "pinned_commit": "6dd3465291ec27d6463e5668ef6a3e0277d08275",
         "relationship_claims": 148,
         "unparseable_files": 0
       },
@@ -118,8 +118,8 @@
         "unparseable_files": 0
       }
     },
-    "entries_read": 3643,
-    "relationship_claims_read": 6022
+    "entries_read": 3646,
+    "relationship_claims_read": 6028
   },
   "lanes": {
     "oss_projects": {
@@ -129,7 +129,7 @@
     },
     "relationships": {
       "licence_exception": 33,
-      "recommendable": 2125,
+      "recommendable": 2126,
       "rejected": 3044
     }
   },
@@ -419,12 +419,12 @@
       "zuora"
     ],
     "catalogue_served_relationships": 1250,
-    "oss_distinct_products": 675,
-    "oss_projects": 676,
+    "oss_distinct_products": 676,
+    "oss_projects": 677,
     "preserve_served": {
       "kept": 383,
-      "not_kept": 1,
-      "served_before": 384
+      "not_kept": 0,
+      "served_before": 383
     },
     "relationships": 1633,
     "relationships_corroborated_by_2plus_sources": 218,
@@ -473,7 +473,7 @@
   "reconciled": {
     "oss_candidates": 1613,
     "oss_candidates_before_identity_merge": 1638,
-    "relationship_candidates": 5202,
+    "relationship_candidates": 5203,
     "renamed_or_duplicate_repositories_merged": 25,
     "saas_products_named": 571
   },
@@ -486,7 +486,7 @@
       "not_a_replacement": 2873,
       "not_a_repository": 8,
       "not_found": 15,
-      "saas_not_in_catalogue": 241,
+      "saas_not_in_catalogue": 243,
       "unmaintained": 63
     },
     "by_reason": {
@@ -502,7 +502,7 @@
       "eligibility:repository_not_found": 15,
       "eligibility:stale_no_meaningful_activity_12_months": 63,
       "normalise:repo_url_not_a_repository": 8,
-      "normalise:saas_not_in_catalogue": 241,
+      "normalise:saas_not_in_catalogue": 243,
       "plausibility_review:.NET API docs static site generator; not an interactive API developer hub like ReadMe": 1,
       "plausibility_review:.NET API documentation generator; not a documentation platform": 1,
       "plausibility_review:.NET API gateway library; not API design platform": 1,
@@ -2376,7 +2376,7 @@
       "plausibility_review:workbench front end for third-party image model APIs": 1,
       "plausibility_review:workflow engine programmed in code; not a no-code automation product": 1
     },
-    "total": 3279
+    "total": 3281
   },
   "review_queue": {
     "open": 7,
@@ -2395,7 +2395,7 @@
     "oss_rejected": 157,
     "relationships_flagged_licence_exception": 33,
     "relationships_rejected": 3044,
-    "relationships_validated": 2125,
+    "relationships_validated": 2126,
     "saas_with_validated_alternatives": 499
   }
 }
