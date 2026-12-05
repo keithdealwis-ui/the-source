@@ -4,9 +4,9 @@
   "counts": {
     "by_audience": {
       "b2b": {
-        "none_yet": 75,
+        "none_yet": 74,
         "ok": 158,
-        "partial": 104
+        "partial": 105
       },
       "b2c": {
         "none_yet": 24,
@@ -20,12 +20,12 @@
       }
     },
     "entries": 500,
-    "none_yet": 120,
+    "none_yet": 119,
     "ok": 212,
-    "partial": 168,
-    "support_records": 380
+    "partial": 169,
+    "support_records": 381
   },
-  "dataset_version": "ea4d7398fd08e896",
+  "dataset_version": "5efed0810167e09b",
   "demand": {
     "status": "available",
     "telemetry": "no_product_dimension"
@@ -885,11 +885,11 @@
       "name": "Zapier",
       "path": "saas/zapier.json",
       "rank": 25,
-      "reason": "6 recommendations passed the full evaluation",
+      "reason": "5 recommendations passed the full evaluation",
       "reasons": [
         "full_evaluation"
       ],
-      "recommended": 6,
+      "recommended": 5,
       "saas_id": "zapier",
       "status": "ok"
     },
@@ -16623,7 +16623,7 @@
         "job_defined": true,
         "licence_review": 0,
         "not_recommended": 0,
-        "outside_launch": 1,
+        "outside_launch": 0,
         "share_alike_only": 0
       },
       "match": [
@@ -16636,15 +16636,15 @@
         }
       ],
       "name": "SonarQube Cloud",
-      "path": null,
+      "path": "saas/sonarqube-cloud.json",
       "rank": 498,
-      "reason": "1 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision",
+      "reason": "1 of the 3 recommendations needed have passed the full evaluation",
       "reasons": [
-        "outside_launch_selection"
+        "fewer_than_minimum"
       ],
-      "recommended": 0,
+      "recommended": 1,
       "saas_id": "sonarqube-cloud",
-      "status": "none_yet"
+      "status": "partial"
     },
     {
       "audience": "b2b",

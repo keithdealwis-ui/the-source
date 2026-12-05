@@ -3,24 +3,25 @@
   "catalogue": {
     "audience": "b2b",
     "rank": 25,
-    "reason": "6 recommendations passed the full evaluation",
+    "reason": "5 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "ea4d7398fd08e896",
+  "dataset_version": "5efed0810167e09b",
   "last_checked": {
-    "newest": "2026-12-04T07:45:54Z",
-    "oldest": "2026-12-04T07:45:54Z"
+    "newest": "2026-12-04T23:47:38Z",
+    "oldest": "2026-12-04T23:47:38Z"
   },
-  "more_available": 1,
+  "more_available": 0,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
       "altstack",
       "btwso",
       "diegoleme",
+      "job_match",
       "opensaasdirectory",
       "runacapital",
       "solvohq"
@@ -44,7 +45,7 @@
               "source_id": "diegoleme"
             }
           ],
-          "validated_as_of": "2026-12-04T07:45:54Z"
+          "validated_as_of": "2026-12-04T23:47:38Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -87,7 +88,7 @@
         "tag": "v2026.11.30"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-04T07:45:54Z",
+      "live_checked_at": "2026-12-04T23:47:38Z",
       "maintenance_status": "active",
       "name": "Huginn",
       "note": {
@@ -123,99 +124,7 @@
         "solvohq",
         "diegoleme"
       ],
-      "stars": 50689
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": true,
-          "evidence_class": "listed",
-          "provenance": [
-            {
-              "locator": "README.md#L359",
-              "source_commit": "5e019c471bcb398dde3e3dff38fbedc2da2ee2f6",
-              "source_id": "btwso"
-            }
-          ],
-          "validated_as_of": "2026-12-04T07:45:54Z"
-        },
-        "replacement_fit": {
-          "caps": [],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [
-              "second_upstream_source",
-              "readme_names_product"
-            ],
-            "corroborated": true,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 91.7,
-            "ease_of_adoption": 71.7,
-            "economic_advantage": 45.0,
-            "feature_equivalence": 33.3,
-            "integrations_extensibility": null,
-            "migration_friction": 100.0,
-            "production_commercial_readiness": 66.7
-          },
-          "evidence_families": [
-            "data_ownership",
-            "demo",
-            "quickstart",
-            "self_host",
-            "support"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/automatisch/automatisch",
-      "last_meaningful_activity_at": "2025-12-03T12:02:09Z",
-      "latest_release": {
-        "published_at": "2025-08-08T13:07:43Z",
-        "tag": "v0.15.0"
-      },
-      "licence_disclosure": "open core: recommendation covers the AGPL-3.0 core; parts under Automatisch Enterprise License are excluded",
-      "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-04T07:45:54Z",
-      "maintenance_status": "maintained",
-      "name": "Automatisch",
-      "note": {
-        "gaps": [
-          "feature parity"
-        ],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "migration path"
-        ],
-        "text": "Strongest on core use-case coverage and migration path; weakest on feature parity."
-      },
-      "oss_id": "github.com/automatisch/automatisch",
-      "project_health": {
-        "band": "Developing",
-        "confidence": 96.6,
-        "score": 59.3,
-        "trajectory": "Declining"
-      },
-      "rank": 2,
-      "replacement_fit": {
-        "caps": [],
-        "confidence": 89.5,
-        "evaluated_at": "2026-10-18T02:47:20Z",
-        "score": 76.5,
-        "score_version": "1.3.0"
-      },
-      "repo_url": "https://github.com/automatisch/automatisch",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "btwso"
-      ],
-      "stars": 14041
+      "stars": 50704
     },
     {
       "evidence": {
@@ -249,7 +158,7 @@
               "source_id": "altstack"
             }
           ],
-          "validated_as_of": "2026-12-04T07:45:54Z"
+          "validated_as_of": "2026-12-04T23:47:38Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -292,7 +201,7 @@
       },
       "licence_disclosure": "open core: recommendation covers the MIT core; parts under Activepieces EE licence are excluded",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-04T07:45:54Z",
+      "live_checked_at": "2026-12-04T23:47:38Z",
       "maintenance_status": "active",
       "name": "Activepieces",
       "note": {
@@ -309,17 +218,17 @@
       "oss_id": "github.com/activepieces/activepieces",
       "project_health": {
         "band": "Exceptional",
-        "confidence": 95.0,
-        "score": 87.4,
+        "confidence": 92.1,
+        "score": 88.2,
         "trajectory": "Declining"
       },
-      "rank": 3,
+      "rank": 2,
       "replacement_fit": {
         "caps": [],
         "confidence": 95.0,
-        "evaluated_at": "2026-11-09T00:43:48Z",
+        "evaluated_at": "2026-12-04T23:47:38Z",
         "score": 65.2,
-        "score_version": "1.3.0"
+        "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/activepieces/activepieces",
       "self_hosting": {
@@ -333,7 +242,7 @@
         "diegoleme",
         "altstack"
       ],
-      "stars": 25864
+      "stars": 25876
     },
     {
       "evidence": {
@@ -367,7 +276,7 @@
               "source_id": "altstack"
             }
           ],
-          "validated_as_of": "2026-12-04T07:45:54Z"
+          "validated_as_of": "2026-12-04T23:47:38Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -401,14 +310,14 @@
         }
       },
       "github_url": "https://github.com/n8n-io/n8n",
-      "last_meaningful_activity_at": "2026-11-27T21:41:22Z",
+      "last_meaningful_activity_at": "2026-12-04T23:33:13Z",
       "latest_release": {
-        "published_at": "2026-11-27T08:18:27Z",
-        "tag": "stable"
+        "published_at": "2026-12-04T08:19:54Z",
+        "tag": "beta"
       },
       "licence_disclosure": "source-available: licensed under Sustainable Use License, which is not an OSI-approved open-source licence",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-04T07:45:54Z",
+      "live_checked_at": "2026-12-04T23:47:38Z",
       "maintenance_status": "active",
       "name": "n8n",
       "note": {
@@ -427,7 +336,7 @@
         "score": 94.7,
         "trajectory": "Rising"
       },
-      "rank": 4,
+      "rank": 3,
       "replacement_fit": {
         "caps": [],
         "confidence": 92.0,
@@ -447,7 +356,7 @@
         "diegoleme",
         "altstack"
       ],
-      "stars": 213066
+      "stars": 213115
     },
     {
       "evidence": {
@@ -461,7 +370,7 @@
               "source_id": "runacapital"
             }
           ],
-          "validated_as_of": "2026-12-04T07:45:54Z"
+          "validated_as_of": "2026-12-04T23:47:38Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -501,7 +410,7 @@
       "latest_release": null,
       "licence_disclosure": "source-available: licensed under Pipedream Source Available License, which is not an OSI-approved open-source licence",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-04T07:45:54Z",
+      "live_checked_at": "2026-12-04T23:47:38Z",
       "maintenance_status": "active",
       "name": "Pipedream",
       "note": {
@@ -522,7 +431,7 @@
         "score": 80.2,
         "trajectory": "Stable"
       },
-      "rank": 5,
+      "rank": 4,
       "replacement_fit": {
         "caps": [],
         "confidence": 84.5,
@@ -539,6 +448,109 @@
         "runacapital"
       ],
       "stars": 11810
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "job_matched",
+          "provenance": [
+            {
+              "locator": "data/job_match/ledger.json#github.com/openfn/lightning",
+              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
+              "source_id": "job_match"
+            }
+          ],
+          "validated_as_of": "2026-12-04T23:47:38Z"
+        },
+        "replacement_fit": {
+          "caps": [
+            {
+              "cap": 80.0,
+              "id": "uncorroborated_pairing",
+              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Zapier as what it replaces"
+            }
+          ],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [],
+            "corroborated": false,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 71.2,
+            "ease_of_adoption": 80.0,
+            "economic_advantage": 51.0,
+            "feature_equivalence": 100.0,
+            "integrations_extensibility": 75.0,
+            "migration_friction": 66.7,
+            "production_commercial_readiness": 80.0
+          },
+          "evidence_families": [
+            "api",
+            "data_ownership",
+            "demo",
+            "import",
+            "multi_user",
+            "plugins",
+            "quickstart",
+            "self_host",
+            "support",
+            "webhook"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/OpenFn/lightning",
+      "last_meaningful_activity_at": "2026-11-11T19:08:11Z",
+      "latest_release": {
+        "published_at": "2026-10-23T12:51:51Z",
+        "tag": "v2.20.0-pre"
+      },
+      "licence_spdx": "LGPL-3.0",
+      "live_checked_at": "2026-12-04T23:47:38Z",
+      "maintenance_status": "active",
+      "name": "lightning",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "feature parity"
+        ],
+        "text": "Strongest on core use-case coverage and feature parity."
+      },
+      "oss_id": "github.com/openfn/lightning",
+      "project_health": {
+        "band": "Exceptional",
+        "confidence": 96.6,
+        "score": 88.2,
+        "trajectory": "Stable"
+      },
+      "rank": 5,
+      "replacement_fit": {
+        "caps": [
+          {
+            "cap": 80.0,
+            "id": "uncorroborated_pairing",
+            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Zapier as what it replaces"
+          }
+        ],
+        "confidence": 84.5,
+        "evaluated_at": "2026-10-20T23:06:47Z",
+        "score": 80.0,
+        "score_version": "1.3.0"
+      },
+      "repo_url": "https://github.com/OpenFn/lightning",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "job_match"
+      ],
+      "stars": 334
     }
   ],
   "saas": {
