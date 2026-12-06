@@ -1,0 +1,86 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-06T03:14:38Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "emreokur/beam",
+      "created_at": "2026-12-04T20:04:52Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-06T03:14:38Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1483959367,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 1,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-05T16:13:20Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-05T16:13:18Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 9
+    }
+  },
+  "note": "waiting-room batch wr-20261205; 1 observation(s)",
+  "oss_id": "github.com/emreokur/beam",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'raycast' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/emreokur/beam",
+  "request_id": "wr-2b1f0f78a7f40773",
+  "saas_hint": "raycast",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "High Risk",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-06T03:14:38Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/emreokur/beam",
+      "score": 37.9,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-05T01:16:21Z",
+  "submitted_by": "waiting-room:grokbot"
+}

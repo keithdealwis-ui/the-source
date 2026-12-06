@@ -1,0 +1,190 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-06T03:14:32Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "forgenerd/forgenerd",
+      "created_at": "2026-11-27T06:08:57Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-06T03:14:32Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1474047646,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 57,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-03T15:48:10Z",
+      "stars": 16
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 2,
+      "last_meaningful_activity_at": "2026-12-03T14:53:10Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Platform as a service",
+        "excerpt": "d services on your own server. it is an alternative to heroku, render and railway that you run yourself.",
+        "field": "description",
+        "matched": "heroku",
+        "saas_id": "heroku",
+        "saas_name": "Heroku"
+      },
+      {
+        "category": "Platform as a service",
+        "excerpt": "d services on your own server. it is an alternative to heroku, render and railway that you run yourself.",
+        "field": "description",
+        "matched": "render",
+        "saas_id": "render",
+        "saas_name": "Render"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 0
+    }
+  },
+  "note": "waiting-room batch wr-20261205; 1 observation(s)",
+  "oss_id": "github.com/forgenerd/forgenerd",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/forgenerd/forgenerd",
+  "request_id": "wr-8f685708ebb9f942",
+  "saas_hint": "heroku",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 88.4,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-06T03:14:32Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/forgenerd/forgenerd",
+      "score": 72.0,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "failed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": false,
+        "dimensions": {
+          "core_use_case_coverage": 50.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 66.7,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 73.3,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 50.0
+        },
+        "evaluated_at": "2026-12-06T03:14:32Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "import",
+          "quickstart",
+          "self_host",
+          "webhook"
+        ],
+        "oss_id": "github.com/forgenerd/forgenerd",
+        "publish": false,
+        "refusal_reasons": [
+          "core use case not evidenced (core gate failed)"
+        ],
+        "saas_id": "heroku",
+        "score": 45.0,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 72.5
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "failed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": false,
+        "dimensions": {
+          "core_use_case_coverage": 50.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 66.7,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 73.3,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 50.0
+        },
+        "evaluated_at": "2026-12-06T03:14:32Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "import",
+          "quickstart",
+          "self_host",
+          "webhook"
+        ],
+        "oss_id": "github.com/forgenerd/forgenerd",
+        "publish": false,
+        "refusal_reasons": [
+          "core use case not evidenced (core gate failed)"
+        ],
+        "saas_id": "render",
+        "score": 45.0,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 72.5
+      }
+    ]
+  },
+  "submitted_at": "2026-12-05T00:44:01Z",
+  "submitted_by": "waiting-room:grokbot"
+}
