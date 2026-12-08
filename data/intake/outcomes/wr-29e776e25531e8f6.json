@@ -1,0 +1,87 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-08T07:40:08Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "synvia-corp/Open-Higgsfield",
+      "created_at": "2026-12-04T00:36:38Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-08T07:40:08Z",
+      "forks": 39,
+      "found": true,
+      "host_repo_id": 1482841898,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 120,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 10,
+        "releases_seen": 1,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-06T21:34:41Z",
+      "stars": 181
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-06T21:34:42Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 18
+    }
+  },
+  "note": "waiting-room batch wr-20261207; 1 observation(s)",
+  "oss_id": "github.com/synvia-corp/open-higgsfield",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'higgsfield' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/synvia-corp/open-higgsfield",
+  "request_id": "wr-29e776e25531e8f6",
+  "saas_hint": "higgsfield",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 88.4,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-08T07:40:08Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/synvia-corp/open-higgsfield",
+      "score": 66.7,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "open_core_markers",
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-07T00:29:54Z",
+  "submitted_by": "waiting-room:grokbot"
+}
