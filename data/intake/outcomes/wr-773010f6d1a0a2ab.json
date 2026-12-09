@@ -1,0 +1,85 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-09T06:43:53Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "plannotator/artifact-server",
+      "created_at": "2026-08-24T20:50:14Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-09T06:43:53Z",
+      "forks": 53,
+      "found": true,
+      "host_repo_id": 1345395383,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 419,
+        "commits_inspected": 1,
+        "issues_closed_12m": 10,
+        "merged_prs_inspected": 10,
+        "releases_seen": 2,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-08T20:29:24Z",
+      "stars": 347
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-08T20:26:59Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 7
+    }
+  },
+  "note": "waiting-room batch wr-20261208; 1 observation(s)",
+  "oss_id": "github.com/plannotator/artifact-server",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'claude' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/plannotator/artifact-server",
+  "request_id": "wr-773010f6d1a0a2ab",
+  "saas_hint": "claude",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 93.7,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-09T06:43:53Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/plannotator/artifact-server",
+      "score": 75.3,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-08T04:33:56Z",
+  "submitted_by": "waiting-room:grokbot"
+}
