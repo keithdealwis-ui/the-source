@@ -1,0 +1,249 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-10T10:22:22Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "miroslavpejic85/mirotalk-lk",
+      "created_at": "2026-12-05T08:07:10Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-10T10:22:23Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1484448222,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Other",
+      "licence_spdx": "NOASSERTION",
+      "observed": {
+        "commits_in_12m_window": 42,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 2,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-10T09:59:39Z",
+      "stars": 22
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-09T15:51:33Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Video conferencing",
+        "excerpt": "> </p> <p align=\"center\"> <em>a modern alternative to zoom, google meet, jitsi meet, and microsoft teams, built on the open-source livekit media server.</em> </p> <br /> <div align=\"center\"",
+        "field": "readme",
+        "matched": "google meet",
+        "saas_id": "google-meet",
+        "saas_name": "Google Meet"
+      },
+      {
+        "category": "Team chat",
+        "excerpt": "> </p> <p align=\"center\"> <em>a modern alternative to zoom, google meet, jitsi meet, and microsoft teams, built on the open-source livekit media server.</em> </p> <br /> <div align=\"center\"",
+        "field": "readme",
+        "matched": "microsoft teams",
+        "saas_id": "microsoft-teams",
+        "saas_name": "Microsoft Teams"
+      },
+      {
+        "category": "Video conferencing",
+        "excerpt": "> </p> <p align=\"center\"> <em>a modern alternative to zoom, google meet, jitsi meet, and microsoft teams, built on the open-source livekit media server.</em> </p> <br /> <div align=\"center\"",
+        "field": "readme",
+        "matched": "zoom",
+        "saas_id": "zoom",
+        "saas_name": "Zoom"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 13
+    }
+  },
+  "note": "waiting-room batch wr-20261209; 1 observation(s)",
+  "oss_id": "github.com/miroslavpejic85/mirotalk-lk",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/miroslavpejic85/mirotalk-lk",
+  "request_id": "wr-48579833584e8a07",
+  "saas_hint": "zoom",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 88.4,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-10T10:22:23Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/miroslavpejic85/mirotalk-lk",
+      "score": 73.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 68.8,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2026-12-10T10:22:23Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "demo",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/miroslavpejic85/mirotalk-lk",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "google-meet",
+        "score": 90.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 90.4
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "failed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": false,
+        "dimensions": {
+          "core_use_case_coverage": 50.0,
+          "deployment_ownership": 68.8,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 61.7,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2026-12-10T10:22:23Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "demo",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/miroslavpejic85/mirotalk-lk",
+        "publish": false,
+        "refusal_reasons": [
+          "core use case not evidenced (core gate failed)"
+        ],
+        "saas_id": "microsoft-teams",
+        "score": 45.0,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 73.3
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 68.8,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2026-12-10T10:22:23Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "demo",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/miroslavpejic85/mirotalk-lk",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "zoom",
+        "score": 90.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 90.4
+      }
+    ]
+  },
+  "submitted_at": "2026-12-09T00:35:39Z",
+  "submitted_by": "waiting-room:grokbot"
+}
