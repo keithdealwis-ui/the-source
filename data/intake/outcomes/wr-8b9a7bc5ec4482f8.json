@@ -1,0 +1,85 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-11T11:33:27Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "neues/mindgames",
+      "created_at": "2026-12-09T00:26:07Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-11T11:33:28Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1489189870,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU Affero General Public License v3.0",
+      "licence_spdx": "AGPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 40,
+        "commits_inspected": 1,
+        "issues_closed_12m": 1,
+        "merged_prs_inspected": 10,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-11T01:17:41Z",
+      "stars": 3
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-11T01:17:39Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 4
+    }
+  },
+  "note": "waiting-room batch wr-20261210; 1 observation(s)",
+  "oss_id": "github.com/neues/mindgames",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'nytgames' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/neues/mindgames",
+  "request_id": "wr-8b9a7bc5ec4482f8",
+  "saas_hint": "nytgames",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 85.9,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-11T11:33:28Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/neues/mindgames",
+      "score": 59.2,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-10T00:40:39Z",
+  "submitted_by": "waiting-room:grokbot"
+}

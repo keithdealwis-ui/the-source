@@ -1,0 +1,85 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-11T11:33:31Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "tanin47/programmable-tooltip",
+      "created_at": "2020-01-18T01:26:15Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-11T11:33:31Z",
+      "forks": 29,
+      "found": true,
+      "host_repo_id": 234664795,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 41,
+        "commits_inspected": 1,
+        "issues_closed_12m": 4,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-11T08:52:20Z",
+      "stars": 951
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-11T08:52:21Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 11
+    }
+  },
+  "note": "waiting-room batch wr-20261210; 1 observation(s)",
+  "oss_id": "github.com/tanin47/programmable-tooltip",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'popclip' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/tanin47/programmable-tooltip",
+  "request_id": "wr-5ec6953793b0a922",
+  "saas_hint": "popclip",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 95.0,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-11T11:33:31Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/tanin47/programmable-tooltip",
+      "score": 76.6,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Rising",
+      "watch_outs": [
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-10T04:35:52Z",
+  "submitted_by": "waiting-room:grokbot"
+}

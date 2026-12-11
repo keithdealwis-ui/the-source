@@ -1,0 +1,86 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-11T11:33:46Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "HelixDB/helix-foundry",
+      "created_at": "2026-10-07T05:10:45Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-11T11:33:46Z",
+      "forks": 339,
+      "found": true,
+      "host_repo_id": 1408277479,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 2586,
+        "commits_inspected": 3,
+        "issues_closed_12m": 31,
+        "merged_prs_inspected": 10,
+        "releases_seen": 0,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-10T22:41:24Z",
+      "stars": 2464
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-10T09:45:07Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 8
+    }
+  },
+  "note": "waiting-room batch wr-20261210; 1 observation(s)",
+  "oss_id": "github.com/helixdb/helix-foundry",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'palantirfoundry' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/helixdb/helix-foundry",
+  "request_id": "wr-15201e95be4e4dda",
+  "saas_hint": "palantirfoundry",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 89.7,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-11T11:33:46Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/helixdb/helix-foundry",
+      "score": 66.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-10T16:37:40Z",
+  "submitted_by": "waiting-room:grokbot"
+}
