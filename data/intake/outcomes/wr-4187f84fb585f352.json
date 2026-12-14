@@ -1,0 +1,143 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-14T09:58:55Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "digorpeptra/BIcraft",
+      "created_at": "2026-11-26T12:30:32Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-14T09:58:55Z",
+      "forks": 1,
+      "found": true,
+      "host_repo_id": 1473134157,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 24,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 9,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-14T08:14:49Z",
+      "stars": 14
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-14T08:14:35Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Business intelligence",
+        "excerpt": "open-source power bi alternative in rust: a desktop and browser bi app t",
+        "field": "description",
+        "matched": "power bi alternative",
+        "saas_id": "power-bi",
+        "saas_name": "Power BI"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261213; 1 observation(s)",
+  "oss_id": "github.com/digorpeptra/bicraft",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced",
+    "hinted SaaS 'powerbi' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/digorpeptra/bicraft",
+  "request_id": "wr-4187f84fb585f352",
+  "saas_hint": "powerbi",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 90.0,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-14T09:58:55Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/digorpeptra/bicraft",
+      "score": 74.7,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 85.0,
+          "integrations_extensibility": 50.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 80.0
+        },
+        "evaluated_at": "2026-12-14T09:58:55Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support"
+        ],
+        "oss_id": "github.com/digorpeptra/bicraft",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "power-bi",
+        "score": 89.8,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 89.8
+      }
+    ]
+  },
+  "submitted_at": "2026-12-13T04:28:18Z",
+  "submitted_by": "waiting-room:grokbot"
+}

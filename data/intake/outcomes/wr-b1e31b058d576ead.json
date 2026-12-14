@@ -1,0 +1,187 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-14T09:59:36Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "forkrail/forkrail",
+      "created_at": "2026-11-24T10:02:46Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-14T09:59:36Z",
+      "forks": 7,
+      "found": true,
+      "host_repo_id": 1469968832,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 8,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-13T08:54:08Z",
+      "stars": 86
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-13T08:54:09Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Platform as a service",
+        "excerpt": "the open-source vercel and netlify alternative that runs in your own aws account",
+        "field": "description",
+        "matched": "netlify alternative",
+        "saas_id": "netlify",
+        "saas_name": "Netlify"
+      },
+      {
+        "category": "Platform as a service",
+        "excerpt": "topic vercel-alternative",
+        "field": "topics",
+        "matched": "vercel-alternative",
+        "saas_id": "vercel",
+        "saas_name": "Vercel"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 14
+    }
+  },
+  "note": "waiting-room batch wr-20261213; 1 observation(s)",
+  "oss_id": "github.com/forkrail/forkrail",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/forkrail/forkrail",
+  "request_id": "wr-b1e31b058d576ead",
+  "saas_hint": "vercel",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-14T09:59:36Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/forkrail/forkrail",
+      "score": 62.7,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 50.0,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 61.7,
+          "integrations_extensibility": 0.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 60.0
+        },
+        "evaluated_at": "2026-12-14T09:59:36Z",
+        "evidence_families": [
+          "demo",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "support"
+        ],
+        "oss_id": "github.com/forkrail/forkrail",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "netlify",
+        "score": 70.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 70.9
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 50.0,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 61.7,
+          "integrations_extensibility": 0.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 60.0
+        },
+        "evaluated_at": "2026-12-14T09:59:36Z",
+        "evidence_families": [
+          "demo",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "support"
+        ],
+        "oss_id": "github.com/forkrail/forkrail",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "vercel",
+        "score": 70.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 70.9
+      }
+    ]
+  },
+  "submitted_at": "2026-12-13T16:26:51Z",
+  "submitted_by": "waiting-room:grokbot"
+}

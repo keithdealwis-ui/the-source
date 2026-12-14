@@ -1,0 +1,198 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-14T09:58:47Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "BuffApe/BuffApe",
+      "created_at": "2026-11-30T21:21:50Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-14T09:58:47Z",
+      "forks": 5,
+      "found": true,
+      "host_repo_id": 1478461049,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 38,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-13T23:03:29Z",
+      "stars": 29
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-13T23:03:25Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "AI app builder",
+        "excerpt": "the open-source alternative to lovable, bolt and replit. build beautiful production-grade apps",
+        "field": "description",
+        "matched": "lovable",
+        "saas_id": "lovable",
+        "saas_name": "Lovable"
+      },
+      {
+        "category": "Cloud development environment",
+        "excerpt": "the open-source alternative to lovable, bolt and replit. build beautiful production-grade apps",
+        "field": "description",
+        "matched": "replit",
+        "saas_id": "replit",
+        "saas_name": "Replit"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261213; 1 observation(s)",
+  "oss_id": "github.com/buffape/buffape",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/buffape/buffape",
+  "request_id": "wr-9a702ccee8e9a905",
+  "saas_hint": "lovable",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-14T09:58:47Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/buffape/buffape",
+      "score": 62.0,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "open_core_markers",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 60.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 85.0,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 75.0
+        },
+        "evaluated_at": "2026-12-14T09:58:47Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support"
+        ],
+        "oss_id": "github.com/buffape/buffape",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "lovable",
+        "score": 84.8,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.8
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "failed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": false,
+        "dimensions": {
+          "core_use_case_coverage": 12.5,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 60.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 50.0,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 75.0
+        },
+        "evaluated_at": "2026-12-14T09:58:47Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support"
+        ],
+        "oss_id": "github.com/buffape/buffape",
+        "publish": false,
+        "refusal_reasons": [
+          "core use case not evidenced (core gate failed)"
+        ],
+        "saas_id": "replit",
+        "score": 45.0,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 57.6
+      }
+    ]
+  },
+  "submitted_at": "2026-12-13T04:27:41Z",
+  "submitted_by": "waiting-room:grokbot"
+}

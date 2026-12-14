@@ -1,0 +1,138 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-14T09:59:54Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "jiaweing/ground",
+      "created_at": "2026-12-12T08:38:37Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-14T09:59:54Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1493688042,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 84,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-14T08:11:40Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-14T03:28:17Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Knowledge management",
+        "excerpt": "open-source, local-first, ai-native notion alternative",
+        "field": "description",
+        "matched": "notion alternative",
+        "saas_id": "notion",
+        "saas_name": "Notion"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 16
+    }
+  },
+  "note": "waiting-room batch wr-20261213; 1 observation(s)",
+  "oss_id": "github.com/jiaweing/ground",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/jiaweing/ground",
+  "request_id": "wr-de2859fd6f018d6f",
+  "saas_hint": "notion",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-14T09:59:54Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/jiaweing/ground",
+      "score": 64.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 75.6,
+          "economic_advantage": 40.0,
+          "feature_equivalence": 73.3,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 66.7
+        },
+        "evaluated_at": "2026-12-14T09:59:54Z",
+        "evidence_families": [
+          "api",
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart"
+        ],
+        "oss_id": "github.com/jiaweing/ground",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "notion",
+        "score": 86.0,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 86.0
+      }
+    ]
+  },
+  "submitted_at": "2026-12-13T20:36:09Z",
+  "submitted_by": "waiting-room:grokbot"
+}

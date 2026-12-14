@@ -1,0 +1,138 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-14T09:59:07Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "GPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "HexaGhost-09/2Password",
+      "created_at": "2026-11-30T16:11:23Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-14T09:59:07Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1478102178,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU General Public License v3.0",
+      "licence_spdx": "GPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 482,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-13T09:53:52Z",
+      "stars": 3
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-13T09:50:31Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Password management",
+        "excerpt": "foss alternative to 1password",
+        "field": "description",
+        "matched": "1password",
+        "saas_id": "1password",
+        "saas_name": "1Password"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 4
+    }
+  },
+  "note": "waiting-room batch wr-20261213; 1 observation(s)",
+  "oss_id": "github.com/hexaghost-09/2password",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/hexaghost-09/2password",
+  "request_id": "wr-040f18ff35a9c2c7",
+  "saas_hint": "1password",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-14T09:59:07Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/hexaghost-09/2password",
+      "score": 67.8,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 85.0,
+          "ease_of_adoption": 74.3,
+          "economic_advantage": 34.0,
+          "feature_equivalence": 61.7,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 75.0
+        },
+        "evaluated_at": "2026-12-14T09:59:07Z",
+        "evidence_families": [
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "support"
+        ],
+        "oss_id": "github.com/hexaghost-09/2password",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "1password",
+        "score": 83.1,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 83.1
+      }
+    ]
+  },
+  "submitted_at": "2026-12-13T04:28:37Z",
+  "submitted_by": "waiting-room:grokbot"
+}
