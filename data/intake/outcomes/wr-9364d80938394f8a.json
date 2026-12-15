@@ -1,0 +1,141 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-15T16:00:55Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "synqronlabs/corbie",
+      "created_at": "2026-12-14T08:21:29Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-15T16:00:56Z",
+      "forks": 1,
+      "found": true,
+      "host_repo_id": 1496023157,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU Affero General Public License v3.0",
+      "licence_spdx": "AGPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 478,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 10,
+        "releases_seen": 2,
+        "tags_seen": 2
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-15T14:00:35Z",
+      "stars": 2
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-15T10:04:57Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Transactional email",
+        "excerpt": "ght.webp\" alt=\"corbie is an open source alternative to amazon ses.\" width=\"100%\" /> </picture> </a>",
+        "field": "readme",
+        "matched": "amazon ses",
+        "saas_id": "amazon-ses",
+        "saas_name": "Amazon SES"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 5
+    }
+  },
+  "note": "waiting-room batch wr-20261214; 1 observation(s)",
+  "oss_id": "github.com/synqronlabs/corbie",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced",
+    "hinted SaaS 'amazonses' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/synqronlabs/corbie",
+  "request_id": "wr-9364d80938394f8a",
+  "saas_hint": "amazonses",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 88.4,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-15T16:00:56Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/synqronlabs/corbie",
+      "score": 72.6,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "failed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": false,
+        "dimensions": {
+          "core_use_case_coverage": 62.5,
+          "deployment_ownership": 43.8,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 60.0
+        },
+        "evaluated_at": "2026-12-15T16:00:56Z",
+        "evidence_families": [
+          "api",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "sso",
+          "webhook"
+        ],
+        "oss_id": "github.com/synqronlabs/corbie",
+        "publish": false,
+        "refusal_reasons": [
+          "core use case not evidenced (core gate failed)"
+        ],
+        "saas_id": "amazon-ses",
+        "score": 45.0,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 74.9
+      }
+    ]
+  },
+  "submitted_at": "2026-12-14T12:33:33Z",
+  "submitted_by": "waiting-room:grokbot"
+}

@@ -1,0 +1,85 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-15T16:00:45Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "LewisOrton/tailremote",
+      "created_at": "2026-12-02T11:33:28Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-15T16:00:45Z",
+      "forks": 544,
+      "found": true,
+      "host_repo_id": 1480643791,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU Affero General Public License v3.0",
+      "licence_spdx": "AGPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 212,
+        "commits_inspected": 12,
+        "issues_closed_12m": 40,
+        "merged_prs_inspected": 0,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-15T11:45:50Z",
+      "stars": 6549
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-14T21:54:36Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 13
+    }
+  },
+  "note": "waiting-room batch wr-20261214; 1 observation(s)",
+  "oss_id": "github.com/lewisorton/tailremote",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'teamviewer' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/lewisorton/tailremote",
+  "request_id": "wr-905620064903cdd7",
+  "saas_hint": "teamviewer",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 88.4,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-15T16:00:45Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/lewisorton/tailremote",
+      "score": 67.7,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-14T08:29:04Z",
+  "submitted_by": "waiting-room:grokbot"
+}
