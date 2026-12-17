@@ -396,10 +396,24 @@ def _catalogue_counts(entries: list) -> dict:
 
 # ---------------------------------------------------------------- build
 
+NOASSERTION = "NOASSERTION"
+
+
+def _host_spdx(live: dict) -> str | None:
+    """The licence the host reported. A repository that was read and asserts no licence is SPDX NOASSERTION, not
+    null: null is kept for a repository that was never read, so project_live_fields_present still catches a failed
+    enrichment. (GitHub reports a repository with no licence file as null; erxes deleted its file in Nov 2026 and
+    that null failed every cycle from 6 Dec.)"""
+    spdx = live.get("licence_spdx")
+    if spdx is None and live.get("fetched_at") and live.get("found", True) is not False:
+        return NOASSERTION
+    return spdx
+
+
 def _licence_block(lic: dict) -> dict:
     """A canonical project's licence. An open-core project (admitted by the automated edition check, or recognised
     with a carve-out) carries the disclosure every recommendation of it shows (what it covers, what it excludes)."""
-    out = {"spdx": lic["spdx"], "status": lic["status"]}
+    out = {"spdx": lic["spdx"] or NOASSERTION, "status": lic["status"]}
     exc = lic.get("exception") or {}
     oc = lic.get("open_core") or {}
     if exc.get("kind") == "edition_check":
@@ -492,7 +506,7 @@ def build(out_root: Path | None = None) -> dict:
                 "stars": live.get("stars"),
                 "forks": live.get("forks"),
                 "archived": live.get("archived"),
-                "licence_spdx": live.get("licence_spdx"),
+                "licence_spdx": _host_spdx(live),
                 "pushed_at": _utc(live.get("pushed_at")),
                 "latest_release": _latest_release(p),
                 "checked_at": live["fetched_at"],

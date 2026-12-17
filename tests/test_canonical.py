@@ -71,6 +71,19 @@ def test_note_is_derived_and_bounded():
     assert canonical._note(None)["text"] is None
 
 
+def test_a_read_licence_with_nothing_asserted_is_noassertion_not_null():
+    # erxes, Dec 2026: upstream deleted its licence file and GitHub went from NOASSERTION to null. The project sits in
+    # the canonical layer under a hand-approved exception, and that one null failed every cycle from 6 Dec to 17 Dec.
+    lic = {"spdx": None, "status": "exception_approved"}
+    assert canonical._licence_block(lic)["spdx"] == "NOASSERTION"
+    assert canonical._licence_block({"spdx": "MIT", "status": "recognised"})["spdx"] == "MIT"
+    assert canonical._host_spdx({"licence_spdx": None, "fetched_at": "2026-12-17T14:48:46Z"}) == "NOASSERTION"
+    assert canonical._host_spdx({"licence_spdx": "AGPL-3.0", "fetched_at": "2026-12-17T14:48:46Z"}) == "AGPL-3.0"
+    # never read: stays null, so project_live_fields_present still catches a failed enrichment
+    assert canonical._host_spdx({"licence_spdx": None}) is None
+    assert canonical._host_spdx({"licence_spdx": None, "fetched_at": "2026-12-17T14:48:46Z", "found": False}) is None
+
+
 def test_utc_normalisation():
     assert canonical._utc("2026-09-27T05:53:49+02:00") == "2026-09-27T03:53:49Z"
     assert canonical._utc("2026-09-27T03:53:49Z") == "2026-09-27T03:53:49Z"
