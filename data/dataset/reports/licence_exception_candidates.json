@@ -2,32 +2,6 @@
   {
     "detected": {
       "closest_standard_licences": [
-        "GPL-3.0"
-      ],
-      "enterprise_directories": [],
-      "host_licence_name": "Other",
-      "host_spdx": "NOASSERTION",
-      "licence_files": [
-        "LICENSE"
-      ],
-      "restriction_markers": [
-        "only"
-      ]
-    },
-    "issue_category": "restricted",
-    "maintenance": "active",
-    "name": "crossdesk",
-    "oss_id": "github.com/kunkundi/crossdesk",
-    "reason": "licence text adds or removes terms: only",
-    "recommendation_eligible": false,
-    "relationships_flagged": 5,
-    "repo_url": "https://github.com/kunkundi/crossdesk",
-    "review_status": "flagged_retained_not_reviewed_individually",
-    "upstream_claims": []
-  },
-  {
-    "detected": {
-      "closest_standard_licences": [
         "Apache-2.0"
       ],
       "enterprise_directories": [
@@ -252,7 +226,8 @@
       "host_licence_name": "Other",
       "host_spdx": "NOASSERTION",
       "licence_files": [
-        "LICENSE"
+        "LICENSE",
+        "LICENSE.md"
       ],
       "restriction_markers": [
         "commercial",
@@ -503,6 +478,64 @@
   },
   {
     "detected": {
+      "closest_standard_licences": [
+        "MIT"
+      ],
+      "enterprise_directories": [],
+      "host_licence_name": "Other",
+      "host_spdx": "NOASSERTION",
+      "licence_files": [
+        "LICENSE"
+      ],
+      "restriction_markers": [
+        "only"
+      ]
+    },
+    "issue_category": "restricted",
+    "maintenance": "active",
+    "name": "Ultimate Vocal Remover",
+    "oss_id": "github.com/anjok07/ultimatevocalremovergui",
+    "reason": "licence text adds or removes terms: only",
+    "recommendation_eligible": false,
+    "relationships_flagged": 0,
+    "repo_url": "https://github.com/Anjok07/ultimatevocalremovergui",
+    "review_status": "flagged_retained_not_reviewed_individually",
+    "upstream_claims": []
+  },
+  {
+    "detected": {
+      "closest_standard_licences": [],
+      "enterprise_directories": [],
+      "host_licence_name": "Other",
+      "host_spdx": "NOASSERTION",
+      "licence_files": [
+        "LICENSE"
+      ],
+      "restriction_markers": [
+        "applies",
+        "compete",
+        "competing",
+        "except",
+        "folder",
+        "licensed under something that is not a recognised open licence",
+        "only",
+        "required",
+        "unless"
+      ]
+    },
+    "issue_category": "open_core",
+    "maintenance": "active",
+    "name": "deplao-builder",
+    "oss_id": "github.com/babyvibe/deplao-builder",
+    "reason": "licence text scopes or splits the licence: folder",
+    "recommendation_eligible": false,
+    "relationships_flagged": 0,
+    "repo_url": "https://github.com/babyvibe/deplao-builder",
+    "review_status": "flagged_retained_not_reviewed_individually",
+    "upstream_claims": []
+  },
+  {
+    "detected": {
       "closest_standard_licences": [],
       "enterprise_directories": [],
       "host_licence_name": "Other",
@@ -656,6 +689,35 @@
       "host_licence_name": "Other",
       "host_spdx": "NOASSERTION",
       "licence_files": [
+        "LICENSE"
+      ],
+      "restriction_markers": [
+        "additional permission",
+        "commercial",
+        "licensed under something that is not a recognised open licence",
+        "noncommercial",
+        "only",
+        "required"
+      ]
+    },
+    "issue_category": "source_available",
+    "maintenance": "active",
+    "name": "invisible_playwright",
+    "oss_id": "github.com/oss-invisible/playwright",
+    "reason": "licence text contains source-available or use-restricted terms: noncommercial",
+    "recommendation_eligible": false,
+    "relationships_flagged": 0,
+    "repo_url": "https://github.com/oss-invisible/playwright",
+    "review_status": "flagged_retained_not_reviewed_individually",
+    "upstream_claims": []
+  },
+  {
+    "detected": {
+      "closest_standard_licences": [],
+      "enterprise_directories": [],
+      "host_licence_name": "Other",
+      "host_spdx": "NOASSERTION",
+      "licence_files": [
         "COPYING"
       ],
       "restriction_markers": [
@@ -770,7 +832,7 @@
       "restriction_markers": []
     },
     "issue_category": "undetermined",
-    "maintenance": "active",
+    "maintenance": "maintained",
     "name": "Mayan EDMS",
     "oss_id": "gitlab.com/mayan-edms/mayan-edms",
     "reason": "the repository's licence files could not be read on this host",

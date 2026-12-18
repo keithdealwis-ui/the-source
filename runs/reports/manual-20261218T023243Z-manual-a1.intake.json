@@ -1,0 +1,425 @@
+{
+  "change_from_previous": {
+    "changes": {
+      "canonical.counts.catalogue_none_yet": 5,
+      "canonical.counts.catalogue_ok": 6,
+      "canonical.counts.catalogue_partial": -11,
+      "canonical.counts.oss_projects": 12,
+      "canonical.counts.recommendation_gate_failed": -9,
+      "canonical.counts.recommendation_gate_passed": 9,
+      "canonical.counts.recommended_relationships": 9,
+      "canonical.counts.saas_products": -7,
+      "canonical.counts.supported_saas": -5,
+      "canonical.counts.supported_saas_ok": 6,
+      "claims.in": 35,
+      "claims.out": 35,
+      "eligibility.in": 25,
+      "eligibility.out": 21,
+      "eligibility.stopped": 4,
+      "launch_selection.in": 28,
+      "launch_selection.stopped": 28,
+      "live_verification.in": 25,
+      "live_verification.out": 25,
+      "relationship_validation.in": 35,
+      "relationship_validation.out": 28,
+      "relationship_validation.stopped": 7
+    },
+    "run_id": "2026-12-05-schedule-a1"
+  },
+  "cycle_key": "manual-20261218T023243Z",
+  "data_as_of": "2026-12-18T02:32:44Z",
+  "dataset_version": "c06f7269d2ae99e1",
+  "discovery": {
+    "known_in_corpus": 93,
+    "new_candidates": 40,
+    "note": "candidates join the discovery pool; none becomes canonical without a licence-cleared claim",
+    "pool_size": 1052,
+    "radar_pool_added": 11,
+    "radar_ranked": 50,
+    "search_returned": 486
+  },
+  "ended_at": "2026-12-18T02:52:13Z",
+  "manual_intake": {
+    "admitted_to_ledger": 64,
+    "by_canonical_status": {
+      "canonical": 40,
+      "licence_exception": 4,
+      "not_admitted": 317,
+      "not_promoted": 10,
+      "pending_promotion": 2,
+      "rejected": 4
+    },
+    "by_outcome": {
+      "accepted": 51,
+      "already_known": 1,
+      "needs_more_evidence": 317,
+      "rejected": 8
+    },
+    "pending_promotion": 12,
+    "promoted_this_run": 18,
+    "submissions": 377
+  },
+  "promoted": true,
+  "reflects": "this run's promoted output",
+  "run_counts": {
+    "added": 22,
+    "candidates": 1663,
+    "canonical_checks": 38,
+    "canonical_projects": 689,
+    "canonical_projects_removed": 10,
+    "canonical_relationships": 1633,
+    "canonical_relationships_added": 31,
+    "canonical_relationships_removed": 31,
+    "canonical_saas_products": 403,
+    "canonical_warnings": 0,
+    "changed": 635,
+    "corpus_added": 44,
+    "corpus_collapsed": 0,
+    "corpus_removed": 0,
+    "deep_enriched": 660,
+    "deferred": 1587,
+    "deferred_deep_rotation": 910,
+    "deferred_new_pair_scoring": 0,
+    "deferred_rescoring": 677,
+    "discovered": 68,
+    "discovered_in_corpus": 28,
+    "discovered_pool": 40,
+    "failed": 0,
+    "intake_pending": 12,
+    "intake_promoted": 18,
+    "membership_after": 25436,
+    "membership_before": 25392,
+    "momentum_measured": 1594,
+    "radar_pool_added": 11,
+    "radar_ranked": 50,
+    "recommendation_evaluated": 1632,
+    "recommendation_failed": 340,
+    "recommendation_passed": 1292,
+    "refreshed_records": 1641,
+    "rejected": 0,
+    "rescored": 40,
+    "retained": 28,
+    "stale_or_abandoned_detected": 5,
+    "supported_saas_ok": 218,
+    "unchanged": 1003
+  },
+  "run_id": "manual-20261218T023243Z-manual-a1",
+  "schema": "the-source.intake-report/1",
+  "stages": [
+    {
+      "detail": {
+        "entries_read": 3677,
+        "pins_advanced": 1,
+        "pins_kept": [],
+        "sources": {
+          "altstack": {
+            "decision": "allow_with_conditions",
+            "entries": 77,
+            "entries_with_saas_claim": 77,
+            "pin": "unchanged",
+            "pinned_commit": "d0a17b81988f2ebd3f05369d51f76e27417d07e9",
+            "relationship_claims": 87,
+            "unparseable_files": 0
+          },
+          "awesome-selfhosted": {
+            "decision": "allow_with_conditions",
+            "entries": 1367,
+            "entries_with_saas_claim": 93,
+            "pin": "advanced",
+            "pinned_commit": "8efb65f863441245bf31e2c96bb748673a5d539c",
+            "relationship_claims": 148,
+            "unparseable_files": 0
+          },
+          "btwso": {
+            "decision": "allow",
+            "entries": 113,
+            "entries_with_saas_claim": 113,
+            "pin": "unchanged",
+            "pinned_commit": "5e019c471bcb398dde3e3dff38fbedc2da2ee2f6",
+            "relationship_claims": 149,
+            "unparseable_files": 0
+          },
+          "diegoleme": {
+            "decision": "allow",
+            "entries": 271,
+            "entries_with_saas_claim": 271,
+            "pin": "unchanged",
+            "pinned_commit": "401bc408a04e8442ed9370156be98b408cfade16",
+            "relationship_claims": 304,
+            "unparseable_files": 0
+          },
+          "emmraan": {
+            "decision": "allow",
+            "entries": 63,
+            "entries_with_saas_claim": 63,
+            "pin": "unchanged",
+            "pinned_commit": "faee982e0cc2f5cec6caebfaa23e6e2bd1816e8d",
+            "relationship_claims": 130,
+            "unparseable_files": 0
+          },
+          "fossalt": {
+            "decision": "allow_with_conditions",
+            "entries": 125,
+            "entries_with_saas_claim": 125,
+            "pin": "unchanged",
+            "pinned_commit": "bca6ae8e8eab1c12de15e87f98d28732ef79fd70",
+            "relationship_claims": 174,
+            "unparseable_files": 0
+          },
+          "intake": {
+            "decision": "allow",
+            "entries": 64,
+            "entries_with_saas_claim": 64,
+            "pinned_commit": "47b27379d2207237924e583e7b8654101512c144",
+            "relationship_claims": 92,
+            "unparseable_files": 0
+          },
+          "job_match": {
+            "decision": "allow",
+            "entries": 983,
+            "entries_with_saas_claim": 983,
+            "pinned_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
+            "relationship_claims": 4167,
+            "unparseable_files": 0
+          },
+          "opensaasdirectory": {
+            "decision": "allow",
+            "entries": 105,
+            "entries_with_saas_claim": 105,
+            "pin": "unchanged",
+            "pinned_commit": "bce3d3144b245b2146e6e3032d716f27b70a7ef9",
+            "relationship_claims": 189,
+            "unparseable_files": 0
+          },
+          "runacapital": {
+            "decision": "allow",
+            "entries": 215,
+            "entries_with_saas_claim": 215,
+            "pin": "unchanged",
+            "pinned_commit": "e5a1bd6153c602404c6f25a97b178228b755aebb",
+            "relationship_claims": 329,
+            "unparseable_files": 0
+          },
+          "solvohq": {
+            "decision": "allow",
+            "entries": 294,
+            "entries_with_saas_claim": 294,
+            "pin": "unchanged",
+            "pinned_commit": "5008048500e9a7856862ea87e2be30ac0048e1c8",
+            "relationship_claims": 294,
+            "unparseable_files": 0
+          }
+        }
+      },
+      "id": "upstream_lists",
+      "in": 11,
+      "out": 11,
+      "stopped": 0,
+      "title": "Upstream lists harvested at their reviewed pins"
+    },
+    {
+      "detail": {
+        "renamed_or_duplicate_merged": 25,
+        "repositories_before_identity_merge": 1663,
+        "saas_products_named": 571
+      },
+      "id": "claims",
+      "in": 6063,
+      "note": "in counts every list's claim; the same pairing claimed by several lists is one relationship candidate, so most of stopped is merging, and stopped_by_reason lists the claims refused",
+      "out": 5238,
+      "stopped": 825,
+      "stopped_by_reason": [
+        {
+          "count": 243,
+          "reason": "saas_not_in_catalogue"
+        },
+        {
+          "count": 8,
+          "reason": "repo_url_not_a_repository"
+        }
+      ],
+      "title": "Relationship claims reconciled to products and repositories"
+    },
+    {
+      "detail": {
+        "http_calls": 59,
+        "retries": 0,
+        "still_failing": []
+      },
+      "id": "live_verification",
+      "in": 1663,
+      "out": 1641,
+      "stopped": 22,
+      "title": "Repositories verified live on their host"
+    },
+    {
+      "detail": {
+        "lanes": {
+          "licence_exception": 30,
+          "recommendable": 1475,
+          "rejected": 133
+        },
+        "maintenance": {
+          "active": 1381,
+          "maintained": 141,
+          "stale": 94,
+          "unverified": 22
+        }
+      },
+      "id": "eligibility",
+      "in": 1638,
+      "out": 1475,
+      "stopped": 163,
+      "stopped_by_reason": [
+        {
+          "count": 94,
+          "reason": "stale_no_meaningful_activity_12_months"
+        },
+        {
+          "count": 49,
+          "reason": "no_recognised_open_source_licence"
+        },
+        {
+          "count": 22,
+          "reason": "archived"
+        },
+        {
+          "count": 15,
+          "reason": "repository_not_found"
+        },
+        {
+          "count": 9,
+          "reason": "repository_identity_changed_since_listed"
+        },
+        {
+          "count": 7,
+          "reason": "host_not_independently_verifiable"
+        }
+      ],
+      "title": "Repositories meeting the quality bar (licence, activity, not archived)"
+    },
+    {
+      "detail": {
+        "by_status": {
+          "flagged_licence_exception": 28,
+          "rejected": 3057,
+          "validated": 2153
+        },
+        "plausibility_rejected": 5561,
+        "saas_with_validated_alternatives": 502
+      },
+      "id": "relationship_validation",
+      "in": 5238,
+      "note": "a relationship can stop for several reasons, so the reasons add up to more than stopped",
+      "out": 2153,
+      "stopped": 3085,
+      "stopped_by_reason": [
+        {
+          "count": 2878,
+          "reason": "passed_plausibility_review"
+        },
+        {
+          "count": 290,
+          "reason": "oss_recommendable"
+        },
+        {
+          "count": 161,
+          "reason": "stale_no_meaningful_activity_12_months"
+        },
+        {
+          "count": 83,
+          "reason": "review: job match not yet desk-reviewed"
+        },
+        {
+          "count": 80,
+          "reason": "no_recognised_open_source_licence"
+        },
+        {
+          "count": 41,
+          "reason": "evidence_not_contradicted"
+        },
+        {
+          "count": 34,
+          "reason": "archived"
+        },
+        {
+          "count": 30,
+          "reason": "oss_live_verified"
+        },
+        {
+          "count": 29,
+          "reason": "repository_identity_changed_since_listed"
+        },
+        {
+          "count": 24,
+          "reason": "repository_not_found"
+        }
+      ],
+      "title": "Relationships validated (provenance, catalogue, live, plausibility)"
+    },
+    {
+      "detail": {
+        "cap_per_saas": 2,
+        "oss_distinct_products": 688,
+        "oss_projects": 689,
+        "saas_added_beyond_floor": 29,
+        "saas_products": 403,
+        "saas_target_is": "floor",
+        "targets": {
+          "edges_max": 400,
+          "edges_min": 300,
+          "oss_minimum": 250,
+          "saas_target": 100
+        }
+      },
+      "id": "launch_selection",
+      "in": 2153,
+      "note": "stopped are validated relationships outside the launch set: below the SaaS cut-off, past the per-product cap, or a second repository of the same product (docs/OBSERVABILITY.md, lineage)",
+      "out": 1633,
+      "stopped": 520,
+      "title": "Launch selection (SaaS floor, OSS minimum, edges cap)"
+    },
+    {
+      "id": "export_guard",
+      "in": 1633,
+      "out": 1633,
+      "stopped": 0,
+      "stopped_by_reason": [
+        {
+          "count": 0,
+          "reason": "share_alike_only"
+        }
+      ],
+      "title": "Licence export guard (share-alike-only claims withheld)"
+    },
+    {
+      "detail": {
+        "counts": {
+          "catalogue_entries": 500,
+          "catalogue_none_yet": 124,
+          "catalogue_ok": 218,
+          "catalogue_partial": 158,
+          "oss_projects": 689,
+          "recommendation_gate_evaluated": 1632,
+          "recommendation_gate_failed": 340,
+          "recommendation_gate_passed": 1292,
+          "recommended_relationships": 1292,
+          "relationships": 1633,
+          "saas_products": 403,
+          "supported_saas": 376,
+          "supported_saas_ok": 218
+        },
+        "dataset_version": "c06f7269d2ae99e1",
+        "recommended_relationships": 1292
+      },
+      "id": "canonical",
+      "in": 1633,
+      "out": 1633,
+      "stopped": 0,
+      "title": "Canonical layer and read surface"
+    }
+  ],
+  "started_at": "2026-12-18T02:32:43Z",
+  "status": "succeeded",
+  "trigger": "manual"
+}

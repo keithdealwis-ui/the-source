@@ -3,23 +3,22 @@
   "catalogue": {
     "audience": "b2c",
     "rank": 281,
-    "reason": "7 recommendations passed the full evaluation",
+    "reason": "8 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "5efed0810167e09b",
+  "dataset_version": "c06f7269d2ae99e1",
   "last_checked": {
-    "newest": "2026-12-04T23:47:38Z",
-    "oldest": "2026-12-04T23:47:38Z"
+    "newest": "2026-12-18T02:32:44Z",
+    "oldest": "2026-12-18T02:32:44Z"
   },
-  "more_available": 2,
+  "more_available": 3,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
-      "intake",
-      "job_match"
+      "intake"
     ]
   },
   "recommendations": [
@@ -31,11 +30,11 @@
           "provenance": [
             {
               "locator": "data/intake/admitted/promotion-71bc3ea8c02268c1.json",
-              "source_commit": "33db503117066c85d1756fd0a7cad799d45ac623",
+              "source_commit": "47b27379d2207237924e583e7b8654101512c144",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -79,7 +78,7 @@
         "tag": "v0.2.1"
       },
       "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "openmotion",
       "note": {
@@ -114,7 +113,7 @@
       "sources": [
         "intake"
       ],
-      "stars": 18744
+      "stars": 20216
     },
     {
       "evidence": {
@@ -124,11 +123,11 @@
           "provenance": [
             {
               "locator": "data/intake/admitted/wr-4eed832829d02030.json",
-              "source_commit": "33db503117066c85d1756fd0a7cad799d45ac623",
+              "source_commit": "47b27379d2207237924e583e7b8654101512c144",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -164,13 +163,13 @@
         }
       },
       "github_url": "https://github.com/Augani/openreel-video",
-      "last_meaningful_activity_at": "2026-11-29T21:31:33Z",
+      "last_meaningful_activity_at": "2026-12-12T21:08:08Z",
       "latest_release": {
-        "published_at": "2026-11-29T21:31:33Z",
-        "tag": "v1.2.4"
+        "published_at": "2026-12-12T21:08:08Z",
+        "tag": "v2.0.1"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "openreel-video",
       "note": {
@@ -205,7 +204,7 @@
       "sources": [
         "intake"
       ],
-      "stars": 6699
+      "stars": 6815
     },
     {
       "evidence": {
@@ -215,11 +214,11 @@
           "provenance": [
             {
               "locator": "data/intake/admitted/wr-fb2d2bd0a3ddc544.json",
-              "source_commit": "33db503117066c85d1756fd0a7cad799d45ac623",
+              "source_commit": "47b27379d2207237924e583e7b8654101512c144",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -260,7 +259,7 @@
         "tag": "v0.3.6"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "CutVoke",
       "note": {
@@ -295,7 +294,7 @@
       "sources": [
         "intake"
       ],
-      "stars": 60
+      "stars": 76
     },
     {
       "evidence": {
@@ -304,12 +303,12 @@
           "evidence_class": "self_described",
           "provenance": [
             {
-              "locator": "data/intake/admitted/wr-393e67f87f676239.json",
-              "source_commit": "33db503117066c85d1756fd0a7cad799d45ac623",
+              "locator": "data/intake/admitted/promotion-fa9f9194e9b8a422.json",
+              "source_commit": "47b27379d2207237924e583e7b8654101512c144",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -324,9 +323,100 @@
           },
           "dimensions": {
             "core_use_case_coverage": 100.0,
-            "deployment_ownership": 46.2,
+            "deployment_ownership": 43.8,
             "ease_of_adoption": 60.0,
-            "economic_advantage": 17.0,
+            "economic_advantage": 45.0,
+            "feature_equivalence": 92.5,
+            "integrations_extensibility": 25.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 40.0
+          },
+          "evidence_families": [
+            "api",
+            "import",
+            "quickstart",
+            "self_host",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/jub0t/Concat",
+      "last_meaningful_activity_at": "2026-12-17T22:48:36Z",
+      "latest_release": {
+        "published_at": "2026-12-09T12:59:07Z",
+        "tag": "v0.2.14"
+      },
+      "licence_spdx": "AGPL-3.0",
+      "live_checked_at": "2026-12-18T02:32:44Z",
+      "maintenance_status": "active",
+      "name": "Concat",
+      "note": {
+        "gaps": [
+          "integrations and extensibility"
+        ],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "migration path"
+        ],
+        "text": "Strongest on core use-case coverage and migration path; weakest on integrations and extensibility."
+      },
+      "oss_id": "github.com/jub0t/concat",
+      "project_health": {
+        "band": "Healthy",
+        "confidence": 90.8,
+        "score": 76.9,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 4,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2026-12-18T02:32:44Z",
+        "score": 71.0,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/jub0t/Concat",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 28186
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-393e67f87f676239.json",
+              "source_commit": "47b27379d2207237924e583e7b8654101512c144",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-18T02:32:44Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 50.0,
+            "ease_of_adoption": 60.0,
+            "economic_advantage": 20.0,
             "feature_equivalence": 100.0,
             "integrations_extensibility": 25.0,
             "migration_friction": 100.0,
@@ -343,13 +433,13 @@
         }
       },
       "github_url": "https://github.com/Comett1225/AbsentMotion",
-      "last_meaningful_activity_at": "2026-11-29T08:31:27Z",
+      "last_meaningful_activity_at": "2026-12-18T02:27:46Z",
       "latest_release": {
-        "published_at": "2026-11-29T08:31:27Z",
-        "tag": "v5.4.1"
+        "published_at": "2026-12-15T18:36:51Z",
+        "tag": "v5.6.4"
       },
-      "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "licence_spdx": "Apache-2.0",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "AbsentMotion",
       "note": {
@@ -367,16 +457,16 @@
       "oss_id": "github.com/comett1225/absentmotion",
       "project_health": {
         "band": "Healthy",
-        "confidence": 88.1,
-        "score": 76.9,
+        "confidence": 90.8,
+        "score": 81.4,
         "trajectory": "Insufficient history"
       },
-      "rank": 4,
+      "rank": 5,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
-        "evaluated_at": "2026-11-26T04:54:32Z",
-        "score": 73.0,
+        "evaluated_at": "2026-12-18T02:32:44Z",
+        "score": 73.5,
         "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/Comett1225/AbsentMotion",
@@ -387,94 +477,7 @@
       "sources": [
         "intake"
       ],
-      "stars": 129
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": false,
-          "evidence_class": "job_matched",
-          "provenance": [
-            {
-              "locator": "data/job_match/ledger.json#github.com/mltframework/shotcut",
-              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
-              "source_id": "job_match"
-            }
-          ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
-        },
-        "replacement_fit": {
-          "caps": [],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [],
-            "corroborated": false,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 85.0,
-            "ease_of_adoption": 71.4,
-            "economic_advantage": 34.0,
-            "feature_equivalence": 16.7,
-            "integrations_extensibility": 100.0,
-            "migration_friction": null,
-            "production_commercial_readiness": 100.0
-          },
-          "evidence_families": [
-            "demo",
-            "plugins",
-            "quickstart"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/mltframework/shotcut",
-      "last_meaningful_activity_at": "2026-11-29T15:53:56Z",
-      "latest_release": {
-        "published_at": "2026-11-16T21:01:18Z",
-        "tag": "v26.11.15"
-      },
-      "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
-      "maintenance_status": "active",
-      "name": "Shotcut",
-      "note": {
-        "gaps": [
-          "feature parity",
-          "cost advantage"
-        ],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "integrations and extensibility"
-        ],
-        "text": "Strongest on core use-case coverage and integrations and extensibility; weakest on feature parity and cost advantage."
-      },
-      "oss_id": "github.com/mltframework/shotcut",
-      "project_health": {
-        "band": "Exceptional",
-        "confidence": 96.6,
-        "score": 87.9,
-        "trajectory": "Stable"
-      },
-      "rank": 5,
-      "replacement_fit": {
-        "caps": [],
-        "confidence": 81.5,
-        "evaluated_at": "2026-11-24T18:47:13Z",
-        "score": 76.0,
-        "score_version": "1.4.0"
-      },
-      "repo_url": "https://github.com/mltframework/shotcut",
-      "self_hosting": {
-        "basis": "no self-hosting evidence found; not evidence of absence",
-        "self_hostable": null
-      },
-      "sources": [
-        "job_match"
-      ],
-      "stars": 15863
+      "stars": 211
     }
   ],
   "saas": {

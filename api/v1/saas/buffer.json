@@ -9,10 +9,10 @@
     ],
     "status": "ok"
   },
-  "dataset_version": "5efed0810167e09b",
+  "dataset_version": "c06f7269d2ae99e1",
   "last_checked": {
-    "newest": "2026-12-04T23:47:38Z",
-    "oldest": "2026-12-04T23:47:38Z"
+    "newest": "2026-12-18T02:32:44Z",
+    "oldest": "2026-12-18T02:32:44Z"
   },
   "more_available": 1,
   "provenance": {
@@ -20,6 +20,7 @@
     "sources": [
       "diegoleme",
       "fossalt",
+      "intake",
       "job_match",
       "opensaasdirectory",
       "runacapital",
@@ -44,7 +45,7 @@
               "source_id": "fossalt"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -84,13 +85,13 @@
         }
       },
       "github_url": "https://github.com/getopenpost/openpost",
-      "last_meaningful_activity_at": "2026-12-04T21:02:25Z",
+      "last_meaningful_activity_at": "2026-12-17T23:03:10Z",
       "latest_release": {
-        "published_at": "2026-12-04T21:02:25Z",
-        "tag": "v9.2.1"
+        "published_at": "2026-12-17T18:08:45Z",
+        "tag": "v9.19.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "OpenPost",
       "note": {
@@ -126,7 +127,7 @@
         "diegoleme",
         "fossalt"
       ],
-      "stars": 1033
+      "stars": 1154
     },
     {
       "evidence": {
@@ -150,7 +151,7 @@
               "source_id": "opensaasdirectory"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -189,13 +190,13 @@
         }
       },
       "github_url": "https://github.com/gitroomhq/postiz-app",
-      "last_meaningful_activity_at": "2026-11-27T11:01:40Z",
+      "last_meaningful_activity_at": "2026-12-18T02:19:14Z",
       "latest_release": {
-        "published_at": "2026-11-13T18:28:23Z",
-        "tag": "v2.26.0"
+        "published_at": "2026-12-18T02:16:48Z",
+        "tag": "v2.29.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "Postiz",
       "note": {
@@ -232,27 +233,28 @@
         "runacapital",
         "opensaasdirectory"
       ],
-      "stars": 43065
+      "stars": 44058
     },
     {
       "evidence": {
         "relationship": {
           "corroborated": false,
-          "evidence_class": "listed",
+          "evidence_class": "self_described",
           "provenance": [
             {
-              "locator": "README.md#L753",
-              "source_commit": "5008048500e9a7856862ea87e2be30ac0048e1c8",
-              "source_id": "solvohq"
+              "locator": "data/intake/admitted/wr-da661abbff7597c8.json",
+              "source_commit": "47b27379d2207237924e583e7b8654101512c144",
+              "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
           "core_gate": "passed",
           "corroboration": {
             "basis": [
+              "self_described",
               "readme_names_product"
             ],
             "corroborated": true,
@@ -260,68 +262,71 @@
           },
           "dimensions": {
             "core_use_case_coverage": 100.0,
-            "deployment_ownership": 100.0,
-            "ease_of_adoption": 56.1,
-            "economic_advantage": 40.0,
-            "feature_equivalence": 61.7,
-            "integrations_extensibility": 100.0,
+            "deployment_ownership": 43.8,
+            "ease_of_adoption": 100.0,
+            "economic_advantage": 60.0,
+            "feature_equivalence": 100.0,
+            "integrations_extensibility": 25.0,
             "migration_friction": 100.0,
-            "production_commercial_readiness": 100.0
+            "production_commercial_readiness": 60.0
           },
           "evidence_families": [
             "api",
             "demo",
+            "import",
             "multi_user",
-            "plugins",
             "quickstart",
+            "self_host",
             "support"
           ],
-          "scoring_path": "full_lane"
+          "scoring_path": "single_project"
         }
       },
-      "github_url": "https://github.com/inovector/mixpost",
-      "last_meaningful_activity_at": "2026-03-16T10:06:21Z",
+      "github_url": "https://github.com/WorldInnovationsDepartment/sendcast",
+      "last_meaningful_activity_at": "2026-12-16T15:47:03Z",
       "latest_release": {
-        "published_at": "2026-03-16T10:06:21Z",
-        "tag": "2.6.0"
+        "published_at": "2026-12-16T15:47:03Z",
+        "tag": "v0.6.2"
       },
-      "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-04T23:47:38Z",
-      "maintenance_status": "maintained",
-      "name": "Mixpost",
+      "licence_spdx": "AGPL-3.0",
+      "live_checked_at": "2026-12-18T02:32:44Z",
+      "maintenance_status": "active",
+      "name": "sendcast",
       "note": {
-        "gaps": [],
+        "gaps": [
+          "integrations and extensibility"
+        ],
         "origin": "derived",
         "strengths": [
           "core use-case coverage",
-          "self-hosting and data ownership"
+          "ease of adoption"
         ],
-        "text": "Strongest on core use-case coverage and self-hosting and data ownership."
+        "text": "Strongest on core use-case coverage and ease of adoption; weakest on integrations and extensibility."
       },
-      "oss_id": "github.com/inovector/mixpost",
+      "oss_id": "github.com/worldinnovationsdepartment/sendcast",
       "project_health": {
-        "band": "Developing",
-        "confidence": 96.6,
-        "score": 66.0,
-        "trajectory": "Declining"
+        "band": "Healthy",
+        "confidence": 90.0,
+        "score": 75.9,
+        "trajectory": "Insufficient history"
       },
       "rank": 3,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
-        "evaluated_at": "2026-09-29T18:28:27Z",
-        "score": 84.7,
-        "score_version": "1.3.0"
+        "evaluated_at": "2026-12-18T02:32:44Z",
+        "score": 80.9,
+        "score_version": "1.4.0"
       },
-      "repo_url": "https://github.com/inovector/mixpost",
+      "repo_url": "https://github.com/WorldInnovationsDepartment/sendcast",
       "self_hosting": {
-        "basis": "container image or self-hosting evidence found",
+        "basis": "self-hosting documented in the project's README",
         "self_hostable": true
       },
       "sources": [
-        "solvohq"
+        "intake"
       ],
-      "stars": 3980
+      "stars": 5
     },
     {
       "evidence": {
@@ -335,7 +340,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -378,7 +383,7 @@
       "last_meaningful_activity_at": "2026-11-17T13:23:21Z",
       "latest_release": null,
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "brightbean-studio",
       "note": {
@@ -413,7 +418,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 2705
+      "stars": 2733
     },
     {
       "evidence": {
@@ -427,7 +432,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -461,13 +466,13 @@
         }
       },
       "github_url": "https://github.com/cogsend/cogsend",
-      "last_meaningful_activity_at": "2026-11-27T16:25:51Z",
+      "last_meaningful_activity_at": "2026-12-14T01:59:22Z",
       "latest_release": {
-        "published_at": "2026-11-27T16:25:51Z",
-        "tag": "v1.32.3"
+        "published_at": "2026-12-14T01:59:22Z",
+        "tag": "v1.34.1"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "cogsend",
       "note": {
@@ -502,7 +507,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 313
+      "stars": 319
     }
   ],
   "saas": {

@@ -3,28 +3,122 @@
   "catalogue": {
     "audience": "b2b",
     "rank": 28,
-    "reason": "6 recommendations passed the full evaluation",
+    "reason": "7 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "5efed0810167e09b",
+  "dataset_version": "c06f7269d2ae99e1",
   "last_checked": {
-    "newest": "2026-12-04T23:47:38Z",
-    "oldest": "2026-12-04T23:47:38Z"
+    "newest": "2026-12-18T02:32:44Z",
+    "oldest": "2026-12-18T02:32:44Z"
   },
-  "more_available": 1,
+  "more_available": 2,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
       "btwso",
       "diegoleme",
+      "intake",
       "job_match",
       "opensaasdirectory"
     ]
   },
   "recommendations": [
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-34d400c6235fd0db.json",
+              "source_commit": "47b27379d2207237924e583e7b8654101512c144",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-18T02:32:44Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 75.0,
+            "ease_of_adoption": 100.0,
+            "economic_advantage": 80.0,
+            "feature_equivalence": 92.5,
+            "integrations_extensibility": 25.0,
+            "migration_friction": 66.7,
+            "production_commercial_readiness": 60.0
+          },
+          "evidence_families": [
+            "data_ownership",
+            "demo",
+            "import",
+            "multi_user",
+            "plugins",
+            "quickstart",
+            "self_host",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/criptogus/agentic-crm",
+      "last_meaningful_activity_at": "2026-12-14T12:49:04Z",
+      "latest_release": {
+        "published_at": "2026-12-12T17:32:06Z",
+        "tag": "v0.30.0"
+      },
+      "licence_spdx": "Apache-2.0",
+      "live_checked_at": "2026-12-18T02:32:44Z",
+      "maintenance_status": "active",
+      "name": "agentic-crm",
+      "note": {
+        "gaps": [
+          "integrations and extensibility"
+        ],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "ease of adoption"
+        ],
+        "text": "Strongest on core use-case coverage and ease of adoption; weakest on integrations and extensibility."
+      },
+      "oss_id": "github.com/criptogus/agentic-crm",
+      "project_health": {
+        "band": "Healthy",
+        "confidence": 90.0,
+        "score": 77.9,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 1,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2026-12-18T02:32:44Z",
+        "score": 80.5,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/criptogus/agentic-crm",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 8
+    },
     {
       "evidence": {
         "relationship": {
@@ -42,7 +136,7 @@
               "source_id": "diegoleme"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -81,14 +175,14 @@
         }
       },
       "github_url": "https://github.com/customermates/customermates",
-      "last_meaningful_activity_at": "2026-11-20T08:46:50Z",
+      "last_meaningful_activity_at": "2026-12-16T08:27:28Z",
       "latest_release": {
-        "published_at": "2026-03-27T13:16:42Z",
-        "tag": "v.1.1.0"
+        "published_at": "2026-12-16T08:27:28Z",
+        "tag": "v1.4.0"
       },
       "licence_disclosure": "open core: recommendation covers the AGPL-3.0-only core; parts under Customermates Commercial License are excluded",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "Customermates",
       "note": {
@@ -107,7 +201,7 @@
         "score": 73.6,
         "trajectory": "Insufficient history"
       },
-      "rank": 1,
+      "rank": 2,
       "replacement_fit": {
         "caps": [],
         "confidence": 90.5,
@@ -124,7 +218,7 @@
         "opensaasdirectory",
         "diegoleme"
       ],
-      "stars": 224
+      "stars": 225
     },
     {
       "evidence": {
@@ -148,7 +242,7 @@
               "source_id": "diegoleme"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -183,14 +277,14 @@
         }
       },
       "github_url": "https://github.com/twentyhq/twenty",
-      "last_meaningful_activity_at": "2026-12-04T18:50:26Z",
+      "last_meaningful_activity_at": "2026-12-17T18:22:44Z",
       "latest_release": {
-        "published_at": "2026-12-04T11:23:51Z",
-        "tag": "sdk/v2.67.0"
+        "published_at": "2026-12-16T22:13:31Z",
+        "tag": "sdk/v2.73.0"
       },
       "licence_disclosure": "open core: recommendation covers the AGPL-3.0 core; parts under Twenty commercial licence are excluded",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "Twenty",
       "note": {
@@ -212,7 +306,7 @@
         "score": 92.7,
         "trajectory": "Rising"
       },
-      "rank": 2,
+      "rank": 3,
       "replacement_fit": {
         "caps": [],
         "confidence": 95.0,
@@ -230,7 +324,7 @@
         "btwso",
         "diegoleme"
       ],
-      "stars": 61896
+      "stars": 62365
     },
     {
       "evidence": {
@@ -244,7 +338,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -287,7 +381,7 @@
         "tag": "v1.44.0"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "Django-CRM",
       "note": {
@@ -306,7 +400,7 @@
         "score": 88.4,
         "trajectory": "Rising"
       },
-      "rank": 3,
+      "rank": 4,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
@@ -322,7 +416,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 2477
+      "stars": 2488
     },
     {
       "evidence": {
@@ -336,7 +430,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [
@@ -385,7 +479,7 @@
         "tag": "24.0.3"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "Dolibarr",
       "note": {
@@ -404,7 +498,7 @@
         "score": 91.9,
         "trajectory": "Rising"
       },
-      "rank": 4,
+      "rank": 5,
       "replacement_fit": {
         "caps": [
           {
@@ -426,107 +520,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 7928
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": false,
-          "evidence_class": "job_matched",
-          "provenance": [
-            {
-              "locator": "data/job_match/ledger.json#github.com/arnasdon/wacrm",
-              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
-              "source_id": "job_match"
-            }
-          ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
-        },
-        "replacement_fit": {
-          "caps": [
-            {
-              "cap": 80.0,
-              "id": "uncorroborated_pairing",
-              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name HubSpot as what it replaces"
-            }
-          ],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [],
-            "corroborated": false,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 75.0,
-            "ease_of_adoption": 100.0,
-            "economic_advantage": 80.0,
-            "feature_equivalence": 100.0,
-            "integrations_extensibility": 75.0,
-            "migration_friction": 66.7,
-            "production_commercial_readiness": 50.0
-          },
-          "evidence_families": [
-            "api",
-            "data_ownership",
-            "demo",
-            "import",
-            "multi_user",
-            "plugins",
-            "quickstart",
-            "self_host",
-            "support",
-            "webhook"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/ArnasDon/wacrm",
-      "last_meaningful_activity_at": "2026-11-17T20:33:00Z",
-      "latest_release": null,
-      "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-04T23:47:38Z",
-      "maintenance_status": "active",
-      "name": "wacrm",
-      "note": {
-        "gaps": [],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "ease of adoption"
-        ],
-        "text": "Strongest on core use-case coverage and ease of adoption."
-      },
-      "oss_id": "github.com/arnasdon/wacrm",
-      "project_health": {
-        "band": "Healthy",
-        "confidence": 89.7,
-        "score": 77.1,
-        "trajectory": "Insufficient history"
-      },
-      "rank": 5,
-      "replacement_fit": {
-        "caps": [
-          {
-            "cap": 80.0,
-            "id": "uncorroborated_pairing",
-            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name HubSpot as what it replaces"
-          }
-        ],
-        "confidence": 84.5,
-        "evaluated_at": "2026-10-18T02:47:20Z",
-        "score": 80.0,
-        "score_version": "1.3.0"
-      },
-      "repo_url": "https://github.com/ArnasDon/wacrm",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "job_match"
-      ],
-      "stars": 2948
+      "stars": 7987
     }
   ],
   "saas": {

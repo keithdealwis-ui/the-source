@@ -3,21 +3,22 @@
   "catalogue": {
     "audience": "b2b",
     "rank": 442,
-    "reason": "1 of the 3 recommendations needed have passed the full evaluation",
+    "reason": "2 of the 3 recommendations needed have passed the full evaluation",
     "reasons": [
       "fewer_than_minimum"
     ],
     "status": "partial"
   },
-  "dataset_version": "5efed0810167e09b",
+  "dataset_version": "c06f7269d2ae99e1",
   "last_checked": {
-    "newest": "2026-12-04T23:47:38Z",
-    "oldest": "2026-12-04T23:47:38Z"
+    "newest": "2026-12-18T02:32:44Z",
+    "oldest": "2026-12-18T02:32:44Z"
   },
   "more_available": 0,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
+      "intake",
       "runacapital"
     ]
   },
@@ -34,7 +35,7 @@
               "source_id": "runacapital"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -70,13 +71,13 @@
         }
       },
       "github_url": "https://github.com/livekit/livekit",
-      "last_meaningful_activity_at": "2026-11-24T13:51:26Z",
+      "last_meaningful_activity_at": "2026-12-17T18:39:30Z",
       "latest_release": {
-        "published_at": "2026-10-25T09:45:31Z",
-        "tag": "v1.13.11"
+        "published_at": "2026-12-16T11:44:03Z",
+        "tag": "v1.14.1"
       },
       "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "LiveKit",
       "note": {
@@ -111,7 +112,99 @@
       "sources": [
         "runacapital"
       ],
-      "stars": 22520
+      "stars": 22733
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-19a2d5ad6b4dfb4f.json",
+              "source_commit": "47b27379d2207237924e583e7b8654101512c144",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-18T02:32:44Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 62.5,
+            "deployment_ownership": 75.0,
+            "ease_of_adoption": 100.0,
+            "economic_advantage": 80.0,
+            "feature_equivalence": 33.3,
+            "integrations_extensibility": 50.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 50.0
+          },
+          "evidence_families": [
+            "api",
+            "cloud_option",
+            "demo",
+            "import",
+            "multi_user",
+            "plugins",
+            "quickstart",
+            "self_host",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/sajalchandaiya/SelfRTC",
+      "last_meaningful_activity_at": "2026-12-07T10:07:32Z",
+      "latest_release": null,
+      "licence_spdx": "Apache-2.0",
+      "live_checked_at": "2026-12-18T02:32:44Z",
+      "maintenance_status": "active",
+      "name": "SelfRTC",
+      "note": {
+        "gaps": [
+          "feature parity"
+        ],
+        "origin": "derived",
+        "strengths": [
+          "ease of adoption",
+          "migration path"
+        ],
+        "text": "Strongest on ease of adoption and migration path; weakest on feature parity."
+      },
+      "oss_id": "github.com/sajalchandaiya/selfrtc",
+      "project_health": {
+        "band": "Developing",
+        "confidence": 85.1,
+        "score": 60.7,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 2,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2026-12-18T02:32:44Z",
+        "score": 67.1,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/sajalchandaiya/SelfRTC",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 1
     }
   ],
   "saas": {
@@ -125,7 +218,8 @@
   "scoring": {
     "methodology": "docs/METHODOLOGY.md",
     "score_version": [
-      "1.3.0"
+      "1.3.0",
+      "1.4.0"
     ]
   },
   "status": "insufficient_recommendations"

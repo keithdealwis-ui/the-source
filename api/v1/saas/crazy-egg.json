@@ -9,10 +9,10 @@
     ],
     "status": "partial"
   },
-  "dataset_version": "5efed0810167e09b",
+  "dataset_version": "c06f7269d2ae99e1",
   "last_checked": {
-    "newest": "2026-12-04T23:47:38Z",
-    "oldest": "2026-12-04T23:47:38Z"
+    "newest": "2026-12-18T02:32:44Z",
+    "oldest": "2026-12-18T02:32:44Z"
   },
   "more_available": 0,
   "provenance": {
@@ -34,10 +34,16 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
-          "caps": [],
+          "caps": [
+            {
+              "cap": 80.0,
+              "id": "uncorroborated_pairing",
+              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Crazy Egg as what it replaces"
+            }
+          ],
           "core_gate": "passed",
           "corroboration": {
             "basis": [],
@@ -52,7 +58,7 @@
             "feature_equivalence": 50.0,
             "integrations_extensibility": 50.0,
             "migration_friction": 66.7,
-            "production_commercial_readiness": 60.0
+            "production_commercial_readiness": 80.0
           },
           "evidence_families": [
             "api",
@@ -77,7 +83,7 @@
       },
       "licence_disclosure": "open core: recommendation covers the MIT core; parts under PostHog EE licence are excluded",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "PostHog",
       "note": {
@@ -92,16 +98,22 @@
       "oss_id": "github.com/posthog/posthog",
       "project_health": {
         "band": "Exceptional",
-        "confidence": 92.1,
-        "score": 94.1,
+        "confidence": 95.0,
+        "score": 96.5,
         "trajectory": "Rising"
       },
       "rank": 1,
       "replacement_fit": {
-        "caps": [],
+        "caps": [
+          {
+            "cap": 80.0,
+            "id": "uncorroborated_pairing",
+            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Crazy Egg as what it replaces"
+          }
+        ],
         "confidence": 84.5,
-        "evaluated_at": "2026-11-24T18:47:13Z",
-        "score": 78.2,
+        "evaluated_at": "2026-12-18T02:32:44Z",
+        "score": 80.0,
         "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/PostHog/posthog",
@@ -112,7 +124,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 41369
+      "stars": 41618
     }
   ],
   "saas": {

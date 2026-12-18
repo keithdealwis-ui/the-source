@@ -9,10 +9,10 @@
     ],
     "status": "ok"
   },
-  "dataset_version": "5efed0810167e09b",
+  "dataset_version": "c06f7269d2ae99e1",
   "last_checked": {
-    "newest": "2026-12-04T23:47:38Z",
-    "oldest": "2026-12-04T23:47:38Z"
+    "newest": "2026-12-18T02:32:44Z",
+    "oldest": "2026-12-18T02:32:44Z"
   },
   "more_available": 1,
   "provenance": {
@@ -35,7 +35,7 @@
               "source_id": "btwso"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [
@@ -74,10 +74,13 @@
         }
       },
       "github_url": "https://github.com/zammad/zammad",
-      "last_meaningful_activity_at": "2026-12-03T10:46:15Z",
-      "latest_release": null,
+      "last_meaningful_activity_at": "2026-12-17T22:23:50Z",
+      "latest_release": {
+        "published_at": "2026-12-07T10:49:09Z",
+        "tag": "7.3.1"
+      },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "Zammad",
       "note": {
@@ -118,187 +121,7 @@
       "sources": [
         "btwso"
       ],
-      "stars": 6176
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": false,
-          "evidence_class": "job_matched",
-          "provenance": [
-            {
-              "locator": "data/job_match/ledger.json#github.com/freescout-help-desk/freescout",
-              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
-              "source_id": "job_match"
-            }
-          ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
-        },
-        "replacement_fit": {
-          "caps": [],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [],
-            "corroborated": false,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 68.8,
-            "ease_of_adoption": 58.3,
-            "economic_advantage": 60.0,
-            "feature_equivalence": 50.0,
-            "integrations_extensibility": 75.0,
-            "migration_friction": 66.7,
-            "production_commercial_readiness": 100.0
-          },
-          "evidence_families": [
-            "api",
-            "data_ownership",
-            "demo",
-            "import",
-            "multi_user",
-            "plugins",
-            "quickstart",
-            "self_host",
-            "sso",
-            "support"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/freescout-help-desk/freescout",
-      "last_meaningful_activity_at": "2026-11-28T04:51:20Z",
-      "latest_release": {
-        "published_at": "2026-11-28T04:51:20Z",
-        "tag": "1.8.253"
-      },
-      "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
-      "maintenance_status": "active",
-      "name": "FreeScout",
-      "note": {
-        "gaps": [],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "production readiness"
-        ],
-        "text": "Strongest on core use-case coverage and production readiness."
-      },
-      "oss_id": "github.com/freescout-help-desk/freescout",
-      "project_health": {
-        "band": "Exceptional",
-        "confidence": 96.6,
-        "score": 86.6,
-        "trajectory": "Rising"
-      },
-      "rank": 2,
-      "replacement_fit": {
-        "caps": [],
-        "confidence": 84.5,
-        "evaluated_at": "2026-11-21T23:02:35Z",
-        "score": 75.3,
-        "score_version": "1.3.0"
-      },
-      "repo_url": "https://github.com/freescout-help-desk/freescout",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "job_match"
-      ],
-      "stars": 4692
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": false,
-          "evidence_class": "job_matched",
-          "provenance": [
-            {
-              "locator": "data/job_match/ledger.json#github.com/frappe/helpdesk",
-              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
-              "source_id": "job_match"
-            }
-          ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
-        },
-        "replacement_fit": {
-          "caps": [],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [],
-            "corroborated": false,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 68.8,
-            "ease_of_adoption": 100.0,
-            "economic_advantage": 60.0,
-            "feature_equivalence": 61.7,
-            "integrations_extensibility": 50.0,
-            "migration_friction": 66.7,
-            "production_commercial_readiness": 60.0
-          },
-          "evidence_families": [
-            "api",
-            "cloud_option",
-            "demo",
-            "import",
-            "plugins",
-            "quickstart",
-            "self_host",
-            "support"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/frappe/helpdesk",
-      "last_meaningful_activity_at": "2026-12-04T09:48:42Z",
-      "latest_release": {
-        "published_at": "2026-12-04T09:37:27Z",
-        "tag": "v16.3.0"
-      },
-      "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
-      "maintenance_status": "active",
-      "name": "helpdesk",
-      "note": {
-        "gaps": [],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "ease of adoption"
-        ],
-        "text": "Strongest on core use-case coverage and ease of adoption."
-      },
-      "oss_id": "github.com/frappe/helpdesk",
-      "project_health": {
-        "band": "Exceptional",
-        "confidence": 95.0,
-        "score": 87.8,
-        "trajectory": "Rising"
-      },
-      "rank": 3,
-      "replacement_fit": {
-        "caps": [],
-        "confidence": 84.5,
-        "evaluated_at": "2026-11-28T01:24:55Z",
-        "score": 76.8,
-        "score_version": "1.4.0"
-      },
-      "repo_url": "https://github.com/frappe/helpdesk",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "job_match"
-      ],
-      "stars": 3531
+      "stars": 6214
     },
     {
       "evidence": {
@@ -312,7 +135,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [
@@ -353,13 +176,13 @@
         }
       },
       "github_url": "https://github.com/abhinavxd/libredesk",
-      "last_meaningful_activity_at": "2026-12-01T05:39:20Z",
+      "last_meaningful_activity_at": "2026-12-17T17:28:18Z",
       "latest_release": {
-        "published_at": "2026-11-14T14:02:19Z",
-        "tag": "v2.10.0-rc.3"
+        "published_at": "2026-12-02T18:11:08Z",
+        "tag": "v2.10.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "libredesk",
       "note": {
@@ -374,11 +197,11 @@
       "oss_id": "github.com/abhinavxd/libredesk",
       "project_health": {
         "band": "Healthy",
-        "confidence": 92.1,
-        "score": 81.5,
+        "confidence": 95.0,
+        "score": 82.1,
         "trajectory": "Rising"
       },
-      "rank": 4,
+      "rank": 2,
       "replacement_fit": {
         "caps": [
           {
@@ -388,9 +211,9 @@
           }
         ],
         "confidence": 84.5,
-        "evaluated_at": "2026-11-01T02:05:53Z",
+        "evaluated_at": "2026-12-18T02:32:44Z",
         "score": 80.0,
-        "score_version": "1.3.0"
+        "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/abhinavxd/libredesk",
       "self_hosting": {
@@ -400,7 +223,187 @@
       "sources": [
         "job_match"
       ],
-      "stars": 3258
+      "stars": 5418
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "job_matched",
+          "provenance": [
+            {
+              "locator": "data/job_match/ledger.json#github.com/freescout-help-desk/freescout",
+              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
+              "source_id": "job_match"
+            }
+          ],
+          "validated_as_of": "2026-12-18T02:32:44Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [],
+            "corroborated": false,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 68.8,
+            "ease_of_adoption": 58.3,
+            "economic_advantage": 60.0,
+            "feature_equivalence": 50.0,
+            "integrations_extensibility": 75.0,
+            "migration_friction": 66.7,
+            "production_commercial_readiness": 100.0
+          },
+          "evidence_families": [
+            "api",
+            "data_ownership",
+            "demo",
+            "import",
+            "multi_user",
+            "plugins",
+            "quickstart",
+            "self_host",
+            "sso",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/freescout-help-desk/freescout",
+      "last_meaningful_activity_at": "2026-12-17T09:30:20Z",
+      "latest_release": {
+        "published_at": "2026-12-12T05:05:04Z",
+        "tag": "1.8.255"
+      },
+      "licence_spdx": "AGPL-3.0",
+      "live_checked_at": "2026-12-18T02:32:44Z",
+      "maintenance_status": "active",
+      "name": "FreeScout",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "production readiness"
+        ],
+        "text": "Strongest on core use-case coverage and production readiness."
+      },
+      "oss_id": "github.com/freescout-help-desk/freescout",
+      "project_health": {
+        "band": "Exceptional",
+        "confidence": 96.6,
+        "score": 86.6,
+        "trajectory": "Rising"
+      },
+      "rank": 3,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 84.5,
+        "evaluated_at": "2026-11-21T23:02:35Z",
+        "score": 75.3,
+        "score_version": "1.3.0"
+      },
+      "repo_url": "https://github.com/freescout-help-desk/freescout",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "job_match"
+      ],
+      "stars": 4731
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "job_matched",
+          "provenance": [
+            {
+              "locator": "data/job_match/ledger.json#github.com/frappe/helpdesk",
+              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
+              "source_id": "job_match"
+            }
+          ],
+          "validated_as_of": "2026-12-18T02:32:44Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [],
+            "corroborated": false,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 68.8,
+            "ease_of_adoption": 100.0,
+            "economic_advantage": 60.0,
+            "feature_equivalence": 61.7,
+            "integrations_extensibility": 50.0,
+            "migration_friction": 66.7,
+            "production_commercial_readiness": 60.0
+          },
+          "evidence_families": [
+            "api",
+            "cloud_option",
+            "demo",
+            "import",
+            "plugins",
+            "quickstart",
+            "self_host",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/frappe/helpdesk",
+      "last_meaningful_activity_at": "2026-12-04T09:48:42Z",
+      "latest_release": {
+        "published_at": "2026-12-04T09:37:27Z",
+        "tag": "v16.3.0"
+      },
+      "licence_spdx": "AGPL-3.0",
+      "live_checked_at": "2026-12-18T02:32:44Z",
+      "maintenance_status": "active",
+      "name": "helpdesk",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "ease of adoption"
+        ],
+        "text": "Strongest on core use-case coverage and ease of adoption."
+      },
+      "oss_id": "github.com/frappe/helpdesk",
+      "project_health": {
+        "band": "Exceptional",
+        "confidence": 95.0,
+        "score": 87.8,
+        "trajectory": "Rising"
+      },
+      "rank": 4,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 84.5,
+        "evaluated_at": "2026-11-28T01:24:55Z",
+        "score": 76.8,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/frappe/helpdesk",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "job_match"
+      ],
+      "stars": 3553
     },
     {
       "evidence": {
@@ -414,7 +417,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -447,13 +450,13 @@
         }
       },
       "github_url": "https://github.com/Bytedesk/bytedesk",
-      "last_meaningful_activity_at": "2026-11-28T05:57:02Z",
+      "last_meaningful_activity_at": "2026-12-15T23:36:40Z",
       "latest_release": {
-        "published_at": "2026-11-28T05:57:02Z",
-        "tag": "v5.4.0"
+        "published_at": "2026-12-05T05:35:09Z",
+        "tag": "v5.5.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "active",
       "name": "bytedesk",
       "note": {
@@ -490,7 +493,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 542
+      "stars": 548
     }
   ],
   "saas": {

@@ -3,16 +3,17 @@
   "catalogue": {
     "audience": "both",
     "rank": 32,
-    "reason": "3 recommendations passed the full evaluation",
+    "reason": "2 of the 3 recommendations needed have passed the full evaluation; 4 fully evaluated relationships did not qualify as recommendations",
     "reasons": [
-      "full_evaluation"
+      "fewer_than_minimum",
+      "evaluated_not_recommended"
     ],
-    "status": "ok"
+    "status": "partial"
   },
-  "dataset_version": "5efed0810167e09b",
+  "dataset_version": "c06f7269d2ae99e1",
   "last_checked": {
-    "newest": "2026-12-04T23:47:38Z",
-    "oldest": "2026-12-04T23:47:38Z"
+    "newest": "2026-12-18T02:32:44Z",
+    "oldest": "2026-12-18T02:32:44Z"
   },
   "more_available": 0,
   "provenance": {
@@ -46,7 +47,7 @@
               "source_id": "altstack"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -81,7 +82,7 @@
         "tag": "v2.0.0-vscode"
       },
       "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "maintained",
       "name": "Continue",
       "note": {
@@ -120,7 +121,7 @@
         "diegoleme",
         "altstack"
       ],
-      "stars": 36619
+      "stars": 36698
     },
     {
       "evidence": {
@@ -134,7 +135,7 @@
               "source_id": "solvohq"
             }
           ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
+          "validated_as_of": "2026-12-18T02:32:44Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -171,7 +172,7 @@
         "tag": "v0.86.0"
       },
       "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-04T23:47:38Z",
+      "live_checked_at": "2026-12-18T02:32:44Z",
       "maintenance_status": "maintained",
       "name": "Aider",
       "note": {
@@ -208,117 +209,12 @@
       "sources": [
         "solvohq"
       ],
-      "stars": 50367
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": true,
-          "evidence_class": "listed",
-          "provenance": [
-            {
-              "locator": "README.md#L1019",
-              "source_commit": "5008048500e9a7856862ea87e2be30ac0048e1c8",
-              "source_id": "solvohq"
-            },
-            {
-              "locator": "README.md#L164",
-              "source_commit": "401bc408a04e8442ed9370156be98b408cfade16",
-              "source_id": "diegoleme"
-            },
-            {
-              "locator": "data/tools.json#slug=tabby;named_by=github-copilot",
-              "source_commit": "d0a17b81988f2ebd3f05369d51f76e27417d07e9",
-              "source_id": "altstack"
-            }
-          ],
-          "validated_as_of": "2026-12-04T23:47:38Z"
-        },
-        "replacement_fit": {
-          "caps": [],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [
-              "second_upstream_source",
-              "readme_names_product"
-            ],
-            "corroborated": true,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 50.0,
-            "ease_of_adoption": 100.0,
-            "economic_advantage": 80.0,
-            "feature_equivalence": 73.3,
-            "integrations_extensibility": 75.0,
-            "migration_friction": 66.7,
-            "production_commercial_readiness": 80.0
-          },
-          "evidence_families": [
-            "api",
-            "demo",
-            "multi_user",
-            "plugins",
-            "quickstart",
-            "self_host",
-            "sso",
-            "support"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/TabbyML/tabby",
-      "last_meaningful_activity_at": "2026-02-24T17:31:25Z",
-      "latest_release": {
-        "published_at": "2026-02-09T10:49:36Z",
-        "tag": "next-alpha"
-      },
-      "licence_disclosure": "open core: recommendation covers the Apache-2.0 core; parts under Tabby EE licence are excluded",
-      "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-04T23:47:38Z",
-      "maintenance_status": "maintained",
-      "name": "Tabby",
-      "note": {
-        "gaps": [],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "ease of adoption"
-        ],
-        "text": "Strongest on core use-case coverage and ease of adoption."
-      },
-      "oss_id": "github.com/tabbyml/tabby",
-      "project_health": {
-        "band": "Healthy",
-        "confidence": 96.6,
-        "score": 71.1,
-        "trajectory": "Declining"
-      },
-      "rank": 3,
-      "replacement_fit": {
-        "caps": [],
-        "confidence": 92.5,
-        "evaluated_at": "2026-10-18T02:47:20Z",
-        "score": 82.2,
-        "score_version": "1.3.0"
-      },
-      "repo_url": "https://github.com/TabbyML/tabby",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "solvohq",
-        "diegoleme",
-        "altstack"
-      ],
-      "stars": 33946
+      "stars": 50506
     }
   ],
   "saas": {
     "category": "AI coding assistant",
-    "compare_path": "/open-source/github-copilot-alternatives",
+    "compare_path": null,
     "domain": "github.com",
     "name": "GitHub Copilot",
     "saas_id": "github-copilot",
@@ -330,5 +226,5 @@
       "1.3.0"
     ]
   },
-  "status": "ok"
+  "status": "insufficient_recommendations"
 }

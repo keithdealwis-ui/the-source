@@ -1,6 +1,6 @@
 {
   "api_version": "v1",
-  "dataset_version": "5efed0810167e09b",
+  "dataset_version": "c06f7269d2ae99e1",
   "match_semantics": "Lowercase the page hostname and strip one leading \"www.\". A rule matches when its host equals the hostname (or the hostname ends with its host_suffix) and, if it has a path_prefix, the URL path equals the prefix or continues it at a \"/\" (a prefix that ends in \"/\" is a plain prefix). When several rules match, the most specific wins: one with a path_prefix beats one without, a longer path_prefix beats a shorter one, an exact host beats a host_suffix, a longer host_suffix beats a shorter one; remaining ties go to the first rule in file order.",
   "rules": [
     {
@@ -75,18 +75,8 @@
     },
     {
       "host_suffix": ".atlassian.net",
-      "path_prefix": "/jira/servicedesk",
-      "saas_id": "jira-service-management"
-    },
-    {
-      "host_suffix": ".atlassian.net",
       "path_prefix": "/secure",
       "saas_id": "jira"
-    },
-    {
-      "host_suffix": ".atlassian.net",
-      "path_prefix": "/servicedesk",
-      "saas_id": "jira-service-management"
     },
     {
       "host_suffix": ".atlassian.net",
@@ -475,10 +465,6 @@
       "saas_id": "acumatica"
     },
     {
-      "host": "admin.pubnub.com",
-      "saas_id": "pubnub"
-    },
-    {
       "host": "admin.shopify.com",
       "saas_id": "shopify"
     },
@@ -701,10 +687,6 @@
       "saas_id": "flutterflow"
     },
     {
-      "host": "app.frame.io",
-      "saas_id": "frame-io"
-    },
-    {
       "host": "app.frontapp.com",
       "saas_id": "front"
     },
@@ -788,10 +770,6 @@
     {
       "host": "app.mailgun.com",
       "saas_id": "mailgun"
-    },
-    {
-      "host": "app.mailjet.com",
-      "saas_id": "mailjet"
     },
     {
       "host": "app.mode.com",
@@ -982,11 +960,6 @@
     },
     {
       "host": "atlassian.com",
-      "path_prefix": "/software/jira/service-management",
-      "saas_id": "jira-service-management"
-    },
-    {
-      "host": "atlassian.com",
       "path_prefix": "/software/statuspage",
       "saas_id": "statuspage"
     },
@@ -1005,6 +978,10 @@
     {
       "host": "auth0.com",
       "saas_id": "auth0"
+    },
+    {
+      "host": "automate.browserstack.com",
+      "saas_id": "browserstack"
     },
     {
       "host": "aws.amazon.com",
@@ -1093,6 +1070,10 @@
     {
       "host": "brevo.com",
       "saas_id": "brevo"
+    },
+    {
+      "host": "browserstack.com",
+      "saas_id": "browserstack"
     },
     {
       "host": "bubble.io",
@@ -1701,8 +1682,8 @@
       "saas_id": "google-forms"
     },
     {
-      "host": "frame.io",
-      "saas_id": "frame-io"
+      "host": "formspree.io",
+      "saas_id": "formspree"
     },
     {
       "host": "framer.com",
@@ -1902,10 +1883,6 @@
       "saas_id": "instagram"
     },
     {
-      "host": "instapaper.com",
-      "saas_id": "instapaper"
-    },
-    {
       "host": "instatus.com",
       "saas_id": "instatus"
     },
@@ -1980,6 +1957,10 @@
     {
       "host": "linktree.com",
       "saas_id": "linktree"
+    },
+    {
+      "host": "live.browserstack.com",
+      "saas_id": "browserstack"
     },
     {
       "host": "livechat.com",
@@ -2098,10 +2079,6 @@
     {
       "host": "mailgun.com",
       "saas_id": "mailgun"
-    },
-    {
-      "host": "mailjet.com",
-      "saas_id": "mailjet"
     },
     {
       "host": "make.com",
@@ -2240,10 +2217,6 @@
     {
       "host": "newrelic.com",
       "saas_id": "new-relic"
-    },
-    {
-      "host": "next.frame.io",
-      "saas_id": "frame-io"
     },
     {
       "host": "next.waveapps.com",
@@ -2464,10 +2437,6 @@
       "saas_id": "buffer"
     },
     {
-      "host": "pubnub.com",
-      "saas_id": "pubnub"
-    },
-    {
       "host": "pusher.com",
       "saas_id": "pusher"
     },
@@ -2671,15 +2640,6 @@
       "saas_id": "snyk"
     },
     {
-      "host": "sonarcloud.io",
-      "saas_id": "sonarqube-cloud"
-    },
-    {
-      "host": "sonarsource.com",
-      "path_prefix": "/products/sonarcloud",
-      "saas_id": "sonarqube-cloud"
-    },
-    {
       "host": "splashtop.com",
       "saas_id": "splashtop"
     },
@@ -2710,15 +2670,6 @@
     {
       "host": "squareup.com",
       "saas_id": "square-point-of-sale"
-    },
-    {
-      "host": "stackoverflow.co",
-      "path_prefix": "/teams",
-      "saas_id": "stack-overflow-for-teams"
-    },
-    {
-      "host": "stackoverflowteams.com",
-      "saas_id": "stack-overflow-for-teams"
     },
     {
       "host": "statuscake.com",
