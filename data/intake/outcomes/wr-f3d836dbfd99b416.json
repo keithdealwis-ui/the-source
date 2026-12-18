@@ -1,0 +1,87 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-18T02:32:01Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "noobiekode/buckclips",
+      "created_at": "2026-12-17T10:22:44Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-18T02:32:01Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1500501320,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 112,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 9,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-17T20:46:39Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-17T20:46:34Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261217; 1 observation(s)",
+  "oss_id": "github.com/noobiekode/buckclips",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'opusclip' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/noobiekode/buckclips",
+  "request_id": "wr-f3d836dbfd99b416",
+  "saas_hint": "opusclip",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 85.9,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-18T02:32:01Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/noobiekode/buckclips",
+      "score": 65.4,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "open_core_markers",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-17T20:30:55Z",
+  "submitted_by": "waiting-room:grokbot"
+}

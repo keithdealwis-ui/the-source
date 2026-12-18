@@ -1,0 +1,85 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-18T02:32:05Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "KynTrLabs/velodm",
+      "created_at": "2026-12-17T16:43:48Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-18T02:32:05Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1500947595,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 6,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 2,
+        "tags_seen": 2
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-17T19:27:10Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-17T19:27:10Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261217; 1 observation(s)",
+  "oss_id": "github.com/kyntrlabs/velodm",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'internetdownloadmanager' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/kyntrlabs/velodm",
+  "request_id": "wr-e0fcd4c7e367f4fd",
+  "saas_hint": "internetdownloadmanager",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 84.3,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-18T02:32:05Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/kyntrlabs/velodm",
+      "score": 53.8,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-17T20:31:46Z",
+  "submitted_by": "waiting-room:grokbot"
+}

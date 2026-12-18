@@ -1,0 +1,86 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-18T02:31:45Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "ByEzel93/CrawlCraft",
+      "created_at": "2026-12-17T05:48:02Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-18T02:31:45Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1500216013,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 58,
+        "commits_inspected": 1,
+        "issues_closed_12m": 4,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-18T02:14:01Z",
+      "stars": 2
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-18T02:11:05Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 15
+    }
+  },
+  "note": "waiting-room batch wr-20261217; 1 observation(s)",
+  "oss_id": "github.com/byezel93/crawlcraft",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'screamingfrog' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/byezel93/crawlcraft",
+  "request_id": "wr-60d0da908c09cf37",
+  "saas_hint": "screamingfrog",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 89.2,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-18T02:31:45Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/byezel93/crawlcraft",
+      "score": 60.9,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-17T16:37:04Z",
+  "submitted_by": "waiting-room:grokbot"
+}
