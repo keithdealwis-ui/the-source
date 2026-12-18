@@ -164,7 +164,7 @@ SOFTWARE.
 
 ## keithdealwis-ui/the-source
 
-- Source: https://github.com/keithdealwis-ui/the-source/blob/main/data/intake/admitted/ at commit 47b27379d2207237924e583e7b8654101512c144
+- Source: https://github.com/keithdealwis-ui/the-source/blob/main/data/intake/admitted/ at commit f37f9ef43b825b0b12ed467da809c7d573d517ed
 - Licence: n/a (The Source's own assessment record)
 - Attribution: The Source intake ledger (data/intake/admitted/): relationships stated by each project in its own public repository and assessed by The Source
 

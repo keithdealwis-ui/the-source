@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T02:32:44Z",
+  "as_of": "2026-12-18T05:01:15Z",
   "field_origin": {
     "derived": "computed by The Source from live fields and config/policy.yaml",
     "imported": "copied from an upstream list at harvest; never refreshed; each value names its source",
@@ -69,12 +69,12 @@
       },
       "intake": {
         "decision": "allow",
-        "entries": 64,
-        "entries_with_saas_claim": 64,
+        "entries": 65,
+        "entries_with_saas_claim": 65,
         "harvested": true,
         "licence_file_sha256": "ccc2475e96c83d6774422c036d4e7b7f495de3522c25bd03f852d78edff5a022",
-        "pinned_commit": "47b27379d2207237924e583e7b8654101512c144",
-        "relationship_claims": 92,
+        "pinned_commit": "f37f9ef43b825b0b12ed467da809c7d573d517ed",
+        "relationship_claims": 93,
         "unparseable_files": 0
       },
       "job_match": {
@@ -118,19 +118,19 @@
         "unparseable_files": 0
       }
     },
-    "entries_read": 3677,
-    "relationship_claims_read": 6063
+    "entries_read": 3678,
+    "relationship_claims_read": 6064
   },
   "lanes": {
     "oss_projects": {
       "licence_exception": 30,
       "recommendable": 1475,
-      "rejected": 133
+      "rejected": 134
     },
     "relationships": {
       "licence_exception": 28,
       "recommendable": 2153,
-      "rejected": 3057
+      "rejected": 3058
     }
   },
   "launch": {
@@ -415,9 +415,9 @@
     "oss_distinct_products": 688,
     "oss_projects": 689,
     "preserve_served": {
-      "kept": 382,
-      "not_kept": 9,
-      "served_before": 391
+      "kept": 383,
+      "not_kept": 0,
+      "served_before": 383
     },
     "relationships": 1633,
     "relationships_corroborated_by_2plus_sources": 216,
@@ -464,9 +464,9 @@
   },
   "publication_status": "public",
   "reconciled": {
-    "oss_candidates": 1638,
-    "oss_candidates_before_identity_merge": 1663,
-    "relationship_candidates": 5238,
+    "oss_candidates": 1639,
+    "oss_candidates_before_identity_merge": 1664,
+    "relationship_candidates": 5239,
     "renamed_or_duplicate_repositories_merged": 25,
     "saas_products_named": 571
   },
@@ -480,7 +480,7 @@
       "not_a_repository": 8,
       "not_found": 15,
       "saas_not_in_catalogue": 243,
-      "unmaintained": 65
+      "unmaintained": 66
     },
     "by_reason": {
       "eligibility:archived": 9,
@@ -493,7 +493,7 @@
       "eligibility:no_recognised_open_source_licence;stale_no_meaningful_activity_12_months;repository_identity_changed_since_listed": 1,
       "eligibility:repository_identity_changed_since_listed": 7,
       "eligibility:repository_not_found": 15,
-      "eligibility:stale_no_meaningful_activity_12_months": 65,
+      "eligibility:stale_no_meaningful_activity_12_months": 66,
       "normalise:repo_url_not_a_repository": 8,
       "normalise:saas_not_in_catalogue": 243,
       "plausibility_review:.NET API docs static site generator; not an interactive API developer hub like ReadMe": 1,
@@ -2365,7 +2365,7 @@
       "plausibility_review:workbench front end for third-party image model APIs": 1,
       "plausibility_review:workflow engine programmed in code; not a no-code automation product": 1
     },
-    "total": 3292
+    "total": 3293
   },
   "review_queue": {
     "open": 8,
@@ -2375,15 +2375,15 @@
   "schema_version": "1.0.0",
   "verified": {
     "maintenance_status": {
-      "active": 1381,
-      "maintained": 141,
-      "stale": 94,
+      "active": 1384,
+      "maintained": 138,
+      "stale": 95,
       "unverified": 22
     },
     "oss_recommendable": 1475,
-    "oss_rejected": 163,
+    "oss_rejected": 164,
     "relationships_flagged_licence_exception": 28,
-    "relationships_rejected": 3057,
+    "relationships_rejected": 3058,
     "relationships_validated": 2153,
     "saas_with_validated_alternatives": 502
   }

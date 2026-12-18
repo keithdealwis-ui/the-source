@@ -10,10 +10,10 @@
     ],
     "status": "partial"
   },
-  "dataset_version": "c06f7269d2ae99e1",
+  "dataset_version": "df90ecf04ba1b897",
   "last_checked": {
-    "newest": "2026-12-18T02:32:44Z",
-    "oldest": "2026-12-18T02:32:44Z"
+    "newest": "2026-12-18T05:01:15Z",
+    "oldest": "2026-12-18T05:01:15Z"
   },
   "more_available": 0,
   "provenance": {
@@ -35,7 +35,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-18T02:32:44Z"
+          "validated_as_of": "2026-12-18T05:01:15Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -73,7 +73,7 @@
         "tag": "v0.98.1"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-18T02:32:44Z",
+      "live_checked_at": "2026-12-18T05:01:15Z",
       "maintenance_status": "active",
       "name": "docmost",
       "note": {
@@ -122,10 +122,16 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-18T02:32:44Z"
+          "validated_as_of": "2026-12-18T05:01:15Z"
         },
         "replacement_fit": {
-          "caps": [],
+          "caps": [
+            {
+              "cap": 80.0,
+              "id": "uncorroborated_pairing",
+              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Document360 as what it replaces"
+            }
+          ],
           "core_gate": "passed",
           "corroboration": {
             "basis": [],
@@ -135,7 +141,7 @@
           "dimensions": {
             "core_use_case_coverage": 100.0,
             "deployment_ownership": 71.2,
-            "ease_of_adoption": 80.0,
+            "ease_of_adoption": 100.0,
             "economic_advantage": 68.0,
             "feature_equivalence": 85.0,
             "integrations_extensibility": 50.0,
@@ -163,7 +169,7 @@
         "tag": "v1.10.0"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-18T02:32:44Z",
+      "live_checked_at": "2026-12-18T05:01:15Z",
       "maintenance_status": "active",
       "name": "wiki-go",
       "note": {
@@ -171,24 +177,30 @@
         "origin": "derived",
         "strengths": [
           "core use-case coverage",
-          "feature parity"
+          "ease of adoption"
         ],
-        "text": "Strongest on core use-case coverage and feature parity."
+        "text": "Strongest on core use-case coverage and ease of adoption."
       },
       "oss_id": "github.com/leomoon-studios/wiki-go",
       "project_health": {
-        "band": "Healthy",
+        "band": "Exceptional",
         "confidence": 96.6,
-        "score": 83.9,
-        "trajectory": "Stable"
+        "score": 85.2,
+        "trajectory": "Rising"
       },
       "rank": 2,
       "replacement_fit": {
-        "caps": [],
+        "caps": [
+          {
+            "cap": 80.0,
+            "id": "uncorroborated_pairing",
+            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Document360 as what it replaces"
+          }
+        ],
         "confidence": 84.5,
-        "evaluated_at": "2026-11-21T23:02:35Z",
-        "score": 79.9,
-        "score_version": "1.3.0"
+        "evaluated_at": "2026-12-18T05:01:15Z",
+        "score": 80.0,
+        "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/leomoon-studios/wiki-go",
       "self_hosting": {
@@ -212,7 +224,6 @@
   "scoring": {
     "methodology": "docs/METHODOLOGY.md",
     "score_version": [
-      "1.3.0",
       "1.4.0"
     ]
   },

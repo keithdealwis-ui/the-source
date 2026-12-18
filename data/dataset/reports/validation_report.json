@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T02:32:44Z",
+  "as_of": "2026-12-18T05:01:15Z",
   "checks": [
     {
       "criterion": 1,
@@ -28,7 +28,7 @@
       "failures": 0,
       "id": "schema.oss",
       "kind": "assertion",
-      "observed": 1638,
+      "observed": 1639,
       "ok": true
     },
     {
@@ -38,7 +38,7 @@
       "failures": 0,
       "id": "schema.edge",
       "kind": "assertion",
-      "observed": 5238,
+      "observed": 5239,
       "ok": true
     },
     {
@@ -57,7 +57,7 @@
         "not_a_repository": 8,
         "not_found": 15,
         "saas_not_in_catalogue": 243,
-        "unmaintained": 65
+        "unmaintained": 66
       },
       "ok": true
     },
@@ -81,7 +81,7 @@
       "failures": 0,
       "id": "provenance.edge",
       "kind": "assertion",
-      "observed": 5238,
+      "observed": 5239,
       "ok": true
     },
     {
@@ -91,7 +91,7 @@
       "failures": 0,
       "id": "provenance.oss",
       "kind": "assertion",
-      "observed": 1638,
+      "observed": 1639,
       "ok": true
     },
     {
@@ -138,7 +138,7 @@
           "piotrkulpinski/open-source-alternatives",
           "tycrek/degoogle"
         ],
-        "staged_claims": 3677
+        "staged_claims": 3678
       },
       "ok": true
     },
@@ -159,7 +159,7 @@
       "failures": 0,
       "id": "dedupe.oss_ids_unique",
       "kind": "assertion",
-      "observed": 1638,
+      "observed": 1639,
       "ok": true
     },
     {
@@ -169,7 +169,7 @@
       "failures": 0,
       "id": "dedupe.edge_ids_unique",
       "kind": "assertion",
-      "observed": 5238,
+      "observed": 5239,
       "ok": true
     },
     {
@@ -179,7 +179,7 @@
       "failures": 0,
       "id": "dedupe.one_record_per_repository",
       "kind": "assertion",
-      "observed": 1616,
+      "observed": 1617,
       "ok": true
     },
     {
@@ -306,12 +306,12 @@
         "oss_projects": {
           "licence_exception": 30,
           "recommendable": 1475,
-          "rejected": 133
+          "rejected": 134
         },
         "relationships": {
           "licence_exception": 28,
           "recommendable": 2153,
-          "rejected": 3057
+          "rejected": 3058
         }
       },
       "ok": true
@@ -334,9 +334,9 @@
       "id": "maintenance.classification_matches_definition",
       "kind": "assertion",
       "observed": {
-        "active": 1381,
-        "maintained": 141,
-        "stale": 94,
+        "active": 1384,
+        "maintained": 138,
+        "stale": 95,
         "unverified": 22
       },
       "ok": true
@@ -358,7 +358,7 @@
       "failures": 0,
       "id": "stars.do_not_change_any_verdict",
       "kind": "assertion",
-      "observed": 1638,
+      "observed": 1639,
       "ok": true
     },
     {
@@ -368,7 +368,7 @@
       "failures": 0,
       "id": "strategy.every_rejection_is_recorded",
       "kind": "assertion",
-      "observed": 163,
+      "observed": 164,
       "ok": true
     },
     {
@@ -378,7 +378,7 @@
       "failures": 0,
       "id": "origin.no_unlabelled_fields",
       "kind": "assertion",
-      "observed": 1638,
+      "observed": 1639,
       "ok": true
     },
     {
@@ -388,7 +388,7 @@
       "failures": 0,
       "id": "origin.live_matches_snapshot",
       "kind": "assertion",
-      "observed": 1638,
+      "observed": 1639,
       "ok": true
     },
     {
@@ -505,11 +505,11 @@
       "kind": "observation",
       "observed": {
         "examples": [
-          "github.com/stirling-tools/stirling-pdf (99095 stars: no_recognised_open_source_licence)",
-          "github.com/opendatalab/mineru (85351 stars: no_recognised_open_source_licence)",
-          "github.com/nomic-ai/gpt4all (77327 stars: stale_no_meaningful_activity_12_months)",
-          "github.com/pi-hole/pi-hole (62810 stars: no_recognised_open_source_licence)",
-          "github.com/pocketbase/pocketbase (61540 stars: archived)"
+          "github.com/stirling-tools/stirling-pdf (99100 stars: no_recognised_open_source_licence)",
+          "github.com/opendatalab/mineru (85365 stars: no_recognised_open_source_licence)",
+          "github.com/nomic-ai/gpt4all (77326 stars: stale_no_meaningful_activity_12_months)",
+          "github.com/pi-hole/pi-hole (62815 stars: no_recognised_open_source_licence)",
+          "github.com/pocketbase/pocketbase (61539 stars: archived)"
         ],
         "launch_projects_under_500_stars": 127,
         "rejected_with_10k_plus_stars": 39
@@ -521,11 +521,11 @@
       "id": "strategy.harvest_broad_reject_aggressive",
       "kind": "observation",
       "observed": {
-        "entries_read": 3677,
-        "oss_candidates": 1638,
+        "entries_read": 3678,
+        "oss_candidates": 1639,
         "oss_recommendable": 1475,
-        "rejections_recorded": 3292,
-        "relationship_claims_read": 6063,
+        "rejections_recorded": 3293,
+        "relationship_claims_read": 6064,
         "relationships_validated": 2153
       }
     }
