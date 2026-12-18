@@ -44,9 +44,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.SOURCE_GITHUB_TOKEN || github.token }}
           BATCH_URL: ${{ inputs.batch_url || 'https://source-mcp.de-alwis.com/intake/v1/batches/latest' }}
         run: |
+          # Print the outcome before failing: under bash -e a refused or unreachable batch used to end
+          # the step before `cat`, so the log never said which of the two it was.
+          rc=0
           python -m source_pipeline waiting-room consume --url "$BATCH_URL" \
-            --signers config/waiting_room_allowed_signers --receipt-dir data/intake/waiting_room > consume.json
+            --signers config/waiting_room_allowed_signers --receipt-dir data/intake/waiting_room > consume.json || rc=$?
           cat consume.json
+          exit $rc
 
       - name: Record the outcomes
         env:

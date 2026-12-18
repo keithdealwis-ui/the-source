@@ -121,7 +121,7 @@ def run(root: Path | None = None, determinism: bool = True) -> dict:
 
     # --- criterion 2: schema
     for defn, rows in (("saas_product", [(f"saas_products.jsonl:{i}", r) for i, r in enumerate(saas, 1)]),
-                       ("oss_project", [(f"oss_projects.jsonl:{i}", r) for i, r in enumerate(oss, 1)]),
+                       ("oss_project", [(f"oss_projects.jsonl:{i} ({r.get('oss_id')})", r) for i, r in enumerate(oss, 1)]),
                        ("relationship", [(f"relationships.jsonl:{i}", r) for i, r in enumerate(rels, 1)]),
                        ("api_index", [("api/v1/index.json", index)]),
                        ("api_domains", [("api/v1/domains.json", domains)]),
@@ -200,7 +200,8 @@ def run(root: Path | None = None, determinism: bool = True) -> dict:
     check("live_fields_present", 4, not bad_live, f"{len(bad_live)} bad, e.g. {bad_live[:3]}")
     missing_live = [p["oss_id"] for p in oss if p["host"] == "github.com" and
                     (p["live"]["stars"] is None or p["live"]["licence_spdx"] is None or p["live"]["pushed_at"] is None)]
-    check("project_live_fields_present", 4, not missing_live, f"{len(missing_live)} projects lack stars/licence/pushed_at")
+    check("project_live_fields_present", 4, not missing_live, f"{len(missing_live)} projects lack stars/licence/pushed_at"
+          + (f": {missing_live[:5]}" if missing_live else ""))
 
     # --- criterion 6: deterministic ordering and domain rules
     for sid, d in docs.items():

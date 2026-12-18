@@ -644,7 +644,10 @@ def work(run_id: str, result_path: Path) -> int:
         canonical.build()
         crep = canonical_validate.run()
         if not crep["ok"]:
-            raise CycleError(f"canonical validation failed: {[c['id'] for c in crep['checks'] if not c['ok']]}")
+            bad = [c for c in crep["checks"] if not c["ok"]]
+            for c in bad:  # the detail names the offending records; the id alone left a failure unexplained for days
+                print(f"canonical check {c['id']} failed: {str(c['detail'])[:2000]}", file=sys.stderr)
+            raise CycleError(f"canonical validation failed: {[c['id'] for c in bad]}")
         manifest = common.read_json(common.DATA / "canonical" / "MANIFEST.json")
         gate = manifest.get("recommendation_gate") or {}
         res["strategies"].append({"id": "recommendation_gate", "status": "ok", **gate})
