@@ -477,7 +477,7 @@ def select_launch(saas: dict, edges: list[dict], projects: dict, policy: dict, s
 
 def catalogue_served_before(policy: dict) -> set:
     """The relationships launch.catalogue_serving served in the previous build (data/dataset/relationships.jsonl),
-    which keep their places when launch.preserve_served is true. Empty when the rule is off or there is none."""
+    which stay served (keep their slot, not necessarily their position) when launch.preserve_served is true. Empty when the rule is off or there is none."""
     prev = common.DATASET / "relationships.jsonl"
     if not policy["launch"].get("preserve_served") or not prev.exists():
         return set()
@@ -495,11 +495,12 @@ def catalogue_serve(sel: dict, edges: list[dict], projects: dict, policy: dict, 
     the key is absent or not enabled: the dr-KEI-805-507e4f70 selection, unchanged. Recommendations come from the
     scores the build finds (data/scores/), so a pair fully evaluated after this build is served by the next one.
     With launch.preserve_served, a relationship served this way in `before` (the previous build) that still qualifies
-    keeps its place: a newly evaluated, higher-scoring candidate takes only the room that is left.
+    stays served: a newly evaluated, higher-scoring candidate takes only the room that is left. Being served before
+    decides what is served, never the order: positions follow the gate, then the score, so a rebuild is idempotent.
     With catalogue_serving.gate_first (KEI-961, Keith gate-KEI-961-aa90748c), relationships that pass the
     recommendation gate (rec_gate, config/policy.yaml recommendation_gate) are placed before any that fail it, so a
     preserved slot held by a gate-failing relationship yields to an unserved gate-passing one. Preserved gate-passing
-    relationships still come before new ones, so no recommended relationship is displaced."""
+    relationships are still selected before new ones, so no recommended relationship is displaced."""
     cs = policy["launch"].get("catalogue_serving") or {}
     sel["catalogue_served"] = []
     if not cs.get("enabled"):
