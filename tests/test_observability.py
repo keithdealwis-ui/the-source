@@ -159,9 +159,33 @@ def test_intake_report_follows_the_funnel_of_the_live_run():
     assert st["upstream_lists"]["in"] == len(summary["harvest"]["by_source"])
     reasons = st["eligibility"]["stopped_by_reason"]
     assert [r["count"] for r in reasons] == sorted((r["count"] for r in reasons), reverse=True)
-    assert rep["manual_intake"]["submissions"] == len(list((ROOT / "data" / "intake" / "outcomes").glob("*.json")))
+    ended = rec.get("ended_at") or "9999"
+    assert rep["manual_intake"]["submissions"] == sum(
+        1 for p in (ROOT / "data" / "intake" / "outcomes").glob("*.json")
+        if (common.read_json(p).get("assessed_at") or "") <= ended)
     committed = common.read_json(RUNS / "reports" / f"{rec['run_id']}.intake.json")
     assert {k: v for k, v in committed.items() if k != "change_from_previous"} == rep
+
+
+def test_intake_report_counts_only_intake_that_existed_when_the_run_ended(tmp_path):
+    # The waiting room commits intake outcomes daily after the cycle has written its report. Recounting them made the
+    # committed report disagree with a recomputation (and CI red) until the next successful cycle: for 11 days in
+    # Dec 2026. A run's report is what existed when it ended.
+    rec = max((r for r in O.records(RUNS) if r.get("status") == "succeeded"),
+              key=lambda r: (r.get("ended_at") or r.get("started_at") or "", r["run_id"]))
+    root = tmp_path / "root"
+    for sub in ("data/dataset", "data/canonical", "data/intake"):
+        shutil.copytree(ROOT / sub, root / sub)
+    before = O.intake_report(rec, root)["manual_intake"]
+    late = {"request_id": "wr-late", "outcome": "accepted", "submitted_at": "2999-01-01T00:00:00Z",
+            "assessed_at": "2999-01-01T00:00:01Z", "canonical": {"status": "pending_promotion"}}
+    (root / "data" / "intake" / "outcomes" / "wr-late.json").write_text(json.dumps(late))
+    (root / "data" / "intake" / "admitted" / "wr-late.json").write_text(json.dumps(
+        {"request_id": "wr-late", "admitted_at": "2999-01-01T00:00:01Z", "oss_id": "github.com/x/late"}))
+    assert O.intake_report(rec, root)["manual_intake"] == before
+    early = {**late, "request_id": "wr-early", "assessed_at": "2000-01-01T00:00:00Z"}
+    (root / "data" / "intake" / "outcomes" / "wr-early.json").write_text(json.dumps(early))
+    assert O.intake_report(rec, root)["manual_intake"]["submissions"] == before["submissions"] + 1
 
 
 def test_intake_report_delta_and_failed_run():

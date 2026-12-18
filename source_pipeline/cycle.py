@@ -587,7 +587,7 @@ def work(run_id: str, result_path: Path) -> int:
 
         # 7. build and validate the dataset
         step("build_validate")
-        build.run()
+        built = build.run()
         report = validate.run()
         failed = [c["id"] for c in report["checks"] if not c["ok"] and c["criterion"] != 6]
         now = _lanes(common.DATASET / "oss_projects.jsonl")
@@ -633,11 +633,16 @@ def work(run_id: str, result_path: Path) -> int:
         # launch.catalogue_serving (KEI-930) serves from the scores the build finds, so once scoring has moved them the
         # dataset is rebuilt; otherwise the committed data lags its own rebuild by a cycle and CI's rebuild check fails.
         if common.sha256_file(SCORES_FIT) != fit_before:
-            build.run()
+            built = build.run()
             report = validate.run()
             failed = [c["id"] for c in report["checks"] if not c["ok"] and c["criterion"] != 6]
             if failed:
                 raise CycleError(f"dataset validation failed after rescoring: {failed}")
+
+        # launch.preserve_served (amendment of 2026-10-17): what the promoted dataset build kept of what was served,
+        # and why anything was not kept. A transition, so it lives in the run record, not the dataset.
+        if "preserve_served" in built:
+            res["transitions"]["launch_preserve_served"] = built["preserve_served"]
 
         # 9. canonical dataset + read surface, then its own validation
         step("canonical")

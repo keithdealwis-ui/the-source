@@ -305,9 +305,15 @@ def test_cycle_step_on_the_committed_history_plus_a_new_day(tmp_path, monkeypatc
     # late in the day must not make "tomorrow" fall under the window's min_span_ratio
     last_as_of = common.read_json(common.DATA / "history" / "INDEX.json")["days"][last]["as_of"]
     as_of = (datetime.strptime(last_as_of, "%Y-%m-%dT%H:%M:%SZ") + timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    projects = {k: {**r, "fetched_at": as_of, "stars": (r["stars"] + 7) if r.get("stars") is not None else None}
-                for k, r in rows.items()}
-    daily.write_history(today, {"as_of": as_of, "projects": projects}, {}, "next", "run-next")
+    # Two new days, not one: 1-day acceleration compares the last two days, and a gap in the committed history (no
+    # snapshots while the cycle was down, 2026-12-06..17) must not make the next cycle's step look unmeasurable.
+    for n in (1, 2):
+        day = (date.fromisoformat(last) + timedelta(days=n)).isoformat()
+        at = (datetime.strptime(last_as_of, "%Y-%m-%dT%H:%M:%SZ") + timedelta(days=n)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        projects = {k: {**r, "fetched_at": at, "stars": (r["stars"] + 7 * n) if r.get("stars") is not None else None}
+                    for k, r in rows.items()}
+        daily.write_history(day, {"as_of": at, "projects": projects}, {}, f"next{n}", f"run-next{n}")
+    today = day
     got = momentum.cycle_step(today)
     assert got["ok"], got["failed_checks"]
     s = got["strategy"]
@@ -316,7 +322,7 @@ def test_cycle_step_on_the_committed_history_plus_a_new_day(tmp_path, monkeypatc
     assert s["windows"]["90"]["status"] == "insufficient_history"
     found = [k for k, r in rows.items() if r.get("found") and r.get("stars") is not None]
     w = momentum.retrieve([found[0]], window=1)["projects"][0]["window"]
-    assert w["stars_delta"] == 7 and w["base_day"] == last
+    assert w["stars_delta"] == 7 and w["base_day"] == (date.fromisoformat(last) + timedelta(days=1)).isoformat()
 
 
 def test_methodology_doc_names_the_version_and_every_label():

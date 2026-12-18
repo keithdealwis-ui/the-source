@@ -160,3 +160,33 @@ def test_catalogue_serving_keeps_what_it_served_before(monkeypatch):
 
     assert served(set()) == ["o0", "o1"]
     assert served({("p", "o3")}) == ["o0", "o3"]
+
+
+def test_catalogue_serving_is_idempotent(monkeypatch):
+    # CI rebuilds the committed dataset and compares byte for byte. With preserve_served the build reads its previous
+    # output, so a candidate new in one build is "served before" in the next; positions keyed on that reshuffled on
+    # every rebuild and CI's "committed data equals the rebuild" stayed red from 2026-10-21. Being served before decides
+    # WHAT is served (KEI-940), never the order: positions follow the gate, then the score.
+    from source_pipeline import canonical, catalogue
+
+    def edge(oid):
+        return {"edge_id": f"p--{oid}", "saas_id": "p", "oss_id": oid, "share_alike_only": False,
+                "validation": {"status": "validated"}}
+
+    edges = [edge(f"o{i}") for i in range(4)]
+    projects = {e["oss_id"]: {"product_group": e["oss_id"], "live": {"stars": 1, "licence_spdx": "MIT", "pushed_at": "x"}}
+                for e in edges}
+    fit = {("p", f"o{i}"): {"score": 90 - 10 * i, "publish": True, "credible_alternative": True,
+                             "scoring_path": next(iter(catalogue.FULL_PATHS))} for i in range(4)}
+    monkeypatch.setattr(canonical, "_load_scores", lambda: (fit, {}))
+    monkeypatch.setattr(catalogue, "load_selection", lambda: {"selected": ["p"]})
+    policy = {"launch": {"catalogue_serving": {"enabled": True, "max_per_saas": 3, "edges_max": 10}}}
+
+    def build_once(before):
+        sel = {"edge_picks": {}, "saas_ranked": []}
+        build.catalogue_serve(sel, edges, projects, policy, before)
+        return {e.split("--")[1]: v["position"] for e, v in sel["edge_picks"].items()}
+
+    first = build_once({("p", "o3")})              # o3 preserved, o0 and o1 new
+    second = build_once({("p", o) for o in first})  # the next build sees all three as served before
+    assert first == second == {"o0": 1, "o1": 2, "o3": 3}

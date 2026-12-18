@@ -308,10 +308,15 @@ def intake_report(rec: dict, root: Path | None = None) -> dict:
     disc = strategies.get("discovery_search") or {}
     radar = strategies.get("community_radar") or {}
 
+    # What existed when the run ended: the waiting room commits outcomes after the cycle has written this report, and
+    # recounting them made a run's committed report disagree with itself until the next cycle (KEI-918 follow-up).
+    ended = rec.get("ended_at") or "9999"
     outcomes_dir = root / "data" / "intake" / "outcomes"
-    outcomes = [common.read_json(p) for p in sorted(outcomes_dir.glob("*.json"))] if outcomes_dir.is_dir() else []
-    admitted = len(list((root / "data" / "intake" / "admitted").glob("*.json"))) \
-        if (root / "data" / "intake" / "admitted").is_dir() else 0
+    outcomes = [o for o in (common.read_json(p) for p in sorted(outcomes_dir.glob("*.json")))
+                if (o.get("assessed_at") or "") <= ended] if outcomes_dir.is_dir() else []
+    admitted_dir = root / "data" / "intake" / "admitted"
+    admitted = sum(1 for p in admitted_dir.glob("*.json")
+                   if (common.read_json(p).get("admitted_at") or "") <= ended) if admitted_dir.is_dir() else 0
 
     stages = [
         _stage("upstream_lists", "Upstream lists harvested at their reviewed pins", len(sources),
