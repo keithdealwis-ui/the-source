@@ -86,3 +86,29 @@ def test_calendly_discovery_excludes_job_schedulers(server):
                 or ret.get("basis") or M.claims_alternative(c["description"], c["topics"], "Calendly")), c["name"]
     if len(dc["candidates"]) < 10:
         assert "not padded" in dc["shortfall"]
+
+
+def test_recommend_for_a_product_orders_exactly_as_its_served_page(server):
+    """source_recommend ranks a product's alternatives in the published order (canonical.rank: evidence tier, licence
+    tier, then the rubric 1.4.0 Fit band ordered by adoption), not by raw Replacement Fit alone."""
+    layer = server.layer
+    bad = []
+    for sid, doc in layer.surface.items():
+        page = [r["oss_id"] for r in doc["recommendations"]]
+        if not page:
+            continue
+        got = [x["oss_id"] for x in _rec(server, saas=sid, limit=50)["recommendations"]][:len(page)]
+        if got != page:
+            bad.append((sid, got, page))
+    assert not bad, f"{len(bad)} product(s) ranked differently from their page, e.g. {bad[:3]}"
+
+
+def test_job_matched_alternative_never_outranks_listed_evidence(server):
+    """KEI-930: weaker evidence never displaces stronger evidence, in source_recommend as on the pages."""
+    layer = server.layer
+    cls = {(r["saas_id"], r["oss_id"]): r.get("evidence_class") for rs in layer.rel_by_saas.values() for r in rs}
+    r = _rec(server, need="backend for my app like Firebase", limit=20)
+    tiers = [cls[(x["for_saas"], x["oss_id"])] == "job_matched" for x in r["recommendations"]
+             if x["via"].startswith("replaces ")]
+    assert True in tiers and False in tiers
+    assert tiers == sorted(tiers), "a job-matched alternative ranked above a listed or self-described one"

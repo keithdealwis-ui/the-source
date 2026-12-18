@@ -477,7 +477,7 @@ def select_launch(saas: dict, edges: list[dict], projects: dict, policy: dict, s
 
 def catalogue_served_before(policy: dict) -> set:
     """The relationships launch.catalogue_serving served in the previous build (data/dataset/relationships.jsonl),
-    which keep their places when launch.preserve_served is true. Empty when the rule is off or there is none."""
+    which stay served (keep their slot, not necessarily their position) when launch.preserve_served is true. Empty when the rule is off or there is none."""
     prev = common.DATASET / "relationships.jsonl"
     if not policy["launch"].get("preserve_served") or not prev.exists():
         return set()
@@ -495,11 +495,12 @@ def catalogue_serve(sel: dict, edges: list[dict], projects: dict, policy: dict, 
     the key is absent or not enabled: the dr-KEI-805-507e4f70 selection, unchanged. Recommendations come from the
     scores the build finds (data/scores/), so a pair fully evaluated after this build is served by the next one.
     With launch.preserve_served, a relationship served this way in `before` (the previous build) that still qualifies
-    keeps its place: a newly evaluated, higher-scoring candidate takes only the room that is left.
+    stays served: a newly evaluated, higher-scoring candidate takes only the room that is left. Being served before
+    decides what is served, never the order: positions follow the gate, then the score, so a rebuild is idempotent.
     With catalogue_serving.gate_first (KEI-961, Keith gate-KEI-961-aa90748c), relationships that pass the
     recommendation gate (rec_gate, config/policy.yaml recommendation_gate) are placed before any that fail it, so a
     preserved slot held by a gate-failing relationship yields to an unserved gate-passing one. Preserved gate-passing
-    relationships still come before new ones, so no recommended relationship is displaced."""
+    relationships are still selected before new ones, so no recommended relationship is displaced."""
     cs = policy["launch"].get("catalogue_serving") or {}
     sel["catalogue_served"] = []
     if not cs.get("enabled"):
@@ -533,8 +534,9 @@ def catalogue_serve(sel: dict, edges: list[dict], projects: dict, policy: dict, 
         have = [e for e in edges if e["saas_id"] == sid and e["edge_id"] in picked]
         groups = {projects[e["oss_id"]]["product_group"] for e in have}
         room = cap - sum(1 for _, e, _ in by_saas[sid] if e["edge_id"] in picked)
-        for _, e, _ in sorted(by_saas[sid], key=lambda x: (not x[2], (sid, x[1]["oss_id"]) not in before,
-                                                              -x[0], x[1]["oss_id"])):
+        chosen = []
+        for score, e, passes in sorted(by_saas[sid], key=lambda x: (not x[2], (sid, x[1]["oss_id"]) not in before,
+                                                                     -x[0], x[1]["oss_id"])):
             if room <= 0 or sel["catalogue_served_relationships"] >= budget:
                 break
             g = projects[e["oss_id"]]["product_group"]
@@ -545,10 +547,15 @@ def catalogue_serve(sel: dict, edges: list[dict], projects: dict, policy: dict, 
                 sel["saas_ranked"].append(sid)
                 sel["catalogue_served"].append(sid)
             groups.add(g)
-            picked[e["edge_id"]] = {"saas_rank": rank[sid], "position": len(have) + 1, "via": "catalogue_serving"}
-            have.append(e)
+            chosen.append((score, e, passes))
             room -= 1
             sel["catalogue_served_relationships"] += 1
+        # Being served before decides WHAT is served (KEI-940), never the order: positions follow the gate, then the
+        # score. Keyed on `before`, a candidate new in one build moved up in the next, so the build was not idempotent
+        # and a rebuild of the committed dataset never matched it (CI red from 2026-10-21).
+        for score, e, passes in sorted(chosen, key=lambda x: (not x[2], -x[0], x[1]["oss_id"])):
+            picked[e["edge_id"]] = {"saas_rank": rank[sid], "position": len(have) + 1, "via": "catalogue_serving"}
+            have.append(e)
 
 
 def _lost_reason(sid: str, oid: str, edges: list[dict]) -> str:
@@ -914,8 +921,6 @@ def run() -> dict:
             "saas_target_is": sel["saas_target_is"],
             "saas_target_decision_ref": policy["launch"].get("saas_target_decision_ref"),
             "saas_added_beyond_floor": sel["saas_added_beyond_floor"],
-            **({"preserve_served": {k: sel["preserve_served"][k] for k in ("served_before", "kept")}
-                | {"not_kept": len(sel["preserve_served"]["not_kept"])}} if "preserve_served" in sel else {}),
             **({"catalogue_served": sorted(sel["catalogue_served"]),
                 "catalogue_served_relationships": sel["catalogue_served_relationships"]}
                if sel.get("catalogue_served_relationships") else {}),
@@ -943,4 +948,9 @@ def run() -> dict:
     if stale.exists():
         stale.unlink()
     common.write_manifest(snapshot["as_of"])
+    # launch.preserve_served compares this build with what was served before it: a transition, not a property of the
+    # dataset, so a rebuild from the committed data could never reproduce it and CI's "committed data equals the
+    # rebuild" failed on it. The cycle records it, with every relationship not kept and why, in the run record.
+    if "preserve_served" in sel:
+        return {**summary, "preserve_served": sel["preserve_served"]}
     return summary

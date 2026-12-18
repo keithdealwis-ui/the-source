@@ -2421,11 +2421,21 @@ def tool_recommend(layer, args, server):
             "retrieval": ({k: proj_hits[pid][k] for k in ("score", "components", "semantic_terms")}
                           if pid in proj_hits else None),
             "sources": r["sources"], "live_checked_at": p["live"]["checked_at"]})
-    out.sort(key=lambda x: (x["_group"], -(x["replacement_fit"]["score"] or 0),
-                            -((x["project_health"] or {}).get("score") or 0), -(x["stars"] or 0), x["oss_id"]))
+    # Within each group, the published order (_rank, same as canonical.rank and source_get_alternatives): evidence
+    # tier (a job-matched pairing never outranks a listed or self-described one, KEI-930), licence tier, then the
+    # rubric 1.4.0 Fit band ordered by adoption. Ranking by raw Replacement Fit alone let a job-matched or barely
+    # adopted project inside the band displace the alternatives the product's own page serves.
+    for row in out:
+        row["_evidence_class"] = cands[row["oss_id"]]["rel"].get("evidence_class", "listed")
+    out = [row for g in sorted({x["_group"] for x in out})
+           for row in _rank([{**x, "evidence_class": x["_evidence_class"],
+                              **({"licence_disclosure": layer.disclosures[x["oss_id"]]}
+                                 if x["oss_id"] in layer.disclosures else {})}
+                             for x in out if x["_group"] == g])]
     for i, row in enumerate(out, 1):
         row["rank"] = i
-        del row["_group"]
+        for k in ("_group", "_evidence_class", "evidence_class", "licence_disclosure"):
+            row.pop(k, None)
     # The match-strength floor: an answer is ok only when a product was named, matched by category or matched by
     # retrieval at MIN_PRODUCT_MATCH or above, or a direct project hit reached it. Anything weaker is weak_match.
     for m in matched:

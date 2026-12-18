@@ -140,7 +140,9 @@ Methodology, sources and their terms: [`RADAR.md`](RADAR.md).
   `stale_or_abandoned_detected`, canonical relationships added or removed, intake promotions)
 - `timings_s`: seconds per step; `retries`: retry rounds per step; `failures`: per-repository
   failures the cycle survived and what it did about each
-- `transitions`: which projects stopped being recommendable (with reasons) and which became recommendable
+- `transitions`: which projects stopped being recommendable (with reasons) and which became recommendable;
+  `launch_preserve_served`: what the promoted build kept of what was served before it (`served_before`, `kept`)
+  and every relationship not kept, with the reason (`launch.preserve_served`; formerly counts in `summary.json`)
 - `canonical`: `dataset_version_before` and `dataset_version_after`, `changed`, and
   `commit_tag` (`cycle/<run_id>`, the resulting canonical commit)
 - `history_day`: the snapshot this run wrote
