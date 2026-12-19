@@ -9,10 +9,10 @@
     ],
     "status": "partial"
   },
-  "dataset_version": "df90ecf04ba1b897",
+  "dataset_version": "22b6f40ce8972d43",
   "last_checked": {
-    "newest": "2026-12-18T05:01:15Z",
-    "oldest": "2026-12-18T05:01:15Z"
+    "newest": "2026-12-19T00:18:31Z",
+    "oldest": "2026-12-19T00:18:31Z"
   },
   "more_available": 0,
   "provenance": {
@@ -34,7 +34,7 @@
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-18T05:01:15Z"
+          "validated_as_of": "2026-12-19T00:18:31Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -49,9 +49,9 @@
           },
           "dimensions": {
             "core_use_case_coverage": 100.0,
-            "deployment_ownership": 25.0,
+            "deployment_ownership": 50.0,
             "ease_of_adoption": 60.0,
-            "economic_advantage": 40.0,
+            "economic_advantage": 80.0,
             "feature_equivalence": 100.0,
             "integrations_extensibility": 50.0,
             "migration_friction": 100.0,
@@ -63,6 +63,7 @@
             "multi_user",
             "plugins",
             "quickstart",
+            "self_host",
             "support"
           ],
           "scoring_path": "single_project"
@@ -75,39 +76,37 @@
         "tag": "v1.5.1"
       },
       "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-18T05:01:15Z",
+      "live_checked_at": "2026-12-19T00:18:31Z",
       "maintenance_status": "active",
       "name": "frame",
       "note": {
-        "gaps": [
-          "self-hosting and data ownership"
-        ],
+        "gaps": [],
         "origin": "derived",
         "strengths": [
           "core use-case coverage",
           "feature parity"
         ],
-        "text": "Strongest on core use-case coverage and feature parity; weakest on self-hosting and data ownership."
+        "text": "Strongest on core use-case coverage and feature parity."
       },
       "oss_id": "github.com/lambdasec/frame",
       "project_health": {
         "band": "Healthy",
         "confidence": 92.8,
-        "score": 84.4,
+        "score": 84.9,
         "trajectory": "Rising"
       },
       "rank": 1,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
-        "evaluated_at": "2026-11-26T23:42:16Z",
-        "score": 76.5,
+        "evaluated_at": "2026-12-19T00:18:31Z",
+        "score": 81.0,
         "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/lambdasec/frame",
       "self_hosting": {
-        "basis": "no self-hosting evidence found; not evidence of absence",
-        "self_hostable": null
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
       },
       "sources": [
         "intake"

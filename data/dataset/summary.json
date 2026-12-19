@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T05:01:15Z",
+  "as_of": "2026-12-19T00:18:31Z",
   "field_origin": {
     "derived": "computed by The Source from live fields and config/policy.yaml",
     "imported": "copied from an upstream list at harvest; never refreshed; each value names its source",
@@ -19,12 +19,12 @@
       },
       "awesome-selfhosted": {
         "decision": "allow_with_conditions",
-        "entries": 1367,
-        "entries_with_saas_claim": 93,
+        "entries": 1369,
+        "entries_with_saas_claim": 94,
         "harvested": true,
         "licence_file_sha256": "34d1847bcb6c290b476a37bbb1aaab22e83af45f3af6ee20624d66c183249957",
-        "pinned_commit": "8efb65f863441245bf31e2c96bb748673a5d539c",
-        "relationship_claims": 148,
+        "pinned_commit": "475a399d3af8c4313523ccf562feabe8dfbf1bce",
+        "relationship_claims": 152,
         "unparseable_files": 0
       },
       "btwso": {
@@ -118,19 +118,19 @@
         "unparseable_files": 0
       }
     },
-    "entries_read": 3678,
-    "relationship_claims_read": 6064
+    "entries_read": 3680,
+    "relationship_claims_read": 6068
   },
   "lanes": {
     "oss_projects": {
       "licence_exception": 30,
-      "recommendable": 1475,
-      "rejected": 134
+      "recommendable": 1477,
+      "rejected": 133
     },
     "relationships": {
       "licence_exception": 28,
-      "recommendable": 2153,
-      "rejected": 3058
+      "recommendable": 2155,
+      "rejected": 3057
     }
   },
   "launch": {
@@ -418,7 +418,7 @@
     "relationships_corroborated_by_2plus_sources": 216,
     "relationships_share_alike_only": 0,
     "saas_added_beyond_floor": 29,
-    "saas_named_by_a_single_source": 111,
+    "saas_named_by_a_single_source": 110,
     "saas_products": 403,
     "saas_target_decision_ref": "dr-KEI-805-507e4f70",
     "saas_target_is": "floor",
@@ -459,9 +459,9 @@
   },
   "publication_status": "public",
   "reconciled": {
-    "oss_candidates": 1639,
-    "oss_candidates_before_identity_merge": 1664,
-    "relationship_candidates": 5239,
+    "oss_candidates": 1640,
+    "oss_candidates_before_identity_merge": 1665,
+    "relationship_candidates": 5240,
     "renamed_or_duplicate_repositories_merged": 25,
     "saas_products_named": 571
   },
@@ -474,8 +474,8 @@
       "not_a_replacement": 2878,
       "not_a_repository": 8,
       "not_found": 15,
-      "saas_not_in_catalogue": 243,
-      "unmaintained": 66
+      "saas_not_in_catalogue": 246,
+      "unmaintained": 65
     },
     "by_reason": {
       "eligibility:archived": 9,
@@ -488,9 +488,9 @@
       "eligibility:no_recognised_open_source_licence;stale_no_meaningful_activity_12_months;repository_identity_changed_since_listed": 1,
       "eligibility:repository_identity_changed_since_listed": 7,
       "eligibility:repository_not_found": 15,
-      "eligibility:stale_no_meaningful_activity_12_months": 66,
+      "eligibility:stale_no_meaningful_activity_12_months": 65,
       "normalise:repo_url_not_a_repository": 8,
-      "normalise:saas_not_in_catalogue": 243,
+      "normalise:saas_not_in_catalogue": 246,
       "plausibility_review:.NET API docs static site generator; not an interactive API developer hub like ReadMe": 1,
       "plausibility_review:.NET API documentation generator; not a documentation platform": 1,
       "plausibility_review:.NET API gateway library; not API design platform": 1,
@@ -2360,7 +2360,7 @@
       "plausibility_review:workbench front end for third-party image model APIs": 1,
       "plausibility_review:workflow engine programmed in code; not a no-code automation product": 1
     },
-    "total": 3293
+    "total": 3295
   },
   "review_queue": {
     "open": 8,
@@ -2370,16 +2370,16 @@
   "schema_version": "1.0.0",
   "verified": {
     "maintenance_status": {
-      "active": 1384,
-      "maintained": 138,
-      "stale": 95,
+      "active": 1385,
+      "maintained": 139,
+      "stale": 94,
       "unverified": 22
     },
-    "oss_recommendable": 1475,
-    "oss_rejected": 164,
+    "oss_recommendable": 1477,
+    "oss_rejected": 163,
     "relationships_flagged_licence_exception": 28,
-    "relationships_rejected": 3058,
-    "relationships_validated": 2153,
+    "relationships_rejected": 3057,
+    "relationships_validated": 2155,
     "saas_with_validated_alternatives": 502
   }
 }
