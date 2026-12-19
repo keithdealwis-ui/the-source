@@ -1,0 +1,86 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-19T01:15:30Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "pranav-singhal/livechart",
+      "created_at": "2026-12-18T09:11:49Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-19T01:15:30Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1501800888,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 4,
+        "commits_inspected": 3,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-18T09:40:55Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-18T09:24:48Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 7
+    }
+  },
+  "note": "waiting-room batch wr-20261218; 1 observation(s)",
+  "oss_id": "github.com/pranav-singhal/livechart",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'tradingview' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/pranav-singhal/livechart",
+  "request_id": "wr-fe2adf4ff8583315",
+  "saas_hint": "tradingview",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-19T01:15:30Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/pranav-singhal/livechart",
+      "score": 46.9,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-18T12:38:07Z",
+  "submitted_by": "waiting-room:grokbot"
+}

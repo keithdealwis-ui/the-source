@@ -1,0 +1,85 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-19T01:15:12Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "GPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "pedrogiroldo/ilhota",
+      "created_at": "2026-12-17T23:27:48Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-19T01:15:12Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1501331075,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU General Public License v3.0",
+      "licence_spdx": "GPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 4,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 2,
+        "tags_seen": 2
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-18T15:04:42Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-18T15:04:53Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 12
+    }
+  },
+  "note": "waiting-room batch wr-20261218; 1 observation(s)",
+  "oss_id": "github.com/pedrogiroldo/ilhota",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'alcove' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/pedrogiroldo/ilhota",
+  "request_id": "wr-deb6bd171da92a66",
+  "saas_hint": "alcove",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-19T01:15:12Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/pedrogiroldo/ilhota",
+      "score": 51.0,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-18T00:44:28Z",
+  "submitted_by": "waiting-room:grokbot"
+}

@@ -1,0 +1,140 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-19T01:15:34Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "mmajoris/firma",
+      "created_at": "2026-12-17T21:24:11Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-19T01:15:34Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1501237721,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 5,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-18T12:57:40Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-18T03:21:55Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "E-signature",
+        "excerpt": "# firma **open-source, self-hosted docusign alternative built for ai agents** — native **stream",
+        "field": "readme",
+        "matched": "docusign alternative",
+        "saas_id": "docusign",
+        "saas_name": "DocuSign"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 10
+    }
+  },
+  "note": "waiting-room batch wr-20261218; 1 observation(s)",
+  "oss_id": "github.com/mmajoris/firma",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/mmajoris/firma",
+  "request_id": "wr-785e2610966157ba",
+  "saas_hint": "docusign",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-19T01:15:34Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/mmajoris/firma",
+      "score": 48.3,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 78.5,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 73.3,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 25.0
+        },
+        "evaluated_at": "2026-12-19T01:15:34Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "demo",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/mmajoris/firma",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "docusign",
+        "score": 75.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 75.9
+      }
+    ]
+  },
+  "submitted_at": "2026-12-18T16:40:07Z",
+  "submitted_by": "waiting-room:grokbot"
+}
