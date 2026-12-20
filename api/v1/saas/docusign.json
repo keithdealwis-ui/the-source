@@ -3,16 +3,16 @@
   "catalogue": {
     "audience": "b2b",
     "rank": 47,
-    "reason": "4 recommendations passed the full evaluation",
+    "reason": "5 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "22b6f40ce8972d43",
+  "dataset_version": "03a1465bc3518b9c",
   "last_checked": {
-    "newest": "2026-12-19T00:18:31Z",
-    "oldest": "2026-12-19T00:18:31Z"
+    "newest": "2026-12-19T23:50:09Z",
+    "oldest": "2026-12-19T23:50:09Z"
   },
   "more_available": 0,
   "provenance": {
@@ -20,6 +20,7 @@
     "sources": [
       "altstack",
       "btwso",
+      "intake",
       "opensaasdirectory",
       "runacapital",
       "solvohq"
@@ -43,7 +44,7 @@
               "source_id": "runacapital"
             }
           ],
-          "validated_as_of": "2026-12-19T00:18:31Z"
+          "validated_as_of": "2026-12-19T23:50:09Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -87,7 +88,7 @@
         "tag": "3.4.3"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-19T00:18:31Z",
+      "live_checked_at": "2026-12-19T23:50:09Z",
       "maintenance_status": "active",
       "name": "DocuSeal",
       "note": {
@@ -123,7 +124,7 @@
         "solvohq",
         "runacapital"
       ],
-      "stars": 19365
+      "stars": 19372
     },
     {
       "evidence": {
@@ -137,7 +138,7 @@
               "source_id": "runacapital"
             }
           ],
-          "validated_as_of": "2026-12-19T00:18:31Z"
+          "validated_as_of": "2026-12-19T23:50:09Z"
         },
         "replacement_fit": {
           "caps": [
@@ -179,7 +180,7 @@
         "tag": "v15.0.12"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-19T00:18:31Z",
+      "live_checked_at": "2026-12-19T23:50:09Z",
       "maintenance_status": "active",
       "name": "LibreSign",
       "note": {
@@ -225,6 +226,97 @@
     {
       "evidence": {
         "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-785e2610966157ba.json",
+              "source_commit": "0f41c6bcc1b9a216a3942e500b94ebeb2b7c7361",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-19T23:50:09Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 75.0,
+            "ease_of_adoption": 78.5,
+            "economic_advantage": 80.0,
+            "feature_equivalence": 73.3,
+            "integrations_extensibility": 75.0,
+            "migration_friction": 66.7,
+            "production_commercial_readiness": 25.0
+          },
+          "evidence_families": [
+            "api",
+            "cloud_option",
+            "demo",
+            "plugins",
+            "quickstart",
+            "self_host",
+            "support",
+            "webhook"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/mmajoris/firma",
+      "last_meaningful_activity_at": "2026-12-18T03:21:55Z",
+      "latest_release": null,
+      "licence_spdx": "MIT",
+      "live_checked_at": "2026-12-19T23:50:09Z",
+      "maintenance_status": "active",
+      "name": "firma",
+      "note": {
+        "gaps": [
+          "production readiness"
+        ],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "cost advantage"
+        ],
+        "text": "Strongest on core use-case coverage and cost advantage; weakest on production readiness."
+      },
+      "oss_id": "github.com/mmajoris/firma",
+      "project_health": {
+        "band": "Caution",
+        "confidence": 85.1,
+        "score": 48.4,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 3,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2026-12-19T23:50:09Z",
+        "score": 75.9,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/mmajoris/firma",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 2
+    },
+    {
+      "evidence": {
+        "relationship": {
           "corroborated": true,
           "evidence_class": "listed",
           "provenance": [
@@ -250,11 +342,11 @@
             },
             {
               "locator": "data/tools.json#slug=documenso;named_by=docusign",
-              "source_commit": "d0a17b81988f2ebd3f05369d51f76e27417d07e9",
+              "source_commit": "ea717dbb7fcf8523b943bf8f7f62c706e09f0dc1",
               "source_id": "altstack"
             }
           ],
-          "validated_as_of": "2026-12-19T00:18:31Z"
+          "validated_as_of": "2026-12-19T23:50:09Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -295,7 +387,7 @@
         "tag": "v2.23.1"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-19T00:18:31Z",
+      "live_checked_at": "2026-12-19T23:50:09Z",
       "maintenance_status": "active",
       "name": "Documenso",
       "note": {
@@ -314,7 +406,7 @@
         "score": 89.0,
         "trajectory": "Stable"
       },
-      "rank": 3,
+      "rank": 4,
       "replacement_fit": {
         "caps": [],
         "confidence": 95.0,
@@ -334,7 +426,7 @@
         "btwso",
         "altstack"
       ],
-      "stars": 16140
+      "stars": 16152
     },
     {
       "evidence": {
@@ -348,7 +440,7 @@
               "source_id": "solvohq"
             }
           ],
-          "validated_as_of": "2026-12-19T00:18:31Z"
+          "validated_as_of": "2026-12-19T23:50:09Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -394,7 +486,7 @@
       },
       "licence_disclosure": "open core: recommendation covers the AGPL-3.0 core; parts under non-open terms are excluded",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-19T00:18:31Z",
+      "live_checked_at": "2026-12-19T23:50:09Z",
       "maintenance_status": "active",
       "name": "OpenSign",
       "note": {
@@ -413,7 +505,7 @@
         "score": 76.9,
         "trajectory": "Stable"
       },
-      "rank": 4,
+      "rank": 5,
       "replacement_fit": {
         "caps": [],
         "confidence": 92.5,
@@ -429,7 +521,7 @@
       "sources": [
         "solvohq"
       ],
-      "stars": 7451
+      "stars": 7452
     }
   ],
   "saas": {

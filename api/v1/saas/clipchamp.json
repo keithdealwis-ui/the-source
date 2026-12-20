@@ -3,16 +3,18 @@
   "catalogue": {
     "audience": "both",
     "rank": 78,
-    "reason": "3 recommendations passed the full evaluation",
+    "reason": "2 of the 3 recommendations needed have passed the full evaluation; 6 fully evaluated relationships did not qualify as recommendations; 1 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision",
     "reasons": [
-      "full_evaluation"
+      "fewer_than_minimum",
+      "evaluated_not_recommended",
+      "outside_launch_selection"
     ],
-    "status": "ok"
+    "status": "partial"
   },
-  "dataset_version": "22b6f40ce8972d43",
+  "dataset_version": "03a1465bc3518b9c",
   "last_checked": {
-    "newest": "2026-12-19T00:18:31Z",
-    "oldest": "2026-12-19T00:18:31Z"
+    "newest": "2026-12-19T23:50:09Z",
+    "oldest": "2026-12-19T23:50:09Z"
   },
   "more_available": 0,
   "provenance": {
@@ -34,7 +36,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-19T00:18:31Z"
+          "validated_as_of": "2026-12-19T23:50:09Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -69,7 +71,7 @@
         "tag": "v26.11.15"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-19T00:18:31Z",
+      "live_checked_at": "2026-12-19T23:50:09Z",
       "maintenance_status": "active",
       "name": "Shotcut",
       "note": {
@@ -107,108 +109,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 15979
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": false,
-          "evidence_class": "job_matched",
-          "provenance": [
-            {
-              "locator": "data/job_match/ledger.json#github.com/voylinsgamedevjourney/gozen",
-              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
-              "source_id": "job_match"
-            }
-          ],
-          "validated_as_of": "2026-12-19T00:18:31Z"
-        },
-        "replacement_fit": {
-          "caps": [
-            {
-              "cap": 80.0,
-              "id": "uncorroborated_pairing",
-              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Clipchamp as what it replaces"
-            }
-          ],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [],
-            "corroborated": false,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 85.0,
-            "ease_of_adoption": 55.5,
-            "economic_advantage": 34.0,
-            "feature_equivalence": 85.0,
-            "integrations_extensibility": 100.0,
-            "migration_friction": 100.0,
-            "production_commercial_readiness": 66.7
-          },
-          "evidence_families": [
-            "api",
-            "demo",
-            "import",
-            "plugins",
-            "quickstart",
-            "support"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/VoylinsGamedevJourney/gozen",
-      "last_meaningful_activity_at": "2026-12-17T09:44:46Z",
-      "latest_release": {
-        "published_at": "2026-12-06T09:07:57Z",
-        "tag": "v1.1"
-      },
-      "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-19T00:18:31Z",
-      "maintenance_status": "active",
-      "name": "gozen",
-      "note": {
-        "gaps": [
-          "cost advantage"
-        ],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "integrations and extensibility"
-        ],
-        "text": "Strongest on core use-case coverage and integrations and extensibility; weakest on cost advantage."
-      },
-      "oss_id": "github.com/voylinsgamedevjourney/gozen",
-      "project_health": {
-        "band": "Healthy",
-        "confidence": 92.8,
-        "score": 82.1,
-        "trajectory": "Rising"
-      },
-      "rank": 2,
-      "replacement_fit": {
-        "caps": [
-          {
-            "cap": 80.0,
-            "id": "uncorroborated_pairing",
-            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Clipchamp as what it replaces"
-          }
-        ],
-        "confidence": 84.5,
-        "evaluated_at": "2026-10-20T23:06:47Z",
-        "score": 80.0,
-        "score_version": "1.3.0"
-      },
-      "repo_url": "https://github.com/VoylinsGamedevJourney/gozen",
-      "self_hosting": {
-        "basis": "no self-hosting evidence found; not evidence of absence",
-        "self_hostable": null
-      },
-      "sources": [
-        "job_match"
-      ],
-      "stars": 493
+      "stars": 15990
     },
     {
       "evidence": {
@@ -222,7 +123,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-19T00:18:31Z"
+          "validated_as_of": "2026-12-19T23:50:09Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -260,7 +161,7 @@
         "tag": "v3.111.1"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-19T00:18:31Z",
+      "live_checked_at": "2026-12-19T23:50:09Z",
       "maintenance_status": "maintained",
       "name": "timeline-studio",
       "note": {
@@ -279,7 +180,7 @@
         "score": 77.0,
         "trajectory": "Declining"
       },
-      "rank": 3,
+      "rank": 2,
       "replacement_fit": {
         "caps": [],
         "confidence": 84.5,
@@ -300,7 +201,7 @@
   ],
   "saas": {
     "category": "Video editing",
-    "compare_path": "/open-source/clipchamp-alternatives",
+    "compare_path": null,
     "domain": "clipchamp.com",
     "name": "Clipchamp",
     "saas_id": "clipchamp",
@@ -313,5 +214,5 @@
       "1.4.0"
     ]
   },
-  "status": "ok"
+  "status": "insufficient_recommendations"
 }

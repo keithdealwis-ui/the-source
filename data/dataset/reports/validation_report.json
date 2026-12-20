@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T00:18:31Z",
+  "as_of": "2026-12-19T23:50:09Z",
   "checks": [
     {
       "criterion": 1,
@@ -28,7 +28,7 @@
       "failures": 0,
       "id": "schema.oss",
       "kind": "assertion",
-      "observed": 1640,
+      "observed": 1641,
       "ok": true
     },
     {
@@ -38,7 +38,7 @@
       "failures": 0,
       "id": "schema.edge",
       "kind": "assertion",
-      "observed": 5240,
+      "observed": 5241,
       "ok": true
     },
     {
@@ -49,7 +49,7 @@
       "id": "schema.rejection",
       "kind": "assertion",
       "observed": {
-        "archived": 22,
+        "archived": 23,
         "host_unverifiable": 7,
         "identity_unverified": 9,
         "licence_not_open": 45,
@@ -57,7 +57,7 @@
         "not_a_repository": 8,
         "not_found": 15,
         "saas_not_in_catalogue": 246,
-        "unmaintained": 65
+        "unmaintained": 62
       },
       "ok": true
     },
@@ -81,7 +81,7 @@
       "failures": 0,
       "id": "provenance.edge",
       "kind": "assertion",
-      "observed": 5240,
+      "observed": 5241,
       "ok": true
     },
     {
@@ -91,7 +91,7 @@
       "failures": 0,
       "id": "provenance.oss",
       "kind": "assertion",
-      "observed": 1640,
+      "observed": 1641,
       "ok": true
     },
     {
@@ -138,7 +138,7 @@
           "piotrkulpinski/open-source-alternatives",
           "tycrek/degoogle"
         ],
-        "staged_claims": 3680
+        "staged_claims": 3681
       },
       "ok": true
     },
@@ -159,7 +159,7 @@
       "failures": 0,
       "id": "dedupe.oss_ids_unique",
       "kind": "assertion",
-      "observed": 1640,
+      "observed": 1641,
       "ok": true
     },
     {
@@ -169,7 +169,7 @@
       "failures": 0,
       "id": "dedupe.edge_ids_unique",
       "kind": "assertion",
-      "observed": 5240,
+      "observed": 5241,
       "ok": true
     },
     {
@@ -179,7 +179,7 @@
       "failures": 0,
       "id": "dedupe.one_record_per_repository",
       "kind": "assertion",
-      "observed": 1618,
+      "observed": 1619,
       "ok": true
     },
     {
@@ -209,7 +209,7 @@
       "failures": 0,
       "id": "activity.recommended_within_12_months",
       "kind": "assertion",
-      "observed": 1477,
+      "observed": 1480,
       "ok": true
     },
     {
@@ -219,7 +219,7 @@
       "failures": 0,
       "id": "activity.evidence_is_not_docs_only",
       "kind": "assertion",
-      "observed": 5437,
+      "observed": 5436,
       "ok": true
     },
     {
@@ -229,7 +229,7 @@
       "failures": 0,
       "id": "archived.excluded",
       "kind": "assertion",
-      "observed": 22,
+      "observed": 23,
       "ok": true
     },
     {
@@ -249,7 +249,7 @@
       "failures": 0,
       "id": "licence.recommended_have_recognised_licence",
       "kind": "assertion",
-      "observed": 1477,
+      "observed": 1480,
       "ok": true
     },
     {
@@ -305,12 +305,12 @@
       "observed": {
         "oss_projects": {
           "licence_exception": 30,
-          "recommendable": 1477,
-          "rejected": 133
+          "recommendable": 1480,
+          "rejected": 131
         },
         "relationships": {
           "licence_exception": 28,
-          "recommendable": 2155,
+          "recommendable": 2156,
           "rejected": 3057
         }
       },
@@ -334,9 +334,9 @@
       "id": "maintenance.classification_matches_definition",
       "kind": "assertion",
       "observed": {
-        "active": 1385,
-        "maintained": 139,
-        "stale": 94,
+        "active": 1392,
+        "maintained": 135,
+        "stale": 92,
         "unverified": 22
       },
       "ok": true
@@ -358,7 +358,7 @@
       "failures": 0,
       "id": "stars.do_not_change_any_verdict",
       "kind": "assertion",
-      "observed": 1640,
+      "observed": 1641,
       "ok": true
     },
     {
@@ -368,7 +368,7 @@
       "failures": 0,
       "id": "strategy.every_rejection_is_recorded",
       "kind": "assertion",
-      "observed": 163,
+      "observed": 161,
       "ok": true
     },
     {
@@ -378,7 +378,7 @@
       "failures": 0,
       "id": "origin.no_unlabelled_fields",
       "kind": "assertion",
-      "observed": 1640,
+      "observed": 1641,
       "ok": true
     },
     {
@@ -388,7 +388,7 @@
       "failures": 0,
       "id": "origin.live_matches_snapshot",
       "kind": "assertion",
-      "observed": 1640,
+      "observed": 1641,
       "ok": true
     },
     {
@@ -466,7 +466,7 @@
       "kind": "assertion",
       "observed": {
         "floor": 100,
-        "launch_saas": 403,
+        "launch_saas": 402,
         "mode": "floor"
       },
       "ok": true
@@ -479,10 +479,10 @@
       "id": "launch.targets",
       "kind": "assertion",
       "observed": {
-        "oss_distinct_products": 688,
-        "oss_projects": 689,
+        "oss_distinct_products": 689,
+        "oss_projects": 690,
         "relationships": 1633,
-        "saas_products": 403
+        "saas_products": 402
       },
       "ok": true
     }
@@ -505,13 +505,13 @@
       "kind": "observation",
       "observed": {
         "examples": [
-          "github.com/stirling-tools/stirling-pdf (99153 stars: no_recognised_open_source_licence)",
-          "github.com/opendatalab/mineru (85404 stars: no_recognised_open_source_licence)",
-          "github.com/nomic-ai/gpt4all (77330 stars: stale_no_meaningful_activity_12_months)",
-          "github.com/pi-hole/pi-hole (62841 stars: no_recognised_open_source_licence)",
-          "github.com/pocketbase/pocketbase (61540 stars: archived)"
+          "github.com/stirling-tools/stirling-pdf (99232 stars: no_recognised_open_source_licence)",
+          "github.com/opendatalab/mineru (85441 stars: no_recognised_open_source_licence)",
+          "github.com/nomic-ai/gpt4all (77335 stars: stale_no_meaningful_activity_12_months)",
+          "github.com/pi-hole/pi-hole (62861 stars: no_recognised_open_source_licence)",
+          "github.com/pocketbase/pocketbase (61553 stars: archived)"
         ],
-        "launch_projects_under_500_stars": 127,
+        "launch_projects_under_500_stars": 128,
         "rejected_with_10k_plus_stars": 39
       }
     },
@@ -521,12 +521,12 @@
       "id": "strategy.harvest_broad_reject_aggressive",
       "kind": "observation",
       "observed": {
-        "entries_read": 3680,
-        "oss_candidates": 1640,
-        "oss_recommendable": 1477,
-        "rejections_recorded": 3295,
-        "relationship_claims_read": 6068,
-        "relationships_validated": 2155
+        "entries_read": 3681,
+        "oss_candidates": 1641,
+        "oss_recommendable": 1480,
+        "rejections_recorded": 3293,
+        "relationship_claims_read": 6069,
+        "relationships_validated": 2156
       }
     }
   ],
