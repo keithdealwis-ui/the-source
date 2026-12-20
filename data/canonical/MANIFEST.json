@@ -2,35 +2,35 @@
   "canonical_schema": "the-source.canonical/1",
   "counts": {
     "catalogue_entries": 500,
-    "catalogue_none_yet": 125,
+    "catalogue_none_yet": 126,
     "catalogue_ok": 215,
-    "catalogue_partial": 160,
-    "oss_projects": 690,
-    "recommendation_gate_evaluated": 1632,
-    "recommendation_gate_failed": 351,
-    "recommendation_gate_passed": 1281,
-    "recommended_relationships": 1281,
-    "relationships": 1633,
-    "saas_products": 402,
-    "supported_saas": 375,
+    "catalogue_partial": 159,
+    "oss_projects": 691,
+    "recommendation_gate_evaluated": 1630,
+    "recommendation_gate_failed": 350,
+    "recommendation_gate_passed": 1280,
+    "recommended_relationships": 1280,
+    "relationships": 1631,
+    "saas_products": 401,
+    "supported_saas": 374,
     "supported_saas_ok": 215
   },
-  "data_as_of": "2026-12-19T23:50:09Z",
-  "dataset_version": "03a1465bc3518b9c",
+  "data_as_of": "2026-12-20T23:22:12Z",
+  "dataset_version": "004bee75b8a8652f",
   "export_guard": {
     "export_licence_constraint": "none beyond attribution notices",
-    "relationships_exported": 1633,
-    "relationships_withheld_share_alike_only": 0
+    "relationships_exported": 1631,
+    "relationships_withheld_share_alike_only": 1
   },
   "files": {
-    "NOTICE.md": "6fc9e0d3ff150529de9410ec033815635adc4957cabf9ea077afd8de388a75a3",
-    "oss_projects.jsonl": "2d38eeedf31c47b385a1b591a054399a4572892d9586c5302b96e2b1a34e84fd",
-    "relationships.jsonl": "88c183fdfa6a05d3723a7ea6589cee65c6c287f0886c6e2d0c5fef6d6c6fa446",
-    "saas_products.jsonl": "600ac4781dc7427898cfbcbef3d4bbf57f8312c3e8fb8563a385cd7a0691b859"
+    "NOTICE.md": "15dd23b22bfb8f4cc99d958eefa4007d073b87ba594b60c259c615949481dd8a",
+    "oss_projects.jsonl": "78b79ad0842e39d8469e16eced8edacb67ce0ba65c36f2d56740534cf4763bc2",
+    "relationships.jsonl": "dbea1f49ae27bf6d5a82bcd0ef1b2cfa300abfd74a286b9402373281a18990ad",
+    "saas_products.jsonl": "3868b826834d0ac6fa3358d31373db79ec543f6c521acd370d1a8e61435e92bd"
   },
   "live_checked_at": {
-    "newest": "2026-12-19T23:50:09Z",
-    "oldest": "2026-12-19T23:50:09Z"
+    "newest": "2026-12-20T23:22:12Z",
+    "oldest": "2026-12-20T23:22:12Z"
   },
   "recommendation_gate": {
     "by_tier": {
@@ -40,29 +40,29 @@
         "passed": 200
       },
       "job_matched": {
-        "evaluated": 963,
-        "pass_rate": 0.7134,
-        "passed": 687
+        "evaluated": 962,
+        "pass_rate": 0.7131,
+        "passed": 686
       },
       "single_source": {
-        "evaluated": 454,
-        "pass_rate": 0.8678,
+        "evaluated": 453,
+        "pass_rate": 0.8698,
         "passed": 394
       }
     },
-    "evaluated": 1632,
-    "failed": 351,
+    "evaluated": 1630,
+    "failed": 350,
     "failed_by_reason": {
       "fit_below_job_matched_floor": 276,
-      "fit_below_single_source_floor": 26,
+      "fit_below_single_source_floor": 25,
       "not_credible": 49,
       "not_publishable": 27,
       "not_scored": 1
     },
     "not_scored": 1,
-    "pass_rate": 0.7849,
-    "passed": 1281,
-    "relationships": 1633,
+    "pass_rate": 0.7853,
+    "passed": 1280,
+    "relationships": 1631,
     "replacement_fit_min": {
       "corroborated": 60,
       "job_matched": 75,
@@ -73,7 +73,7 @@
   "sources": {
     "altstack": {
       "decision": "allow_with_conditions",
-      "pinned_commit": "ea717dbb7fcf8523b943bf8f7f62c706e09f0dc1"
+      "pinned_commit": "310abfba124343830dd06cfc31de4ddb4a978aa7"
     },
     "btwso": {
       "decision": "allow",
@@ -93,7 +93,7 @@
     },
     "intake": {
       "decision": "allow",
-      "pinned_commit": "0f41c6bcc1b9a216a3942e500b94ebeb2b7c7361"
+      "pinned_commit": "dbb1110c75dc5b647816ea5634113317ce2bbea3"
     },
     "job_match": {
       "decision": "allow",

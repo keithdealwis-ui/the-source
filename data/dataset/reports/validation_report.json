@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T23:50:09Z",
+  "as_of": "2026-12-20T23:22:12Z",
   "checks": [
     {
       "criterion": 1,
@@ -28,7 +28,7 @@
       "failures": 0,
       "id": "schema.oss",
       "kind": "assertion",
-      "observed": 1641,
+      "observed": 1642,
       "ok": true
     },
     {
@@ -38,7 +38,7 @@
       "failures": 0,
       "id": "schema.edge",
       "kind": "assertion",
-      "observed": 5241,
+      "observed": 5243,
       "ok": true
     },
     {
@@ -52,7 +52,7 @@
         "archived": 23,
         "host_unverifiable": 7,
         "identity_unverified": 9,
-        "licence_not_open": 45,
+        "licence_not_open": 46,
         "not_a_replacement": 2878,
         "not_a_repository": 8,
         "not_found": 15,
@@ -81,7 +81,7 @@
       "failures": 0,
       "id": "provenance.edge",
       "kind": "assertion",
-      "observed": 5241,
+      "observed": 5243,
       "ok": true
     },
     {
@@ -91,7 +91,7 @@
       "failures": 0,
       "id": "provenance.oss",
       "kind": "assertion",
-      "observed": 1641,
+      "observed": 1642,
       "ok": true
     },
     {
@@ -138,7 +138,7 @@
           "piotrkulpinski/open-source-alternatives",
           "tycrek/degoogle"
         ],
-        "staged_claims": 3681
+        "staged_claims": 3682
       },
       "ok": true
     },
@@ -159,7 +159,7 @@
       "failures": 0,
       "id": "dedupe.oss_ids_unique",
       "kind": "assertion",
-      "observed": 1641,
+      "observed": 1642,
       "ok": true
     },
     {
@@ -169,7 +169,7 @@
       "failures": 0,
       "id": "dedupe.edge_ids_unique",
       "kind": "assertion",
-      "observed": 5241,
+      "observed": 5243,
       "ok": true
     },
     {
@@ -179,7 +179,7 @@
       "failures": 0,
       "id": "dedupe.one_record_per_repository",
       "kind": "assertion",
-      "observed": 1619,
+      "observed": 1620,
       "ok": true
     },
     {
@@ -259,7 +259,7 @@
       "failures": 0,
       "id": "licence_lane.every_licence_issue_is_described",
       "kind": "assertion",
-      "observed": 126,
+      "observed": 127,
       "ok": true
     },
     {
@@ -269,7 +269,7 @@
       "failures": 0,
       "id": "licence_lane.retained_not_discarded",
       "kind": "assertion",
-      "observed": 30,
+      "observed": 31,
       "ok": true
     },
     {
@@ -280,7 +280,7 @@
       "id": "licence_lane.never_recommended",
       "kind": "assertion",
       "observed": {
-        "projects": 30,
+        "projects": 31,
         "relationships": 28
       },
       "ok": true
@@ -304,13 +304,13 @@
       "kind": "assertion",
       "observed": {
         "oss_projects": {
-          "licence_exception": 30,
+          "licence_exception": 31,
           "recommendable": 1480,
           "rejected": 131
         },
         "relationships": {
           "licence_exception": 28,
-          "recommendable": 2156,
+          "recommendable": 2158,
           "rejected": 3057
         }
       },
@@ -335,7 +335,7 @@
       "kind": "assertion",
       "observed": {
         "active": 1392,
-        "maintained": 135,
+        "maintained": 136,
         "stale": 92,
         "unverified": 22
       },
@@ -358,7 +358,7 @@
       "failures": 0,
       "id": "stars.do_not_change_any_verdict",
       "kind": "assertion",
-      "observed": 1641,
+      "observed": 1642,
       "ok": true
     },
     {
@@ -368,7 +368,7 @@
       "failures": 0,
       "id": "strategy.every_rejection_is_recorded",
       "kind": "assertion",
-      "observed": 161,
+      "observed": 162,
       "ok": true
     },
     {
@@ -378,7 +378,7 @@
       "failures": 0,
       "id": "origin.no_unlabelled_fields",
       "kind": "assertion",
-      "observed": 1641,
+      "observed": 1642,
       "ok": true
     },
     {
@@ -388,7 +388,7 @@
       "failures": 0,
       "id": "origin.live_matches_snapshot",
       "kind": "assertion",
-      "observed": 1641,
+      "observed": 1642,
       "ok": true
     },
     {
@@ -421,9 +421,9 @@
       "observed": {
         "publication_status": "public",
         "share_alike_only_relationships_all_lanes": 65,
-        "share_alike_only_relationships_in_launch": 0,
+        "share_alike_only_relationships_in_launch": 1,
         "share_alike_only_relationships_validated": 56,
-        "withheld_from_default_export": 0
+        "withheld_from_default_export": 1
       },
       "ok": true
     },
@@ -434,7 +434,7 @@
       "failures": 0,
       "id": "dedupe.one_repository_per_product_per_saas",
       "kind": "assertion",
-      "observed": 1633,
+      "observed": 1632,
       "ok": true
     },
     {
@@ -444,7 +444,7 @@
       "failures": 0,
       "id": "launch.only_validated_edges",
       "kind": "assertion",
-      "observed": 1633,
+      "observed": 1632,
       "ok": true
     },
     {
@@ -466,7 +466,7 @@
       "kind": "assertion",
       "observed": {
         "floor": 100,
-        "launch_saas": 402,
+        "launch_saas": 401,
         "mode": "floor"
       },
       "ok": true
@@ -479,10 +479,10 @@
       "id": "launch.targets",
       "kind": "assertion",
       "observed": {
-        "oss_distinct_products": 689,
-        "oss_projects": 690,
-        "relationships": 1633,
-        "saas_products": 402
+        "oss_distinct_products": 690,
+        "oss_projects": 691,
+        "relationships": 1632,
+        "saas_products": 401
       },
       "ok": true
     }
@@ -505,11 +505,11 @@
       "kind": "observation",
       "observed": {
         "examples": [
-          "github.com/stirling-tools/stirling-pdf (99232 stars: no_recognised_open_source_licence)",
-          "github.com/opendatalab/mineru (85441 stars: no_recognised_open_source_licence)",
-          "github.com/nomic-ai/gpt4all (77335 stars: stale_no_meaningful_activity_12_months)",
-          "github.com/pi-hole/pi-hole (62861 stars: no_recognised_open_source_licence)",
-          "github.com/pocketbase/pocketbase (61553 stars: archived)"
+          "github.com/stirling-tools/stirling-pdf (99325 stars: no_recognised_open_source_licence)",
+          "github.com/opendatalab/mineru (85471 stars: no_recognised_open_source_licence)",
+          "github.com/nomic-ai/gpt4all (77334 stars: stale_no_meaningful_activity_12_months)",
+          "github.com/pi-hole/pi-hole (62887 stars: no_recognised_open_source_licence)",
+          "github.com/pocketbase/pocketbase (61566 stars: archived)"
         ],
         "launch_projects_under_500_stars": 128,
         "rejected_with_10k_plus_stars": 39
@@ -521,12 +521,12 @@
       "id": "strategy.harvest_broad_reject_aggressive",
       "kind": "observation",
       "observed": {
-        "entries_read": 3681,
-        "oss_candidates": 1641,
+        "entries_read": 3682,
+        "oss_candidates": 1642,
         "oss_recommendable": 1480,
-        "rejections_recorded": 3293,
-        "relationship_claims_read": 6069,
-        "relationships_validated": 2156
+        "rejections_recorded": 3294,
+        "relationship_claims_read": 6071,
+        "relationships_validated": 2158
       }
     }
   ],

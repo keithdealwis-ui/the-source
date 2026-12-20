@@ -9,10 +9,10 @@
     ],
     "status": "ok"
   },
-  "dataset_version": "03a1465bc3518b9c",
+  "dataset_version": "004bee75b8a8652f",
   "last_checked": {
-    "newest": "2026-12-19T23:50:09Z",
-    "oldest": "2026-12-19T23:50:09Z"
+    "newest": "2026-12-20T23:22:12Z",
+    "oldest": "2026-12-20T23:22:12Z"
   },
   "more_available": 2,
   "provenance": {
@@ -35,7 +35,7 @@
               "source_id": "opensaasdirectory"
             }
           ],
-          "validated_as_of": "2026-12-19T23:50:09Z"
+          "validated_as_of": "2026-12-20T23:22:12Z"
         },
         "replacement_fit": {
           "caps": [
@@ -81,7 +81,7 @@
         "tag": "v5.38.0"
       },
       "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-19T23:50:09Z",
+      "live_checked_at": "2026-12-20T23:22:12Z",
       "maintenance_status": "active",
       "name": "Gatus",
       "note": {
@@ -122,7 +122,95 @@
       "sources": [
         "opensaasdirectory"
       ],
-      "stars": 13180
+      "stars": 13181
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "listed",
+          "provenance": [
+            {
+              "locator": "README.md#L436",
+              "source_commit": "bce3d3144b245b2146e6e3032d716f27b70a7ef9",
+              "source_id": "opensaasdirectory"
+            }
+          ],
+          "validated_as_of": "2026-12-20T23:22:12Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [],
+            "corroborated": false,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 43.8,
+            "ease_of_adoption": 80.0,
+            "economic_advantage": 45.0,
+            "feature_equivalence": 92.5,
+            "integrations_extensibility": 75.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 40.0
+          },
+          "evidence_families": [
+            "api",
+            "demo",
+            "import",
+            "plugins",
+            "quickstart",
+            "self_host",
+            "sso"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/solidping/solidping",
+      "last_meaningful_activity_at": "2026-12-20T23:12:04Z",
+      "latest_release": {
+        "published_at": "2026-12-19T00:37:33Z",
+        "tag": "v0.72.0"
+      },
+      "licence_spdx": "AGPL-3.0",
+      "live_checked_at": "2026-12-20T23:22:12Z",
+      "maintenance_status": "active",
+      "name": "SolidPing",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "migration path"
+        ],
+        "text": "Strongest on core use-case coverage and migration path."
+      },
+      "oss_id": "github.com/solidping/solidping",
+      "project_health": {
+        "band": "Healthy",
+        "confidence": 89.2,
+        "score": 81.3,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 2,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2026-12-20T23:22:12Z",
+        "score": 79.0,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/solidping/solidping",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "opensaasdirectory"
+      ],
+      "stars": 94
     },
     {
       "evidence": {
@@ -136,7 +224,7 @@
               "source_id": "opensaasdirectory"
             }
           ],
-          "validated_as_of": "2026-12-19T23:50:09Z"
+          "validated_as_of": "2026-12-20T23:22:12Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -173,7 +261,7 @@
       "last_meaningful_activity_at": "2026-11-28T14:03:55Z",
       "latest_release": null,
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-19T23:50:09Z",
+      "live_checked_at": "2026-12-20T23:22:12Z",
       "maintenance_status": "active",
       "name": "OpenStatus",
       "note": {
@@ -194,7 +282,7 @@
         "score": 84.6,
         "trajectory": "Rising"
       },
-      "rank": 2,
+      "rank": 3,
       "replacement_fit": {
         "caps": [],
         "confidence": 84.5,
@@ -210,96 +298,7 @@
       "sources": [
         "opensaasdirectory"
       ],
-      "stars": 9325
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": false,
-          "evidence_class": "listed",
-          "provenance": [
-            {
-              "locator": "README.md#L436",
-              "source_commit": "bce3d3144b245b2146e6e3032d716f27b70a7ef9",
-              "source_id": "opensaasdirectory"
-            }
-          ],
-          "validated_as_of": "2026-12-19T23:50:09Z"
-        },
-        "replacement_fit": {
-          "caps": [],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [],
-            "corroborated": false,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 43.8,
-            "ease_of_adoption": 80.0,
-            "economic_advantage": 60.0,
-            "feature_equivalence": 92.5,
-            "integrations_extensibility": 25.0,
-            "migration_friction": 100.0,
-            "production_commercial_readiness": 20.0
-          },
-          "evidence_families": [
-            "api",
-            "demo",
-            "import",
-            "quickstart",
-            "self_host"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/fclairamb/solidping",
-      "last_meaningful_activity_at": "2026-12-19T22:45:04Z",
-      "latest_release": {
-        "published_at": "2026-12-19T00:37:33Z",
-        "tag": "v0.72.0"
-      },
-      "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-19T23:50:09Z",
-      "maintenance_status": "active",
-      "name": "SolidPing",
-      "note": {
-        "gaps": [
-          "production readiness",
-          "integrations and extensibility"
-        ],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "migration path"
-        ],
-        "text": "Strongest on core use-case coverage and migration path; weakest on production readiness and integrations and extensibility."
-      },
-      "oss_id": "github.com/fclairamb/solidping",
-      "project_health": {
-        "band": "Healthy",
-        "confidence": 89.2,
-        "score": 80.2,
-        "trajectory": "Insufficient history"
-      },
-      "rank": 3,
-      "replacement_fit": {
-        "caps": [],
-        "confidence": 86.5,
-        "evaluated_at": "2026-12-02T08:45:51Z",
-        "score": 72.8,
-        "score_version": "1.4.0"
-      },
-      "repo_url": "https://github.com/fclairamb/solidping",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "opensaasdirectory"
-      ],
-      "stars": 91
+      "stars": 9326
     },
     {
       "evidence": {
@@ -313,7 +312,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-19T23:50:09Z"
+          "validated_as_of": "2026-12-20T23:22:12Z"
         },
         "replacement_fit": {
           "caps": [
@@ -361,7 +360,7 @@
         "tag": "v4.3.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-19T23:50:09Z",
+      "live_checked_at": "2026-12-20T23:22:12Z",
       "maintenance_status": "active",
       "name": "Checkmate",
       "note": {
@@ -416,7 +415,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-19T23:50:09Z"
+          "validated_as_of": "2026-12-20T23:22:12Z"
         },
         "replacement_fit": {
           "caps": [
@@ -459,7 +458,7 @@
         "tag": "v2.2.5"
       },
       "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-19T23:50:09Z",
+      "live_checked_at": "2026-12-20T23:22:12Z",
       "maintenance_status": "active",
       "name": "tianji",
       "note": {
