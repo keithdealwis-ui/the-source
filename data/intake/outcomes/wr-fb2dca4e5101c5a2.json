@@ -1,0 +1,85 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-21T01:14:35Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "lymvista/DeskDive",
+      "created_at": "2026-12-15T09:45:49Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-21T01:14:35Z",
+      "forks": 492,
+      "found": true,
+      "host_repo_id": 1497571407,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 100,
+        "commits_inspected": 1,
+        "issues_closed_12m": 30,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-20T16:26:48Z",
+      "stars": 4521
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-20T16:26:48Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 18
+    }
+  },
+  "note": "waiting-room batch wr-20261220; 1 observation(s)",
+  "oss_id": "github.com/lymvista/deskdive",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'openaiskydive' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/lymvista/deskdive",
+  "request_id": "wr-fb2dca4e5101c5a2",
+  "saas_hint": "openaiskydive",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 89.2,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-21T01:14:35Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/lymvista/deskdive",
+      "score": 76.1,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-20T08:38:38Z",
+  "submitted_by": "waiting-room:grokbot"
+}

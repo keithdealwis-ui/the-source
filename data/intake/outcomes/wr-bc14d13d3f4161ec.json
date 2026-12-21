@@ -1,0 +1,83 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-21T01:15:11Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "RiRiRawrZ615/TermSail",
+      "created_at": "2026-12-20T16:17:14Z",
+      "default_branch": "master",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-21T01:15:11Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1504572001,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 36,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 1,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-20T16:29:03Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-20T16:22:34Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 8
+    }
+  },
+  "note": "waiting-room batch wr-20261220; 1 observation(s)",
+  "oss_id": "github.com/ririrawrz615/termsail",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'termius' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/ririrawrz615/termsail",
+  "request_id": "wr-bc14d13d3f4161ec",
+  "saas_hint": "termius",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 83.3,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-21T01:15:11Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/ririrawrz615/termsail",
+      "score": 51.7,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": []
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-20T20:35:56Z",
+  "submitted_by": "waiting-room:grokbot"
+}
