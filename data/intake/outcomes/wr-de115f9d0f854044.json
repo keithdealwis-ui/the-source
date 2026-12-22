@@ -1,0 +1,191 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-22T03:21:49Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "Hanzla-Double3/faymail",
+      "created_at": "2026-12-19T19:55:49Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-22T03:21:49Z",
+      "forks": 1,
+      "found": true,
+      "host_repo_id": 1503643822,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 55,
+        "commits_inspected": 2,
+        "issues_closed_12m": 3,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-22T02:54:43Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-22T03:08:12Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Transactional email",
+        "excerpt": "self-hosted alternative to mailgun and resend: receive and send email on your domain,",
+        "field": "description",
+        "matched": "mailgun",
+        "saas_id": "mailgun",
+        "saas_name": "Mailgun"
+      },
+      {
+        "category": "Transactional email",
+        "excerpt": "self-hosted alternative to mailgun and resend: receive and send email on your domain,",
+        "field": "description",
+        "matched": "resend",
+        "saas_id": "resend",
+        "saas_name": "Resend"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 16
+    }
+  },
+  "note": "waiting-room batch wr-20261221; 1 observation(s)",
+  "oss_id": "github.com/hanzla-double3/faymail",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/hanzla-double3/faymail",
+  "request_id": "wr-de115f9d0f854044",
+  "saas_hint": "resend",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 89.2,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-22T03:21:49Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/hanzla-double3/faymail",
+      "score": 70.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 50.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 40.0
+        },
+        "evaluated_at": "2026-12-22T03:21:49Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "demo",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "webhook"
+        ],
+        "oss_id": "github.com/hanzla-double3/faymail",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "mailgun",
+        "score": 84.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.4
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 50.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 40.0
+        },
+        "evaluated_at": "2026-12-22T03:21:49Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "demo",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "webhook"
+        ],
+        "oss_id": "github.com/hanzla-double3/faymail",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "resend",
+        "score": 84.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.4
+      }
+    ]
+  },
+  "submitted_at": "2026-12-21T16:40:04Z",
+  "submitted_by": "waiting-room:grokbot"
+}

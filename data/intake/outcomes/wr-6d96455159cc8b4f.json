@@ -1,0 +1,86 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-22T03:20:15Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "sankettaware16/sluice",
+      "created_at": "2026-12-19T19:47:47Z",
+      "default_branch": "master",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-22T03:20:15Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1503637224,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 28,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-19T20:55:37Z",
+      "stars": 2
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a tag",
+      "days_since_meaningful_activity": 2,
+      "last_meaningful_activity_at": "2026-12-19T20:54:53Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 10
+    }
+  },
+  "note": "waiting-room batch wr-20261221; 1 observation(s)",
+  "oss_id": "github.com/sankettaware16/sluice",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'burpsuite' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/sankettaware16/sluice",
+  "request_id": "wr-6d96455159cc8b4f",
+  "saas_hint": "burpsuite",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-22T03:20:15Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/sankettaware16/sluice",
+      "score": 52.6,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-19T20:30:20Z",
+  "submitted_by": "waiting-room:grokbot"
+}

@@ -1,0 +1,134 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-22T03:19:48Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "MySocksAreGone-Dev/LocalTune",
+      "created_at": "2026-12-19T09:48:03Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-22T03:19:48Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1503089803,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 4,
+        "commits_inspected": 4,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 1,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-19T10:42:11Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 2,
+      "last_meaningful_activity_at": "2026-12-19T10:05:38Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Audio streaming",
+        "excerpt": "a free, open-source, super lightweight alternative to spotify. upload and stream your own music with",
+        "field": "description",
+        "matched": "spotify",
+        "saas_id": "spotify",
+        "saas_name": "Spotify"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 0
+    }
+  },
+  "note": "waiting-room batch wr-20261221; 2 observation(s)",
+  "oss_id": "github.com/mysocksaregone-dev/localtune",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/mysocksaregone-dev/localtune",
+  "request_id": "wr-9549cc4fffed9eb5",
+  "saas_hint": "spotify",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-22T03:19:48Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/mysocksaregone-dev/localtune",
+      "score": 51.7,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 82.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 38.7,
+          "economic_advantage": 40.0,
+          "feature_equivalence": 50.0,
+          "integrations_extensibility": null,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2026-12-22T03:19:48Z",
+        "evidence_families": [
+          "data_ownership",
+          "import",
+          "quickstart"
+        ],
+        "oss_id": "github.com/mysocksaregone-dev/localtune",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "spotify",
+        "score": 78.1,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 78.1
+      }
+    ]
+  },
+  "submitted_at": "2026-12-19T12:36:02Z",
+  "submitted_by": "waiting-room:grokbot"
+}
