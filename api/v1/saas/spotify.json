@@ -3,17 +3,16 @@
   "catalogue": {
     "audience": "b2c",
     "rank": 37,
-    "reason": "2 of the 3 recommendations needed have passed the full evaluation; 4 fully evaluated relationships did not qualify as recommendations",
+    "reason": "3 recommendations passed the full evaluation",
     "reasons": [
-      "fewer_than_minimum",
-      "evaluated_not_recommended"
+      "full_evaluation"
     ],
-    "status": "partial"
+    "status": "ok"
   },
-  "dataset_version": "004bee75b8a8652f",
+  "dataset_version": "f6b40bf769b80a33",
   "last_checked": {
-    "newest": "2026-12-20T23:22:12Z",
-    "oldest": "2026-12-20T23:22:12Z"
+    "newest": "2026-12-22T03:49:08Z",
+    "oldest": "2026-12-22T03:49:08Z"
   },
   "more_available": 0,
   "provenance": {
@@ -42,7 +41,7 @@
               "source_id": "diegoleme"
             }
           ],
-          "validated_as_of": "2026-12-20T23:22:12Z"
+          "validated_as_of": "2026-12-22T03:49:08Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -84,7 +83,7 @@
         "tag": "v0.65.0"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-20T23:22:12Z",
+      "live_checked_at": "2026-12-22T03:49:08Z",
       "maintenance_status": "active",
       "name": "Navidrome",
       "note": {
@@ -122,7 +121,7 @@
         "solvohq",
         "diegoleme"
       ],
-      "stars": 25442
+      "stars": 25471
     },
     {
       "evidence": {
@@ -132,11 +131,11 @@
           "provenance": [
             {
               "locator": "data/intake/admitted/wr-ea432b416f79fc38.json",
-              "source_commit": "dbb1110c75dc5b647816ea5634113317ce2bbea3",
+              "source_commit": "751d9450dbfbe4d716598275b15bb2c5271e533e",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-20T23:22:12Z"
+          "validated_as_of": "2026-12-22T03:49:08Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -177,7 +176,7 @@
         "tag": "v0.2.33"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-20T23:22:12Z",
+      "live_checked_at": "2026-12-22T03:49:08Z",
       "maintenance_status": "active",
       "name": "melarka",
       "note": {
@@ -215,11 +214,100 @@
         "intake"
       ],
       "stars": 94
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-9549cc4fffed9eb5.json",
+              "source_commit": "751d9450dbfbe4d716598275b15bb2c5271e533e",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-22T03:49:08Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 100.0,
+            "ease_of_adoption": 38.7,
+            "economic_advantage": 40.0,
+            "feature_equivalence": 50.0,
+            "integrations_extensibility": null,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 100.0
+          },
+          "evidence_families": [
+            "data_ownership",
+            "import",
+            "quickstart"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/MySocksAreGone-Dev/LocalTune",
+      "last_meaningful_activity_at": "2026-12-19T10:05:38Z",
+      "latest_release": {
+        "published_at": "2026-12-19T10:05:38Z",
+        "tag": "v1.3.0"
+      },
+      "licence_spdx": "MIT",
+      "live_checked_at": "2026-12-22T03:49:08Z",
+      "maintenance_status": "active",
+      "name": "LocalTune",
+      "note": {
+        "gaps": [
+          "ease of adoption"
+        ],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "self-hosting and data ownership"
+        ],
+        "text": "Strongest on core use-case coverage and self-hosting and data ownership; weakest on ease of adoption."
+      },
+      "oss_id": "github.com/mysocksaregone-dev/localtune",
+      "project_health": {
+        "band": "Caution",
+        "confidence": 87.6,
+        "score": 51.7,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 3,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 83.5,
+        "evaluated_at": "2026-12-22T03:49:08Z",
+        "score": 78.1,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/MySocksAreGone-Dev/LocalTune",
+      "self_hosting": {
+        "basis": "container image or self-hosting evidence found",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 1
     }
   ],
   "saas": {
     "category": "Audio streaming",
-    "compare_path": null,
+    "compare_path": "/open-source/spotify-alternatives",
     "domain": "spotify.com",
     "name": "Spotify",
     "saas_id": "spotify",
@@ -231,5 +319,5 @@
       "1.4.0"
     ]
   },
-  "status": "insufficient_recommendations"
+  "status": "ok"
 }

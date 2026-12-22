@@ -2,35 +2,35 @@
   "canonical_schema": "the-source.canonical/1",
   "counts": {
     "catalogue_entries": 500,
-    "catalogue_none_yet": 126,
-    "catalogue_ok": 215,
-    "catalogue_partial": 159,
-    "oss_projects": 691,
+    "catalogue_none_yet": 130,
+    "catalogue_ok": 216,
+    "catalogue_partial": 154,
+    "oss_projects": 695,
     "recommendation_gate_evaluated": 1630,
-    "recommendation_gate_failed": 350,
-    "recommendation_gate_passed": 1280,
-    "recommended_relationships": 1280,
+    "recommendation_gate_failed": 349,
+    "recommendation_gate_passed": 1281,
+    "recommended_relationships": 1281,
     "relationships": 1631,
-    "saas_products": 401,
-    "supported_saas": 374,
-    "supported_saas_ok": 215
+    "saas_products": 397,
+    "supported_saas": 370,
+    "supported_saas_ok": 216
   },
-  "data_as_of": "2026-12-20T23:22:12Z",
-  "dataset_version": "004bee75b8a8652f",
+  "data_as_of": "2026-12-22T03:49:08Z",
+  "dataset_version": "f6b40bf769b80a33",
   "export_guard": {
     "export_licence_constraint": "none beyond attribution notices",
     "relationships_exported": 1631,
     "relationships_withheld_share_alike_only": 1
   },
   "files": {
-    "NOTICE.md": "15dd23b22bfb8f4cc99d958eefa4007d073b87ba594b60c259c615949481dd8a",
-    "oss_projects.jsonl": "78b79ad0842e39d8469e16eced8edacb67ce0ba65c36f2d56740534cf4763bc2",
-    "relationships.jsonl": "dbea1f49ae27bf6d5a82bcd0ef1b2cfa300abfd74a286b9402373281a18990ad",
-    "saas_products.jsonl": "3868b826834d0ac6fa3358d31373db79ec543f6c521acd370d1a8e61435e92bd"
+    "NOTICE.md": "8afae1fa878b666ed920fc0f7dc15e728829e169f558b10bf008d448bda90173",
+    "oss_projects.jsonl": "2df891fbad3a6d622975104356ef62131e8b9f115db6909215337dd49b97b288",
+    "relationships.jsonl": "f87b027c1df8adb0ff84b9077d0c27eff4ed4a1fa985c4b8b2fe36b867d7e2d1",
+    "saas_products.jsonl": "49c05d700bff160d412a2ebbe1534d97e6e0508afb5c8091725cb7774a422618"
   },
   "live_checked_at": {
-    "newest": "2026-12-20T23:22:12Z",
-    "oldest": "2026-12-20T23:22:12Z"
+    "newest": "2026-12-22T03:49:08Z",
+    "oldest": "2026-12-22T03:49:08Z"
   },
   "recommendation_gate": {
     "by_tier": {
@@ -40,28 +40,28 @@
         "passed": 200
       },
       "job_matched": {
-        "evaluated": 962,
-        "pass_rate": 0.7131,
-        "passed": 686
+        "evaluated": 960,
+        "pass_rate": 0.7135,
+        "passed": 685
       },
       "single_source": {
-        "evaluated": 453,
-        "pass_rate": 0.8698,
-        "passed": 394
+        "evaluated": 455,
+        "pass_rate": 0.8703,
+        "passed": 396
       }
     },
     "evaluated": 1630,
-    "failed": 350,
+    "failed": 349,
     "failed_by_reason": {
-      "fit_below_job_matched_floor": 276,
+      "fit_below_job_matched_floor": 275,
       "fit_below_single_source_floor": 25,
       "not_credible": 49,
       "not_publishable": 27,
       "not_scored": 1
     },
     "not_scored": 1,
-    "pass_rate": 0.7853,
-    "passed": 1280,
+    "pass_rate": 0.7859,
+    "passed": 1281,
     "relationships": 1631,
     "replacement_fit_min": {
       "corroborated": 60,
@@ -93,7 +93,7 @@
     },
     "intake": {
       "decision": "allow",
-      "pinned_commit": "dbb1110c75dc5b647816ea5634113317ce2bbea3"
+      "pinned_commit": "751d9450dbfbe4d716598275b15bb2c5271e533e"
     },
     "job_match": {
       "decision": "allow",

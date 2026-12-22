@@ -10,10 +10,10 @@
     ],
     "status": "partial"
   },
-  "dataset_version": "004bee75b8a8652f",
+  "dataset_version": "f6b40bf769b80a33",
   "last_checked": {
-    "newest": "2026-12-20T23:22:12Z",
-    "oldest": "2026-12-20T23:22:12Z"
+    "newest": "2026-12-22T03:49:08Z",
+    "oldest": "2026-12-22T03:49:08Z"
   },
   "more_available": 0,
   "provenance": {
@@ -35,7 +35,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-20T23:22:12Z"
+          "validated_as_of": "2026-12-22T03:49:08Z"
         },
         "replacement_fit": {
           "caps": [
@@ -53,18 +53,21 @@
           },
           "dimensions": {
             "core_use_case_coverage": 100.0,
-            "deployment_ownership": 100.0,
-            "ease_of_adoption": 95.5,
-            "economic_advantage": 80.0,
-            "feature_equivalence": 73.3,
-            "integrations_extensibility": null,
-            "migration_friction": 100.0,
-            "production_commercial_readiness": 100.0
+            "deployment_ownership": 93.8,
+            "ease_of_adoption": 100.0,
+            "economic_advantage": 60.0,
+            "feature_equivalence": 85.0,
+            "integrations_extensibility": 25.0,
+            "migration_friction": 66.7,
+            "production_commercial_readiness": 75.0
           },
           "evidence_families": [
+            "api",
+            "cloud_option",
             "data_ownership",
             "demo",
             "import",
+            "multi_user",
             "quickstart",
             "self_host",
             "support"
@@ -73,29 +76,31 @@
         }
       },
       "github_url": "https://github.com/Cawlumm/lyftr",
-      "last_meaningful_activity_at": "2026-12-03T22:40:45Z",
+      "last_meaningful_activity_at": "2026-12-22T02:35:18Z",
       "latest_release": {
-        "published_at": "2026-12-03T20:02:24Z",
-        "tag": "v0.1.0-beta.11"
+        "published_at": "2026-12-11T15:19:27Z",
+        "tag": "v0.1.0-beta.15"
       },
-      "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-20T23:22:12Z",
+      "licence_spdx": "AGPL-3.0",
+      "live_checked_at": "2026-12-22T03:49:08Z",
       "maintenance_status": "active",
       "name": "lyftr",
       "note": {
-        "gaps": [],
+        "gaps": [
+          "integrations and extensibility"
+        ],
         "origin": "derived",
         "strengths": [
           "core use-case coverage",
-          "self-hosting and data ownership"
+          "ease of adoption"
         ],
-        "text": "Strongest on core use-case coverage and self-hosting and data ownership."
+        "text": "Strongest on core use-case coverage and ease of adoption; weakest on integrations and extensibility."
       },
       "oss_id": "github.com/cawlumm/lyftr",
       "project_health": {
         "band": "Healthy",
-        "confidence": 91.1,
-        "score": 71.4,
+        "confidence": 89.7,
+        "score": 76.7,
         "trajectory": "Insufficient history"
       },
       "rank": 1,
@@ -107,10 +112,10 @@
             "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name MyFitnessPal as what it replaces"
           }
         ],
-        "confidence": 81.5,
-        "evaluated_at": "2026-10-20T23:06:47Z",
+        "confidence": 84.5,
+        "evaluated_at": "2026-12-22T03:49:08Z",
         "score": 80.0,
-        "score_version": "1.3.0"
+        "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/Cawlumm/lyftr",
       "self_hosting": {
@@ -134,7 +139,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-20T23:22:12Z"
+          "validated_as_of": "2026-12-22T03:49:08Z"
         },
         "replacement_fit": {
           "caps": [
@@ -175,7 +180,7 @@
         "tag": "2.1.4"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-20T23:22:12Z",
+      "live_checked_at": "2026-12-22T03:49:08Z",
       "maintenance_status": "active",
       "name": "FitBook",
       "note": {
@@ -230,7 +235,8 @@
   "scoring": {
     "methodology": "docs/METHODOLOGY.md",
     "score_version": [
-      "1.3.0"
+      "1.3.0",
+      "1.4.0"
     ]
   },
   "status": "insufficient_recommendations"

@@ -3,18 +3,18 @@
   "catalogue": {
     "audience": "b2b",
     "rank": 47,
-    "reason": "5 recommendations passed the full evaluation",
+    "reason": "6 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "004bee75b8a8652f",
+  "dataset_version": "f6b40bf769b80a33",
   "last_checked": {
-    "newest": "2026-12-20T23:22:12Z",
-    "oldest": "2026-12-20T23:22:12Z"
+    "newest": "2026-12-22T03:49:08Z",
+    "oldest": "2026-12-22T03:49:08Z"
   },
-  "more_available": 0,
+  "more_available": 1,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
@@ -44,7 +44,7 @@
               "source_id": "runacapital"
             }
           ],
-          "validated_as_of": "2026-12-20T23:22:12Z"
+          "validated_as_of": "2026-12-22T03:49:08Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -88,7 +88,7 @@
         "tag": "3.4.3"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-20T23:22:12Z",
+      "live_checked_at": "2026-12-22T03:49:08Z",
       "maintenance_status": "active",
       "name": "DocuSeal",
       "note": {
@@ -124,7 +124,100 @@
         "solvohq",
         "runacapital"
       ],
-      "stars": 19384
+      "stars": 19389
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-655b60c943cd60b8.json",
+              "source_commit": "751d9450dbfbe4d716598275b15bb2c5271e533e",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-22T03:49:08Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 50.0,
+            "ease_of_adoption": 80.0,
+            "economic_advantage": 80.0,
+            "feature_equivalence": 100.0,
+            "integrations_extensibility": 75.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 80.0
+          },
+          "evidence_families": [
+            "api",
+            "demo",
+            "import",
+            "multi_user",
+            "plugins",
+            "quickstart",
+            "self_host",
+            "support",
+            "webhook"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/windowsxpchan/signme",
+      "last_meaningful_activity_at": "2026-12-21T13:24:59Z",
+      "latest_release": {
+        "published_at": "2026-12-21T13:24:59Z",
+        "tag": "v1.6.1"
+      },
+      "licence_spdx": "MIT",
+      "live_checked_at": "2026-12-22T03:49:08Z",
+      "maintenance_status": "active",
+      "name": "signme",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "feature parity"
+        ],
+        "text": "Strongest on core use-case coverage and feature parity."
+      },
+      "oss_id": "github.com/windowsxpchan/signme",
+      "project_health": {
+        "band": "Developing",
+        "confidence": 87.6,
+        "score": 61.4,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 2,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2026-12-22T03:49:08Z",
+        "score": 86.5,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/windowsxpchan/signme",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 0
     },
     {
       "evidence": {
@@ -138,7 +231,7 @@
               "source_id": "runacapital"
             }
           ],
-          "validated_as_of": "2026-12-20T23:22:12Z"
+          "validated_as_of": "2026-12-22T03:49:08Z"
         },
         "replacement_fit": {
           "caps": [
@@ -180,7 +273,7 @@
         "tag": "v15.0.12"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-20T23:22:12Z",
+      "live_checked_at": "2026-12-22T03:49:08Z",
       "maintenance_status": "active",
       "name": "LibreSign",
       "note": {
@@ -199,7 +292,7 @@
         "score": 90.2,
         "trajectory": "Rising"
       },
-      "rank": 2,
+      "rank": 3,
       "replacement_fit": {
         "caps": [
           {
@@ -231,11 +324,11 @@
           "provenance": [
             {
               "locator": "data/intake/admitted/wr-785e2610966157ba.json",
-              "source_commit": "dbb1110c75dc5b647816ea5634113317ce2bbea3",
+              "source_commit": "751d9450dbfbe4d716598275b15bb2c5271e533e",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-20T23:22:12Z"
+          "validated_as_of": "2026-12-22T03:49:08Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -275,7 +368,7 @@
       "last_meaningful_activity_at": "2026-12-18T03:21:55Z",
       "latest_release": null,
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-20T23:22:12Z",
+      "live_checked_at": "2026-12-22T03:49:08Z",
       "maintenance_status": "active",
       "name": "firma",
       "note": {
@@ -296,7 +389,7 @@
         "score": 48.4,
         "trajectory": "Insufficient history"
       },
-      "rank": 3,
+      "rank": 4,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
@@ -312,7 +405,7 @@
       "sources": [
         "intake"
       ],
-      "stars": 2
+      "stars": 3
     },
     {
       "evidence": {
@@ -346,7 +439,7 @@
               "source_id": "altstack"
             }
           ],
-          "validated_as_of": "2026-12-20T23:22:12Z"
+          "validated_as_of": "2026-12-22T03:49:08Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -387,7 +480,7 @@
         "tag": "v2.23.1"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-20T23:22:12Z",
+      "live_checked_at": "2026-12-22T03:49:08Z",
       "maintenance_status": "active",
       "name": "Documenso",
       "note": {
@@ -406,7 +499,7 @@
         "score": 89.0,
         "trajectory": "Stable"
       },
-      "rank": 4,
+      "rank": 5,
       "replacement_fit": {
         "caps": [],
         "confidence": 95.0,
@@ -426,102 +519,7 @@
         "btwso",
         "altstack"
       ],
-      "stars": 16163
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": true,
-          "evidence_class": "listed",
-          "provenance": [
-            {
-              "locator": "README.md#L918",
-              "source_commit": "5008048500e9a7856862ea87e2be30ac0048e1c8",
-              "source_id": "solvohq"
-            }
-          ],
-          "validated_as_of": "2026-12-20T23:22:12Z"
-        },
-        "replacement_fit": {
-          "caps": [],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [
-              "second_upstream_source",
-              "readme_names_product"
-            ],
-            "corroborated": true,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 68.8,
-            "ease_of_adoption": 80.0,
-            "economic_advantage": 45.0,
-            "feature_equivalence": 100.0,
-            "integrations_extensibility": 75.0,
-            "migration_friction": 100.0,
-            "production_commercial_readiness": 80.0
-          },
-          "evidence_families": [
-            "api",
-            "data_ownership",
-            "demo",
-            "import",
-            "multi_user",
-            "plugins",
-            "quickstart",
-            "self_host",
-            "support",
-            "webhook"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/OpenSignLabs/OpenSign",
-      "last_meaningful_activity_at": "2026-12-14T13:10:18Z",
-      "latest_release": {
-        "published_at": "2026-12-14T11:31:20Z",
-        "tag": "v3.3.2"
-      },
-      "licence_disclosure": "open core: recommendation covers the AGPL-3.0 core; parts under non-open terms are excluded",
-      "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-20T23:22:12Z",
-      "maintenance_status": "active",
-      "name": "OpenSign",
-      "note": {
-        "gaps": [],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "feature parity"
-        ],
-        "text": "Strongest on core use-case coverage and feature parity."
-      },
-      "oss_id": "github.com/opensignlabs/opensign",
-      "project_health": {
-        "band": "Healthy",
-        "confidence": 96.6,
-        "score": 76.9,
-        "trajectory": "Stable"
-      },
-      "rank": 5,
-      "replacement_fit": {
-        "caps": [],
-        "confidence": 92.5,
-        "evaluated_at": "2026-11-29T23:57:53Z",
-        "score": 86.6,
-        "score_version": "1.4.0"
-      },
-      "repo_url": "https://github.com/OpenSignLabs/OpenSign",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "solvohq"
-      ],
-      "stars": 7457
+      "stars": 16167
     }
   ],
   "saas": {

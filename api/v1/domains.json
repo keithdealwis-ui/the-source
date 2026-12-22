@@ -1,6 +1,6 @@
 {
   "api_version": "v1",
-  "dataset_version": "004bee75b8a8652f",
+  "dataset_version": "f6b40bf769b80a33",
   "match_semantics": "Lowercase the page hostname and strip one leading \"www.\". A rule matches when its host equals the hostname (or the hostname ends with its host_suffix) and, if it has a path_prefix, the URL path equals the prefix or continues it at a \"/\" (a prefix that ends in \"/\" is a plain prefix). When several rules match, the most specific wins: one with a path_prefix beats one without, a longer path_prefix beats a shorter one, an exact host beats a host_suffix, a longer host_suffix beats a shorter one; remaining ties go to the first rule in file order.",
   "rules": [
     {
@@ -441,10 +441,6 @@
       "saas_id": "basecamp"
     },
     {
-      "host": "ably.com",
-      "saas_id": "ably"
-    },
-    {
       "host": "about.gitlab.com",
       "saas_id": "gitlab"
     },
@@ -581,10 +577,6 @@
     {
       "host": "app.brevo.com",
       "saas_id": "brevo"
-    },
-    {
-      "host": "app.bugsnag.com",
-      "saas_id": "bugsnag"
     },
     {
       "host": "app.checklyhq.com",
@@ -826,10 +818,6 @@
     {
       "host": "app.rocketmoney.com",
       "saas_id": "rocket-money"
-    },
-    {
-      "host": "app.rollbar.com",
-      "saas_id": "rollbar"
     },
     {
       "host": "app.runwayml.com",
@@ -1082,10 +1070,6 @@
     {
       "host": "buffer.com",
       "saas_id": "buffer"
-    },
-    {
-      "host": "bugsnag.com",
-      "saas_id": "bugsnag"
     },
     {
       "host": "business.adobe.com",
@@ -2376,10 +2360,6 @@
       "saas_id": "openai-api"
     },
     {
-      "host": "poeditor.com",
-      "saas_id": "poeditor"
-    },
-    {
       "host": "portal.document360.io",
       "saas_id": "document360"
     },
@@ -2519,10 +2499,6 @@
     {
       "host": "rocketmoney.com",
       "saas_id": "rocket-money"
-    },
-    {
-      "host": "rollbar.com",
-      "saas_id": "rollbar"
     },
     {
       "host": "runwayml.com",
