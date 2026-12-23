@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T03:49:08Z",
+  "as_of": "2026-12-23T00:21:03Z",
   "checks": [
     {
       "criterion": 1,
@@ -57,7 +57,7 @@
         "not_a_repository": 8,
         "not_found": 15,
         "saas_not_in_catalogue": 246,
-        "unmaintained": 61
+        "unmaintained": 62
       },
       "ok": true
     },
@@ -209,7 +209,7 @@
       "failures": 0,
       "id": "activity.recommended_within_12_months",
       "kind": "assertion",
-      "observed": 1488,
+      "observed": 1487,
       "ok": true
     },
     {
@@ -219,7 +219,7 @@
       "failures": 0,
       "id": "activity.evidence_is_not_docs_only",
       "kind": "assertion",
-      "observed": 5457,
+      "observed": 5455,
       "ok": true
     },
     {
@@ -249,7 +249,7 @@
       "failures": 0,
       "id": "licence.recommended_have_recognised_licence",
       "kind": "assertion",
-      "observed": 1488,
+      "observed": 1487,
       "ok": true
     },
     {
@@ -305,13 +305,13 @@
       "observed": {
         "oss_projects": {
           "licence_exception": 31,
-          "recommendable": 1488,
-          "rejected": 131
+          "recommendable": 1487,
+          "rejected": 132
         },
         "relationships": {
           "licence_exception": 28,
-          "recommendable": 2170,
-          "rejected": 3057
+          "recommendable": 2169,
+          "rejected": 3058
         }
       },
       "ok": true
@@ -335,8 +335,8 @@
       "kind": "assertion",
       "observed": {
         "active": 1399,
-        "maintained": 137,
-        "stale": 92,
+        "maintained": 136,
+        "stale": 93,
         "unverified": 22
       },
       "ok": true
@@ -368,7 +368,7 @@
       "failures": 0,
       "id": "strategy.every_rejection_is_recorded",
       "kind": "assertion",
-      "observed": 162,
+      "observed": 163,
       "ok": true
     },
     {
@@ -434,7 +434,7 @@
       "failures": 0,
       "id": "dedupe.one_repository_per_product_per_saas",
       "kind": "assertion",
-      "observed": 1632,
+      "observed": 1631,
       "ok": true
     },
     {
@@ -444,7 +444,7 @@
       "failures": 0,
       "id": "launch.only_validated_edges",
       "kind": "assertion",
-      "observed": 1632,
+      "observed": 1631,
       "ok": true
     },
     {
@@ -479,9 +479,9 @@
       "id": "launch.targets",
       "kind": "assertion",
       "observed": {
-        "oss_distinct_products": 694,
-        "oss_projects": 695,
-        "relationships": 1632,
+        "oss_distinct_products": 693,
+        "oss_projects": 694,
+        "relationships": 1631,
         "saas_products": 397
       },
       "ok": true
@@ -505,11 +505,11 @@
       "kind": "observation",
       "observed": {
         "examples": [
-          "github.com/stirling-tools/stirling-pdf (99433 stars: no_recognised_open_source_licence)",
-          "github.com/opendatalab/mineru (85526 stars: no_recognised_open_source_licence)",
-          "github.com/nomic-ai/gpt4all (77333 stars: stale_no_meaningful_activity_12_months)",
-          "github.com/pi-hole/pi-hole (62958 stars: no_recognised_open_source_licence)",
-          "github.com/pocketbase/pocketbase (61570 stars: archived)"
+          "github.com/stirling-tools/stirling-pdf (99532 stars: no_recognised_open_source_licence)",
+          "github.com/opendatalab/mineru (85563 stars: no_recognised_open_source_licence)",
+          "github.com/nomic-ai/gpt4all (77336 stars: stale_no_meaningful_activity_12_months)",
+          "github.com/pi-hole/pi-hole (62972 stars: no_recognised_open_source_licence)",
+          "github.com/pocketbase/pocketbase (61584 stars: archived)"
         ],
         "launch_projects_under_500_stars": 132,
         "rejected_with_10k_plus_stars": 39
@@ -523,10 +523,10 @@
       "observed": {
         "entries_read": 3690,
         "oss_candidates": 1650,
-        "oss_recommendable": 1488,
-        "rejections_recorded": 3294,
+        "oss_recommendable": 1487,
+        "rejections_recorded": 3295,
         "relationship_claims_read": 6083,
-        "relationships_validated": 2170
+        "relationships_validated": 2169
       }
     }
   ],
