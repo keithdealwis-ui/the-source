@@ -1,0 +1,141 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-23T02:17:47Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "mr-karan/paraph",
+      "created_at": "2026-12-01T14:37:32Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-23T02:17:47Z",
+      "forks": 1,
+      "found": true,
+      "host_repo_id": 1479438553,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU Affero General Public License v3.0",
+      "licence_spdx": "AGPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 103,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 1,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-22T17:22:46Z",
+      "stars": 102
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a tag",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-22T17:13:39Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Documents",
+        "excerpt": "topic google-docs-alternative",
+        "field": "topics",
+        "matched": "google-docs-alternative",
+        "saas_id": "google-docs",
+        "saas_name": "Google Docs"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261222; 1 observation(s)",
+  "oss_id": "github.com/mr-karan/paraph",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced",
+    "hinted SaaS 'googledocs' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/mr-karan/paraph",
+  "request_id": "wr-5da1bd04a18ed5ff",
+  "saas_hint": "googledocs",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-23T02:17:47Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/mr-karan/paraph",
+      "score": 68.9,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 43.8,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 85.0,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 80.0
+        },
+        "evaluated_at": "2026-12-23T02:17:47Z",
+        "evidence_families": [
+          "api",
+          "demo",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/mr-karan/paraph",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "google-docs",
+        "score": 82.3,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 82.3
+      }
+    ]
+  },
+  "submitted_at": "2026-12-22T20:36:32Z",
+  "submitted_by": "waiting-room:grokbot"
+}
