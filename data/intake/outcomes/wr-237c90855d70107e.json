@@ -1,0 +1,140 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-24T02:34:51Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "eyona/eyoRadar",
+      "created_at": "2026-12-22T11:24:33Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-24T02:34:51Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1507022600,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 2,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 2,
+        "tags_seen": 2
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-23T00:07:37Z",
+      "stars": 3
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-23T00:07:38Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Uptime monitoring",
+        "excerpt": "open-source, self-hosted alternative to uptimerobot: your services as the outside world see",
+        "field": "description",
+        "matched": "uptimerobot",
+        "saas_id": "uptimerobot",
+        "saas_name": "UptimeRobot"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 15
+    }
+  },
+  "note": "waiting-room batch wr-20261223; 1 observation(s)",
+  "oss_id": "github.com/eyona/eyoradar",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/eyona/eyoradar",
+  "request_id": "wr-237c90855d70107e",
+  "saas_hint": "uptimerobot",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-24T02:34:51Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/eyona/eyoradar",
+      "score": 61.6,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 60.0
+        },
+        "evaluated_at": "2026-12-24T02:34:51Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "demo",
+          "import",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/eyona/eyoradar",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "uptimerobot",
+        "score": 88.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 88.9
+      }
+    ]
+  },
+  "submitted_at": "2026-12-23T00:38:30Z",
+  "submitted_by": "waiting-room:grokbot"
+}
