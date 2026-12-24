@@ -3,16 +3,16 @@
   "catalogue": {
     "audience": "b2c",
     "rank": 49,
-    "reason": "4 recommendations passed the full evaluation",
+    "reason": "5 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "ea4326255bd96875",
+  "dataset_version": "6f560ced351db3d1",
   "last_checked": {
-    "newest": "2026-12-23T00:21:03Z",
-    "oldest": "2026-12-23T00:21:03Z"
+    "newest": "2026-12-24T01:20:20Z",
+    "oldest": "2026-12-24T01:20:20Z"
   },
   "more_available": 0,
   "provenance": {
@@ -20,6 +20,7 @@
     "sources": [
       "altstack",
       "diegoleme",
+      "intake",
       "job_match",
       "opensaasdirectory",
       "solvohq"
@@ -53,7 +54,7 @@
               "source_id": "altstack"
             }
           ],
-          "validated_as_of": "2026-12-23T00:21:03Z"
+          "validated_as_of": "2026-12-24T01:20:20Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -95,7 +96,7 @@
         "tag": "v4.0.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-23T00:21:03Z",
+      "live_checked_at": "2026-12-24T01:20:20Z",
       "maintenance_status": "active",
       "name": "Immich",
       "note": {
@@ -133,7 +134,7 @@
         "diegoleme",
         "altstack"
       ],
-      "stars": 123615
+      "stars": 123760
     },
     {
       "evidence": {
@@ -152,7 +153,7 @@
               "source_id": "diegoleme"
             }
           ],
-          "validated_as_of": "2026-12-23T00:21:03Z"
+          "validated_as_of": "2026-12-24T01:20:20Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -193,7 +194,7 @@
         "tag": "1.9.0"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-23T00:21:03Z",
+      "live_checked_at": "2026-12-24T01:20:20Z",
       "maintenance_status": "active",
       "name": "LibrePhotos",
       "note": {
@@ -231,7 +232,101 @@
         "solvohq",
         "diegoleme"
       ],
-      "stars": 8247
+      "stars": 8251
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-33ddd03ec620710f.json",
+              "source_commit": "698b59fabe3df76f5a462973a64873a6270af972",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-24T01:20:20Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 68.8,
+            "ease_of_adoption": 100.0,
+            "economic_advantage": 45.0,
+            "feature_equivalence": 50.0,
+            "integrations_extensibility": 25.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 75.0
+          },
+          "evidence_families": [
+            "api",
+            "cloud_option",
+            "demo",
+            "import",
+            "multi_user",
+            "quickstart",
+            "self_host",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/itspsr/bharatbox",
+      "last_meaningful_activity_at": "2026-12-23T10:03:19Z",
+      "latest_release": {
+        "published_at": "2026-12-21T15:44:24Z",
+        "tag": "v3.0.0-beta.1"
+      },
+      "licence_spdx": "AGPL-3.0",
+      "live_checked_at": "2026-12-24T01:20:20Z",
+      "maintenance_status": "active",
+      "name": "bharatbox",
+      "note": {
+        "gaps": [
+          "integrations and extensibility"
+        ],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "ease of adoption"
+        ],
+        "text": "Strongest on core use-case coverage and ease of adoption; weakest on integrations and extensibility."
+      },
+      "oss_id": "github.com/itspsr/bharatbox",
+      "project_health": {
+        "band": "Developing",
+        "confidence": 88.1,
+        "score": 67.4,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 3,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2026-12-24T01:20:20Z",
+        "score": 76.6,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/itspsr/bharatbox",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 0
     },
     {
       "evidence": {
@@ -245,7 +340,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-23T00:21:03Z"
+          "validated_as_of": "2026-12-24T01:20:20Z"
         },
         "replacement_fit": {
           "caps": [
@@ -289,7 +384,7 @@
         "tag": "16.5.0"
       },
       "licence_spdx": "GPL-2.0",
-      "live_checked_at": "2026-12-23T00:21:03Z",
+      "live_checked_at": "2026-12-24T01:20:20Z",
       "maintenance_status": "active",
       "name": "Piwigo",
       "note": {
@@ -308,7 +403,7 @@
         "score": 81.9,
         "trajectory": "Declining"
       },
-      "rank": 3,
+      "rank": 4,
       "replacement_fit": {
         "caps": [
           {
@@ -344,7 +439,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-23T00:21:03Z"
+          "validated_as_of": "2026-12-24T01:20:20Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -386,7 +481,7 @@
         "tag": "v1.0.2"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-23T00:21:03Z",
+      "live_checked_at": "2026-12-24T01:20:20Z",
       "maintenance_status": "maintained",
       "name": "lynavo-drive",
       "note": {
@@ -405,7 +500,7 @@
         "score": 77.4,
         "trajectory": "Rising"
       },
-      "rank": 4,
+      "rank": 5,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,

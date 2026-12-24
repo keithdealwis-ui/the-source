@@ -1,6 +1,6 @@
 {
   "api_version": "v1",
-  "dataset_version": "ea4326255bd96875",
+  "dataset_version": "6f560ced351db3d1",
   "match_semantics": "Lowercase the page hostname and strip one leading \"www.\". A rule matches when its host equals the hostname (or the hostname ends with its host_suffix) and, if it has a path_prefix, the URL path equals the prefix or continues it at a \"/\" (a prefix that ends in \"/\" is a plain prefix). When several rules match, the most specific wins: one with a path_prefix beats one without, a longer path_prefix beats a shorter one, an exact host beats a host_suffix, a longer host_suffix beats a shorter one; remaining ties go to the first rule in file order.",
   "rules": [
     {
@@ -1073,11 +1073,6 @@
     },
     {
       "host": "business.adobe.com",
-      "path_prefix": "/products/analytics",
-      "saas_id": "adobe-analytics"
-    },
-    {
-      "host": "business.adobe.com",
       "path_prefix": "/products/experience-manager",
       "saas_id": "adobe-experience-manager"
     },
@@ -1382,10 +1377,6 @@
       "saas_id": "zoho-crm"
     },
     {
-      "host": "cronometer.com",
-      "saas_id": "cronometer"
-    },
-    {
       "host": "crowdin.com",
       "saas_id": "crowdin"
     },
@@ -1602,11 +1593,6 @@
     {
       "host": "evernote.com",
       "saas_id": "evernote"
-    },
-    {
-      "host": "experience.adobe.com",
-      "path_prefix": "/analytics",
-      "saas_id": "adobe-analytics"
     },
     {
       "host": "facebook.com",
@@ -2167,6 +2153,10 @@
       "saas_id": "livechat"
     },
     {
+      "host": "my.nextdns.io",
+      "saas_id": "nextdns"
+    },
+    {
       "host": "my.papertrailapp.com",
       "saas_id": "papertrail"
     },
@@ -2201,6 +2191,10 @@
     {
       "host": "next.waveapps.com",
       "saas_id": "wave"
+    },
+    {
+      "host": "nextdns.io",
+      "saas_id": "nextdns"
     },
     {
       "host": "ngrok.com",
