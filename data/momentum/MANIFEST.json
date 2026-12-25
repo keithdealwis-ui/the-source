@@ -1,54 +1,54 @@
 {
-  "as_of": "2026-12-24T01:20:20Z",
+  "as_of": "2026-12-25T02:23:34Z",
   "counts": {
-    "measured_any_window": 1653,
-    "projects": 1680
+    "measured_any_window": 1658,
+    "projects": 1683
   },
   "coverage": {
     "1": {
       "acceleration": {
         "labels": {
-          "accelerating": 166,
-          "decelerating": 280,
-          "steady": 1207
+          "accelerating": 250,
+          "decelerating": 223,
+          "steady": 1180
         },
         "measurable_from": "2026-10-04",
         "prior_base": {
-          "base_day": "2026-12-22",
+          "base_day": "2026-12-23",
           "base_gap_days": 0,
           "exact": true,
-          "target_day": "2026-12-22"
+          "target_day": "2026-12-23"
         },
         "projects": {
           "identity_changed": 0,
           "insufficient_history": 0,
           "measured": 1653,
-          "no_baseline": 0,
+          "no_baseline": 5,
           "not_observed": 0,
           "suppressed": 0
         },
         "status": "measured"
       },
       "base": {
-        "base_day": "2026-12-23",
+        "base_day": "2026-12-24",
         "base_gap_days": 0,
         "exact": true,
-        "target_day": "2026-12-23",
+        "target_day": "2026-12-24",
         "tolerance_days": 0
       },
       "calendar_days_in_window": 2,
       "measurable_from": "2026-10-03",
       "momentum": {
-        "declining": 26,
-        "flat": 1261,
-        "rising": 317,
-        "surging": 49
+        "declining": 5,
+        "flat": 1253,
+        "rising": 352,
+        "surging": 48
       },
       "projects": {
         "identity_changed": 0,
         "insufficient_history": 0,
-        "measured": 1653,
-        "no_baseline": 5,
+        "measured": 1658,
+        "no_baseline": 3,
         "not_observed": 22,
         "suppressed": 0
       },
@@ -58,46 +58,46 @@
     "30": {
       "acceleration": {
         "labels": {
-          "accelerating": 111,
-          "decelerating": 252,
-          "steady": 1103
+          "accelerating": 116,
+          "decelerating": 244,
+          "steady": 1106
         },
         "measurable_from": "2026-12-01",
         "prior_base": {
-          "base_day": "2026-10-25",
+          "base_day": "2026-10-26",
           "base_gap_days": 0,
           "exact": true,
-          "target_day": "2026-10-25"
+          "target_day": "2026-10-26"
         },
         "projects": {
           "identity_changed": 1,
           "insufficient_history": 0,
           "measured": 1466,
-          "no_baseline": 137,
+          "no_baseline": 140,
           "not_observed": 0,
           "suppressed": 0
         },
         "status": "measured"
       },
       "base": {
-        "base_day": "2026-11-24",
+        "base_day": "2026-11-25",
         "base_gap_days": 0,
         "exact": true,
-        "target_day": "2026-11-24",
+        "target_day": "2026-11-25",
         "tolerance_days": 3
       },
       "calendar_days_in_window": 31,
       "measurable_from": "2026-11-01",
       "momentum": {
         "declining": 12,
-        "flat": 928,
-        "rising": 592,
-        "surging": 72
+        "flat": 924,
+        "rising": 596,
+        "surging": 75
       },
       "projects": {
         "identity_changed": 0,
         "insufficient_history": 0,
-        "measured": 1604,
+        "measured": 1607,
         "no_baseline": 54,
         "not_observed": 22,
         "suppressed": 0
@@ -109,10 +109,14 @@
       "acceleration": {
         "labels": {},
         "measurable_from": "2026-10-16",
-        "prior_base": null,
+        "prior_base": {
+          "base_day": "2026-12-05",
+          "reason": "nearest snapshot on or before 2026-12-11 is 2026-12-05, 6 d early (tolerance 1 d)",
+          "target_day": "2026-12-11"
+        },
         "projects": {
           "identity_changed": 0,
-          "insufficient_history": 0,
+          "insufficient_history": 1642,
           "measured": 0,
           "no_baseline": 0,
           "not_observed": 0,
@@ -121,24 +125,30 @@
         "status": "insufficient_history"
       },
       "base": {
-        "base_day": "2026-12-05",
-        "reason": "nearest snapshot on or before 2026-12-17 is 2026-12-05, 12 d early (tolerance 1 d)",
-        "target_day": "2026-12-17",
+        "base_day": "2026-12-18",
+        "base_gap_days": 0,
+        "exact": true,
+        "target_day": "2026-12-18",
         "tolerance_days": 1
       },
-      "calendar_days_in_window": null,
+      "calendar_days_in_window": 8,
       "measurable_from": "2026-10-09",
-      "momentum": {},
+      "momentum": {
+        "declining": 7,
+        "flat": 1053,
+        "rising": 515,
+        "surging": 67
+      },
       "projects": {
         "identity_changed": 0,
-        "insufficient_history": 1680,
-        "measured": 0,
-        "no_baseline": 0,
-        "not_observed": 0,
+        "insufficient_history": 0,
+        "measured": 1642,
+        "no_baseline": 19,
+        "not_observed": 22,
         "suppressed": 0
       },
-      "snapshots_in_window": 0,
-      "status": "insufficient_history"
+      "snapshots_in_window": 8,
+      "status": "measured"
     },
     "90": {
       "acceleration": {
@@ -156,8 +166,8 @@
         "status": "insufficient_history"
       },
       "base": {
-        "reason": "no snapshot on or before 2026-09-25; oldest held is 2026-10-02",
-        "target_day": "2026-09-25",
+        "reason": "no snapshot on or before 2026-09-26; oldest held is 2026-10-02",
+        "target_day": "2026-09-26",
         "tolerance_days": 7
       },
       "calendar_days_in_window": null,
@@ -165,7 +175,7 @@
       "momentum": {},
       "projects": {
         "identity_changed": 0,
-        "insufficient_history": 1680,
+        "insufficient_history": 1683,
         "measured": 0,
         "no_baseline": 0,
         "not_observed": 0,
@@ -176,13 +186,12 @@
     }
   },
   "files": {
-    "live.json": "c6458921bbaf9bba919a529ee0b63c571654e7507553ea78a4a75d96f6e32748",
-    "projects.jsonl": "9dacb8ca216e4a9f1e5bc27c5f53ff930e1e59a0717cdee6ee16bb1ce3f925ed"
+    "live.json": "ffcc5c295a0401d3dcd5862394dd6044b98d401538d1f40ba0235b81a21cf9be",
+    "projects.jsonl": "93bae51b32ba2f4dc86d323ff288222d4ed41fc47d7c27733b9612997351e68c"
   },
   "history": {
-    "dataset_version": "6f560ced351db3d1",
+    "dataset_version": "0e733b7204c97bc8",
     "day_sha256": {
-      "2026-10-24": "f5d3e398f23d4f8120abfc342159d406c5d5c99737c863710a911fe01746ba91",
       "2026-10-25": "e1d6faf2c8a02c59964eb0783b49d604c6fb4dedb936afc7967c82f559414fd2",
       "2026-10-26": "97ae9ec90a20a29992eca75469ecfcacfa205f8d7779402fdd0e8a58eb5ab8fb",
       "2026-10-27": "1db3ae565f329cf9b57354efc2b1267ae3afe5b77289284051bc00422e5b2978",
@@ -231,11 +240,11 @@
       "2026-12-21": "1a98aed6fc6dcde4a8014fe094f12fd06d0b97482b2198499b5e9d94591ed3e4",
       "2026-12-22": "ca763baca5e423df590cc8aa5b93c7d38c99e0fdbfac94435922c7916c4bf2b4",
       "2026-12-23": "6a8b848ce5805b5df1729ae29df43159884aa56d0c43c1734c951105f527491f",
-      "2026-12-24": "b0b636a21a3ab23456154ad40b86827a5e7687b452f747bedacbe783ca18aee8"
+      "2026-12-24": "b0b636a21a3ab23456154ad40b86827a5e7687b452f747bedacbe783ca18aee8",
+      "2026-12-25": "d96bc713154077ddc537b5e98287d458128680587cf4d2d8d0461c3273746955"
     },
-    "days_held": 72,
+    "days_held": 73,
     "days_read": [
-      "2026-10-24",
       "2026-10-25",
       "2026-10-26",
       "2026-10-27",
@@ -284,11 +293,12 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
-    "newest": "2026-12-24",
+    "newest": "2026-12-25",
     "oldest": "2026-10-02",
-    "run_id": "2026-12-24-schedule-a1"
+    "run_id": "2026-12-25-schedule-a1"
   },
   "methodology": {
     "doc": "docs/MOMENTUM.md",
@@ -296,14 +306,14 @@
     "parameters_sha256": "01af1682dfe9465e76bead08cab61e44e88e95f3301671879d98082dd94a8e65",
     "version": "1.1.0"
   },
-  "on": "2026-12-24",
+  "on": "2026-12-25",
   "sanity": {
     "live": {
-      "as_of": "2026-12-24T01:20:20Z",
-      "endpoint_as_of": "2026-12-24T01:20:20Z",
+      "as_of": "2026-12-25T02:23:34Z",
+      "endpoint_as_of": "2026-12-25T02:23:34Z",
       "lag_hours": 0.0,
       "max_lag_hours": 6,
-      "sha256": "8699aea959513059581601febe41f8241854f3d56f8b890303a0b18db5e359fb",
+      "sha256": "852ecb4e969180e2e5a78efa5414ceeeb93839c257b8db56a967d8166908c820",
       "status": "compared"
     },
     "parameters": {

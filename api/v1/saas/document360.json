@@ -10,10 +10,10 @@
     ],
     "status": "partial"
   },
-  "dataset_version": "6f560ced351db3d1",
+  "dataset_version": "0e733b7204c97bc8",
   "last_checked": {
-    "newest": "2026-12-24T01:20:20Z",
-    "oldest": "2026-12-24T01:20:20Z"
+    "newest": "2026-12-25T02:23:34Z",
+    "oldest": "2026-12-25T02:23:34Z"
   },
   "more_available": 0,
   "provenance": {
@@ -35,10 +35,16 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-24T01:20:20Z"
+          "validated_as_of": "2026-12-25T02:23:34Z"
         },
         "replacement_fit": {
-          "caps": [],
+          "caps": [
+            {
+              "cap": 80.0,
+              "id": "uncorroborated_pairing",
+              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Document360 as what it replaces"
+            }
+          ],
           "core_gate": "passed",
           "corroboration": {
             "basis": [],
@@ -48,19 +54,23 @@
           "dimensions": {
             "core_use_case_coverage": 100.0,
             "deployment_ownership": 91.7,
-            "ease_of_adoption": 69.7,
+            "ease_of_adoption": 72.5,
             "economic_advantage": 45.0,
-            "feature_equivalence": 50.0,
-            "integrations_extensibility": null,
-            "migration_friction": null,
-            "production_commercial_readiness": 75.0
+            "feature_equivalence": 92.5,
+            "integrations_extensibility": 100.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 80.0
           },
           "evidence_families": [
+            "api",
             "cloud_option",
             "demo",
+            "import",
             "multi_user",
+            "plugins",
             "quickstart",
             "self_host",
+            "sso",
             "support"
           ],
           "scoring_path": "single_project"
@@ -73,7 +83,7 @@
         "tag": "v0.98.2"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-24T01:20:20Z",
+      "live_checked_at": "2026-12-25T02:23:34Z",
       "maintenance_status": "active",
       "name": "docmost",
       "note": {
@@ -81,23 +91,29 @@
         "origin": "derived",
         "strengths": [
           "core use-case coverage",
-          "self-hosting and data ownership"
+          "integrations and extensibility"
         ],
-        "text": "Strongest on core use-case coverage and self-hosting and data ownership."
+        "text": "Strongest on core use-case coverage and integrations and extensibility."
       },
       "oss_id": "github.com/docmost/docmost",
       "project_health": {
         "band": "Healthy",
         "confidence": 95.0,
-        "score": 76.9,
-        "trajectory": "Stable"
+        "score": 74.8,
+        "trajectory": "Rising"
       },
       "rank": 1,
       "replacement_fit": {
-        "caps": [],
-        "confidence": 78.5,
-        "evaluated_at": "2026-11-29T00:26:36Z",
-        "score": 77.3,
+        "caps": [
+          {
+            "cap": 80.0,
+            "id": "uncorroborated_pairing",
+            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Document360 as what it replaces"
+          }
+        ],
+        "confidence": 84.5,
+        "evaluated_at": "2026-12-25T02:23:34Z",
+        "score": 80.0,
         "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/docmost/docmost",
@@ -108,7 +124,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 22726
+      "stars": 22738
     },
     {
       "evidence": {
@@ -122,7 +138,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-24T01:20:20Z"
+          "validated_as_of": "2026-12-25T02:23:34Z"
         },
         "replacement_fit": {
           "caps": [
@@ -169,7 +185,7 @@
         "tag": "v1.10.0"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-24T01:20:20Z",
+      "live_checked_at": "2026-12-25T02:23:34Z",
       "maintenance_status": "active",
       "name": "wiki-go",
       "note": {

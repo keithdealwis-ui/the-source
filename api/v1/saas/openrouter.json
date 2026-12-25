@@ -9,10 +9,10 @@
     ],
     "status": "partial"
   },
-  "dataset_version": "6f560ced351db3d1",
+  "dataset_version": "0e733b7204c97bc8",
   "last_checked": {
-    "newest": "2026-12-24T01:20:20Z",
-    "oldest": "2026-12-24T01:20:20Z"
+    "newest": "2026-12-25T02:23:34Z",
+    "oldest": "2026-12-25T02:23:34Z"
   },
   "more_available": 0,
   "provenance": {
@@ -31,11 +31,11 @@
           "provenance": [
             {
               "locator": "data/intake/admitted/wr-3ace16d771ff4269.json",
-              "source_commit": "698b59fabe3df76f5a462973a64873a6270af972",
+              "source_commit": "385e9a8908febe40cc1dc30a488f3a4ab3232d76",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-24T01:20:20Z"
+          "validated_as_of": "2026-12-25T02:23:34Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -78,7 +78,7 @@
         "tag": "v0.7.2"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-24T01:20:20Z",
+      "live_checked_at": "2026-12-25T02:23:34Z",
       "maintenance_status": "active",
       "name": "freelm",
       "note": {
@@ -130,7 +130,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-24T01:20:20Z"
+          "validated_as_of": "2026-12-25T02:23:34Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -142,9 +142,9 @@
           },
           "dimensions": {
             "core_use_case_coverage": 100.0,
-            "deployment_ownership": 75.0,
-            "ease_of_adoption": 80.0,
-            "economic_advantage": 80.0,
+            "deployment_ownership": 50.0,
+            "ease_of_adoption": 100.0,
+            "economic_advantage": 60.0,
             "feature_equivalence": 16.7,
             "integrations_extensibility": 100.0,
             "migration_friction": 66.7,
@@ -152,7 +152,6 @@
           },
           "evidence_families": [
             "api",
-            "cloud_option",
             "demo",
             "import",
             "multi_user",
@@ -173,7 +172,7 @@
         "tag": "v0.1.1"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-24T01:20:20Z",
+      "live_checked_at": "2026-12-25T02:23:34Z",
       "maintenance_status": "active",
       "name": "OrcaRouter-Lite",
       "note": {
@@ -183,24 +182,24 @@
         "origin": "derived",
         "strengths": [
           "core use-case coverage",
-          "integrations and extensibility"
+          "ease of adoption"
         ],
-        "text": "Strongest on core use-case coverage and integrations and extensibility; weakest on feature parity."
+        "text": "Strongest on core use-case coverage and ease of adoption; weakest on feature parity."
       },
       "oss_id": "github.com/continuum-ai-corp/orcarouter-lite",
       "project_health": {
         "band": "Healthy",
         "confidence": 93.7,
-        "score": 73.5,
+        "score": 77.9,
         "trajectory": "Insufficient history"
       },
       "rank": 2,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
-        "evaluated_at": "2026-10-18T02:47:20Z",
-        "score": 75.7,
-        "score_version": "1.3.0"
+        "evaluated_at": "2026-12-25T02:23:34Z",
+        "score": 75.2,
+        "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/Continuum-AI-Corp/OrcaRouter-Lite",
       "self_hosting": {
@@ -210,7 +209,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 4562
+      "stars": 4240
     }
   ],
   "saas": {
@@ -224,7 +223,6 @@
   "scoring": {
     "methodology": "docs/METHODOLOGY.md",
     "score_version": [
-      "1.3.0",
       "1.4.0"
     ]
   },

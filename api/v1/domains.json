@@ -1,6 +1,6 @@
 {
   "api_version": "v1",
-  "dataset_version": "6f560ced351db3d1",
+  "dataset_version": "0e733b7204c97bc8",
   "match_semantics": "Lowercase the page hostname and strip one leading \"www.\". A rule matches when its host equals the hostname (or the hostname ends with its host_suffix) and, if it has a path_prefix, the URL path equals the prefix or continues it at a \"/\" (a prefix that ends in \"/\" is a plain prefix). When several rules match, the most specific wins: one with a path_prefix beats one without, a longer path_prefix beats a shorter one, an exact host beats a host_suffix, a longer host_suffix beats a shorter one; remaining ties go to the first rule in file order.",
   "rules": [
     {
@@ -50,10 +50,6 @@
     {
       "host_suffix": ".app.netsuite.com",
       "saas_id": "netsuite"
-    },
-    {
-      "host_suffix": ".appiancloud.com",
-      "saas_id": "appian"
     },
     {
       "host_suffix": ".apps.dynatrace.com",
@@ -195,10 +191,6 @@
     {
       "host_suffix": ".freshdesk.com",
       "saas_id": "freshdesk"
-    },
-    {
-      "host_suffix": ".freshservice.com",
-      "saas_id": "freshservice"
     },
     {
       "host_suffix": ".github.dev",
@@ -776,10 +768,6 @@
       "saas_id": "netlify"
     },
     {
-      "host": "app.outreach.io",
-      "saas_id": "outreach"
-    },
-    {
       "host": "app.pandadoc.com",
       "saas_id": "pandadoc"
     },
@@ -922,10 +910,6 @@
     {
       "host": "appdynamics.com",
       "saas_id": "appdynamics"
-    },
-    {
-      "host": "appian.com",
-      "saas_id": "appian"
     },
     {
       "host": "asana.com",
@@ -1664,10 +1648,6 @@
       "saas_id": "freshdesk"
     },
     {
-      "host": "freshservice.com",
-      "saas_id": "freshservice"
-    },
-    {
       "host": "freshworks.com",
       "path_prefix": "/crm/sales",
       "saas_id": "freshsales"
@@ -2288,10 +2268,6 @@
     {
       "host": "outlook.office365.com",
       "saas_id": "microsoft-outlook"
-    },
-    {
-      "host": "outreach.io",
-      "saas_id": "outreach"
     },
     {
       "host": "pagerduty.com",
