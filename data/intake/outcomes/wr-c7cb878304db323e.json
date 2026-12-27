@@ -1,0 +1,136 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-27T01:29:48Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "Louis-Navarro/tea-time",
+      "created_at": "2026-12-24T17:49:37Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-27T01:29:48Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1510452726,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 2,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-24T17:56:30Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 2,
+      "last_meaningful_activity_at": "2026-12-24T17:47:01Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Time tracking",
+        "excerpt": "ce, local-first time tracker for macos. alternative to clockify.",
+        "field": "description",
+        "matched": "clockify",
+        "saas_id": "clockify",
+        "saas_name": "Clockify"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 0
+    }
+  },
+  "note": "waiting-room batch wr-20261226; 1 observation(s)",
+  "oss_id": "github.com/louis-navarro/tea-time",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/louis-navarro/tea-time",
+  "request_id": "wr-c7cb878304db323e",
+  "saas_hint": "clockify",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-27T01:29:48Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/louis-navarro/tea-time",
+      "score": 40.2,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 82.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 39.5,
+          "economic_advantage": 40.0,
+          "feature_equivalence": 73.3,
+          "integrations_extensibility": null,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 50.0
+        },
+        "evaluated_at": "2026-12-27T01:29:48Z",
+        "evidence_families": [
+          "data_ownership",
+          "import",
+          "quickstart",
+          "support"
+        ],
+        "oss_id": "github.com/louis-navarro/tea-time",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "clockify",
+        "score": 76.6,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 76.6
+      }
+    ]
+  },
+  "submitted_at": "2026-12-24T20:34:17Z",
+  "submitted_by": "waiting-room:grokbot"
+}

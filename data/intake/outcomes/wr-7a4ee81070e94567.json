@@ -1,0 +1,86 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-27T01:30:47Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "ragulk143/FreecrawlerMCP",
+      "created_at": "2026-12-26T08:29:31Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-27T01:30:47Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1512294170,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 11,
+        "commits_inspected": 7,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 2,
+        "tags_seen": 2
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-26T10:01:31Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-26T09:16:03Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 11
+    }
+  },
+  "note": "waiting-room batch wr-20261226; 1 observation(s)",
+  "oss_id": "github.com/ragulk143/freecrawlermcp",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'firecrawl' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/ragulk143/freecrawlermcp",
+  "request_id": "wr-7a4ee81070e94567",
+  "saas_hint": "firecrawl",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-27T01:30:47Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/ragulk143/freecrawlermcp",
+      "score": 52.7,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-26T12:35:35Z",
+  "submitted_by": "waiting-room:grokbot"
+}

@@ -1,0 +1,137 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-27T01:30:31Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "GPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "WPPlugins/chatbudgie",
+      "created_at": "2026-12-26T05:54:10Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-27T01:30:31Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1512167928,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU General Public License v3.0",
+      "licence_spdx": "GPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 17,
+        "commits_inspected": 15,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-26T05:54:49Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a tag",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-26T05:54:44Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Customer support",
+        "excerpt": "ntent using rag technology. it&#39;s an alternative to tidio and ai engine.",
+        "field": "description",
+        "matched": "tidio",
+        "saas_id": "tidio",
+        "saas_name": "Tidio"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 1
+    }
+  },
+  "note": "waiting-room batch wr-20261226; 1 observation(s)",
+  "oss_id": "github.com/wpplugins/chatbudgie",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/wpplugins/chatbudgie",
+  "request_id": "wr-7c2e8144cfa2813d",
+  "saas_hint": "tidio",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 81.9,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-27T01:30:31Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/wpplugins/chatbudgie",
+      "score": 48.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 46.2,
+          "ease_of_adoption": 60.0,
+          "economic_advantage": 34.0,
+          "feature_equivalence": 50.0,
+          "integrations_extensibility": 50.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 25.0
+        },
+        "evaluated_at": "2026-12-27T01:30:31Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "demo",
+          "plugins",
+          "quickstart",
+          "support"
+        ],
+        "oss_id": "github.com/wpplugins/chatbudgie",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "tidio",
+        "score": 62.0,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 62.0
+      }
+    ]
+  },
+  "submitted_at": "2026-12-26T08:35:53Z",
+  "submitted_by": "waiting-room:grokbot"
+}

@@ -1,0 +1,136 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-27T01:30:51Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "muhammad-4li/pdfcompose",
+      "created_at": "2026-12-26T11:29:22Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-27T01:30:51Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1512454916,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU Affero General Public License v3.0",
+      "licence_spdx": "AGPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 7,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 1,
+        "tags_seen": 2
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-26T13:15:13Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-26T13:08:58Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "E-signature",
+        "excerpt": "topic docusign-alternative",
+        "field": "topics",
+        "matched": "docusign-alternative",
+        "saas_id": "docusign",
+        "saas_name": "DocuSign"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 10
+    }
+  },
+  "note": "waiting-room batch wr-20261226; 1 observation(s)",
+  "oss_id": "github.com/muhammad-4li/pdfcompose",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/muhammad-4li/pdfcompose",
+  "request_id": "wr-e1a7f5c932f35e17",
+  "saas_hint": "docusign",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-27T01:30:51Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/muhammad-4li/pdfcompose",
+      "score": 59.0,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 43.8,
+          "ease_of_adoption": 60.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 61.7,
+          "integrations_extensibility": 25.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 20.0
+        },
+        "evaluated_at": "2026-12-27T01:30:51Z",
+        "evidence_families": [
+          "api",
+          "import",
+          "quickstart",
+          "self_host"
+        ],
+        "oss_id": "github.com/muhammad-4li/pdfcompose",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "docusign",
+        "score": 65.1,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 65.1
+      }
+    ]
+  },
+  "submitted_at": "2026-12-26T12:35:36Z",
+  "submitted_by": "waiting-room:grokbot"
+}

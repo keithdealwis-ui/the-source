@@ -1,0 +1,137 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-27T01:29:30Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "onionskin-studio/onionskin.studio",
+      "created_at": "2026-12-19T20:11:59Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-27T01:29:30Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1503656494,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 203,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-26T14:47:59Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-26T14:47:58Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Design",
+        "excerpt": "topic figma-alternative",
+        "field": "topics",
+        "matched": "figma-alternative",
+        "saas_id": "figma",
+        "saas_name": "Figma"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 7
+    }
+  },
+  "note": "waiting-room batch wr-20261226; 1 observation(s)",
+  "oss_id": "github.com/onionskin-studio/onionskin.studio",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced",
+    "hinted SaaS 'figmamotion' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/onionskin-studio/onionskin.studio",
+  "request_id": "wr-f4842f1da3fb4a98",
+  "saas_hint": "figmamotion",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-27T01:29:30Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/onionskin-studio/onionskin.studio",
+      "score": 54.7,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 38.4,
+          "economic_advantage": 40.0,
+          "feature_equivalence": 73.3,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 50.0
+        },
+        "evaluated_at": "2026-12-27T01:29:30Z",
+        "evidence_families": [
+          "import",
+          "plugins",
+          "quickstart",
+          "sso"
+        ],
+        "oss_id": "github.com/onionskin-studio/onionskin.studio",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "figma",
+        "score": 78.8,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 78.8
+      }
+    ]
+  },
+  "submitted_at": "2026-12-24T16:35:32Z",
+  "submitted_by": "waiting-room:grokbot"
+}

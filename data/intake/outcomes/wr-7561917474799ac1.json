@@ -1,0 +1,183 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-27T01:28:36Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "GPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "samerxryan/Audira-Desktop",
+      "created_at": "2026-12-23T19:34:46Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-27T01:28:36Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1509147973,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU General Public License v3.0",
+      "licence_spdx": "GPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 1,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 1,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-23T20:07:42Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 3,
+      "last_meaningful_activity_at": "2026-12-23T20:07:42Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Audio streaming",
+        "excerpt": "ree desktop music player. a fast native alternative to spotify and youtube music, built for windows.",
+        "field": "description",
+        "matched": "spotify",
+        "saas_id": "spotify",
+        "saas_name": "Spotify"
+      },
+      {
+        "category": "Audio streaming",
+        "excerpt": "ree desktop music player. a fast native alternative to spotify and youtube music, built for windows.",
+        "field": "description",
+        "matched": "youtube music",
+        "saas_id": "youtube-music",
+        "saas_name": "YouTube Music"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 0
+    }
+  },
+  "note": "waiting-room batch wr-20261226; 1 observation(s)",
+  "oss_id": "github.com/samerxryan/audira-desktop",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/samerxryan/audira-desktop",
+  "request_id": "wr-7561917474799ac1",
+  "saas_hint": "spotify",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-27T01:28:36Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/samerxryan/audira-desktop",
+      "score": 51.4,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 85.0,
+          "ease_of_adoption": 66.3,
+          "economic_advantage": 34.0,
+          "feature_equivalence": 85.0,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 66.7
+        },
+        "evaluated_at": "2026-12-27T01:28:36Z",
+        "evidence_families": [
+          "api",
+          "demo",
+          "plugins",
+          "support"
+        ],
+        "oss_id": "github.com/samerxryan/audira-desktop",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "spotify",
+        "score": 84.6,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.6
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 85.0,
+          "ease_of_adoption": 66.3,
+          "economic_advantage": 34.0,
+          "feature_equivalence": 85.0,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 66.7
+        },
+        "evaluated_at": "2026-12-27T01:28:36Z",
+        "evidence_families": [
+          "api",
+          "demo",
+          "plugins",
+          "support"
+        ],
+        "oss_id": "github.com/samerxryan/audira-desktop",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "youtube-music",
+        "score": 84.6,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.6
+      }
+    ]
+  },
+  "submitted_at": "2026-12-24T00:30:12Z",
+  "submitted_by": "waiting-room:grokbot"
+}

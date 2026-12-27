@@ -1,0 +1,137 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-27T01:28:45Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "mangjit/LocalAI_Sketchup",
+      "created_at": "2026-12-23T23:26:33Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-27T01:28:45Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1509363482,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 1,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 1,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-23T23:26:41Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 3,
+      "last_meaningful_activity_at": "2026-12-23T23:26:42Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "AI platform",
+        "excerpt": "open-source alternative to sketchup ai assistant & ai render — run custom openai & local models (ollama, lm studio, openrouter, a1111, comfyui) natively inside sketchup.",
+        "field": "description",
+        "matched": "openrouter",
+        "saas_id": "openrouter",
+        "saas_name": "OpenRouter"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 8
+    }
+  },
+  "note": "waiting-room batch wr-20261226; 1 observation(s)",
+  "oss_id": "github.com/mangjit/localai_sketchup",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced",
+    "hinted SaaS 'sketchup' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/mangjit/localai_sketchup",
+  "request_id": "wr-1e95afd64bd895b0",
+  "saas_hint": "sketchup",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-27T01:28:45Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/mangjit/localai_sketchup",
+      "score": 46.8,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 80.5,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 43.9,
+          "economic_advantage": 40.0,
+          "feature_equivalence": null,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2026-12-27T01:28:45Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "import",
+          "plugins",
+          "quickstart",
+          "support"
+        ],
+        "oss_id": "github.com/mangjit/localai_sketchup",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "openrouter",
+        "score": 86.6,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 86.6
+      }
+    ]
+  },
+  "submitted_at": "2026-12-24T00:31:20Z",
+  "submitted_by": "waiting-room:grokbot"
+}
