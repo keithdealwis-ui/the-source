@@ -7,30 +7,30 @@
     "catalogue_partial": 150,
     "oss_projects": 698,
     "recommendation_gate_evaluated": 1629,
-    "recommendation_gate_failed": 343,
-    "recommendation_gate_passed": 1286,
-    "recommended_relationships": 1286,
+    "recommendation_gate_failed": 339,
+    "recommendation_gate_passed": 1290,
+    "recommended_relationships": 1290,
     "relationships": 1630,
     "saas_products": 389,
     "supported_saas": 366,
     "supported_saas_ok": 216
   },
-  "data_as_of": "2026-12-26T02:54:41Z",
-  "dataset_version": "d41e8e7be5ebc5d9",
+  "data_as_of": "2026-12-27T00:33:30Z",
+  "dataset_version": "5b15dafff5464498",
   "export_guard": {
     "export_licence_constraint": "none beyond attribution notices",
     "relationships_exported": 1630,
     "relationships_withheld_share_alike_only": 1
   },
   "files": {
-    "NOTICE.md": "10d447e8d3eca81d147f72752491363842e17d4c692a64d75d153816c695a87f",
-    "oss_projects.jsonl": "f4bfbd998a471cb123e312d1b3e7e30935a6289cc76c7232313be3bf82347142",
-    "relationships.jsonl": "8952e389e95f92bc503e56f1ede9fd62338772317306240620a767e85fb4531a",
+    "NOTICE.md": "ee788c7bc271517702bad306594582d1824810a852be45fcb1b57fc71d588f93",
+    "oss_projects.jsonl": "3ab558184426c9ba77638f164d740a6de690620bff01fe857e41241eec307477",
+    "relationships.jsonl": "ad9249952ddd01d2d07e991253b44667bb0a8195b61df565120c91e5a9215299",
     "saas_products.jsonl": "c8acad546f7179654d734ad0c43b9801c04ff69f34d1ba36032a56bfa8f6ddf7"
   },
   "live_checked_at": {
-    "newest": "2026-12-26T02:54:41Z",
-    "oldest": "2026-12-26T02:54:41Z"
+    "newest": "2026-12-27T00:33:30Z",
+    "oldest": "2026-12-27T00:33:30Z"
   },
   "recommendation_gate": {
     "by_tier": {
@@ -41,8 +41,8 @@
       },
       "job_matched": {
         "evaluated": 951,
-        "pass_rate": 0.714,
-        "passed": 679
+        "pass_rate": 0.7182,
+        "passed": 683
       },
       "single_source": {
         "evaluated": 463,
@@ -51,17 +51,17 @@
       }
     },
     "evaluated": 1629,
-    "failed": 343,
+    "failed": 339,
     "failed_by_reason": {
-      "fit_below_job_matched_floor": 272,
+      "fit_below_job_matched_floor": 268,
       "fit_below_single_source_floor": 22,
       "not_credible": 49,
       "not_publishable": 27,
       "not_scored": 1
     },
     "not_scored": 1,
-    "pass_rate": 0.7894,
-    "passed": 1286,
+    "pass_rate": 0.7919,
+    "passed": 1290,
     "relationships": 1630,
     "replacement_fit_min": {
       "corroborated": 60,
@@ -73,7 +73,7 @@
   "sources": {
     "altstack": {
       "decision": "allow_with_conditions",
-      "pinned_commit": "38e5e7bd391ac9258f63e6e05ae50e63ec6b556a"
+      "pinned_commit": "3a3980cc31bcc55536e6dbd21cd20e30545152ab"
     },
     "btwso": {
       "decision": "allow",
