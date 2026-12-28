@@ -1,0 +1,139 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-28T02:07:06Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "Habiff/pencraft",
+      "created_at": "2026-12-23T22:49:03Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-28T02:07:06Z",
+      "forks": 1,
+      "found": true,
+      "host_repo_id": 1509332380,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 55,
+        "commits_inspected": 3,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-27T23:53:32Z",
+      "stars": 2
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 3,
+      "last_meaningful_activity_at": "2026-12-24T20:44:09Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Writing assistant",
+        "excerpt": "wn editor. add ai only if you want to. looking for a grammarly alternative? start with pencraft’s free local core,",
+        "field": "readme",
+        "matched": "grammarly alternative",
+        "saas_id": "grammarly",
+        "saas_name": "Grammarly"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 14
+    }
+  },
+  "note": "waiting-room batch wr-20261227; 1 observation(s)",
+  "oss_id": "github.com/habiff/pencraft",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/habiff/pencraft",
+  "request_id": "wr-6e56c28ae9ca9602",
+  "saas_hint": "grammarly",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-28T02:07:06Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/habiff/pencraft",
+      "score": 69.0,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "open_core_markers",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 50.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 20.0,
+          "feature_equivalence": 85.0,
+          "integrations_extensibility": 25.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 80.0
+        },
+        "evaluated_at": "2026-12-28T02:07:06Z",
+        "evidence_families": [
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "support"
+        ],
+        "oss_id": "github.com/habiff/pencraft",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "grammarly",
+        "score": 72.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 72.9
+      }
+    ]
+  },
+  "submitted_at": "2026-12-27T04:29:19Z",
+  "submitted_by": "waiting-room:grokbot"
+}

@@ -1,0 +1,86 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-28T02:06:58Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "akhileshchandaluri/Tara",
+      "created_at": "2026-12-23T11:47:40Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-28T02:06:58Z",
+      "forks": 2,
+      "found": true,
+      "host_repo_id": 1508580776,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 674,
+        "commits_inspected": 9,
+        "issues_closed_12m": 1,
+        "merged_prs_inspected": 0,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-27T20:38:34Z",
+      "stars": 8
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-27T07:06:50Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261227; 1 observation(s)",
+  "oss_id": "github.com/akhileshchandaluri/tara",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'skydive' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/akhileshchandaluri/tara",
+  "request_id": "wr-58f090c1e1c7e17a",
+  "saas_hint": "skydive",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 88.4,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-28T02:06:58Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/akhileshchandaluri/tara",
+      "score": 62.1,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-27T00:34:27Z",
+  "submitted_by": "waiting-room:grokbot"
+}

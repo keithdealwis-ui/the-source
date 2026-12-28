@@ -1,0 +1,135 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-28T02:07:16Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "Cole-Godfrey/snick",
+      "created_at": "2026-12-26T08:27:49Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-28T02:07:16Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1512292727,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 65,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-27T01:28:47Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-27T01:24:17Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Video editing",
+        "excerpt": "u cut by deleting words, an open source alternative to descript. removes filler words (um, uh), long pa",
+        "field": "description",
+        "matched": "descript",
+        "saas_id": "descript",
+        "saas_name": "Descript"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261227; 1 observation(s)",
+  "oss_id": "github.com/cole-godfrey/snick",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/cole-godfrey/snick",
+  "request_id": "wr-a1fd96d9c4949fbb",
+  "saas_hint": "descript",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-28T02:07:16Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/cole-godfrey/snick",
+      "score": 60.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": false,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 50.0,
+          "ease_of_adoption": 58.7,
+          "economic_advantage": 40.0,
+          "feature_equivalence": 33.3,
+          "integrations_extensibility": 0.0,
+          "migration_friction": 33.3,
+          "production_commercial_readiness": 20.0
+        },
+        "evaluated_at": "2026-12-28T02:07:16Z",
+        "evidence_families": [
+          "data_ownership",
+          "demo",
+          "quickstart"
+        ],
+        "oss_id": "github.com/cole-godfrey/snick",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "descript",
+        "score": 51.1,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 51.1
+      }
+    ]
+  },
+  "submitted_at": "2026-12-27T12:32:28Z",
+  "submitted_by": "waiting-room:grokbot"
+}
