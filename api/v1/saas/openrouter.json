@@ -3,16 +3,16 @@
   "catalogue": {
     "audience": "both",
     "rank": 130,
-    "reason": "2 of the 3 recommendations needed have passed the full evaluation",
+    "reason": "3 recommendations passed the full evaluation",
     "reasons": [
-      "fewer_than_minimum"
+      "full_evaluation"
     ],
-    "status": "partial"
+    "status": "ok"
   },
-  "dataset_version": "5b15dafff5464498",
+  "dataset_version": "dd19b7b880716f97",
   "last_checked": {
-    "newest": "2026-12-27T00:33:30Z",
-    "oldest": "2026-12-27T00:33:30Z"
+    "newest": "2026-12-27T23:41:27Z",
+    "oldest": "2026-12-27T23:41:27Z"
   },
   "more_available": 0,
   "provenance": {
@@ -30,12 +30,101 @@
           "evidence_class": "self_described",
           "provenance": [
             {
-              "locator": "data/intake/admitted/wr-3ace16d771ff4269.json",
-              "source_commit": "385e9a8908febe40cc1dc30a488f3a4ab3232d76",
+              "locator": "data/intake/admitted/wr-1e95afd64bd895b0.json",
+              "source_commit": "f4291c08600aa54f35480edd318b209068431499",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-27T00:33:30Z"
+          "validated_as_of": "2026-12-27T23:41:27Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 100.0,
+            "ease_of_adoption": 43.9,
+            "economic_advantage": 40.0,
+            "feature_equivalence": null,
+            "integrations_extensibility": 100.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 100.0
+          },
+          "evidence_families": [
+            "api",
+            "data_ownership",
+            "import",
+            "plugins",
+            "quickstart",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/mangjit/LocalAI_Sketchup",
+      "last_meaningful_activity_at": "2026-12-23T23:26:42Z",
+      "latest_release": {
+        "published_at": "2026-12-23T23:26:42Z",
+        "tag": "v2.0.0"
+      },
+      "licence_spdx": "MIT",
+      "live_checked_at": "2026-12-27T23:41:27Z",
+      "maintenance_status": "active",
+      "name": "LocalAI_Sketchup",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "self-hosting and data ownership"
+        ],
+        "text": "Strongest on core use-case coverage and self-hosting and data ownership."
+      },
+      "oss_id": "github.com/mangjit/localai_sketchup",
+      "project_health": {
+        "band": "Caution",
+        "confidence": 87.6,
+        "score": 46.8,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 1,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 82.0,
+        "evaluated_at": "2026-12-27T23:41:27Z",
+        "score": 86.6,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/mangjit/LocalAI_Sketchup",
+      "self_hosting": {
+        "basis": "container image or self-hosting evidence found",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 0
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-3ace16d771ff4269.json",
+              "source_commit": "f4291c08600aa54f35480edd318b209068431499",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-27T23:41:27Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -78,7 +167,7 @@
         "tag": "v0.7.8"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-27T00:33:30Z",
+      "live_checked_at": "2026-12-27T23:41:27Z",
       "maintenance_status": "active",
       "name": "freelm",
       "note": {
@@ -100,7 +189,7 @@
         "score": 74.7,
         "trajectory": "Insufficient history"
       },
-      "rank": 1,
+      "rank": 2,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
@@ -130,7 +219,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-27T00:33:30Z"
+          "validated_as_of": "2026-12-27T23:41:27Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -172,7 +261,7 @@
         "tag": "v0.1.1"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-27T00:33:30Z",
+      "live_checked_at": "2026-12-27T23:41:27Z",
       "maintenance_status": "active",
       "name": "OrcaRouter-Lite",
       "note": {
@@ -193,7 +282,7 @@
         "score": 77.9,
         "trajectory": "Insufficient history"
       },
-      "rank": 2,
+      "rank": 3,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
@@ -209,12 +298,12 @@
       "sources": [
         "job_match"
       ],
-      "stars": 4309
+      "stars": 4405
     }
   ],
   "saas": {
     "category": "AI platform",
-    "compare_path": null,
+    "compare_path": "/open-source/openrouter-alternatives",
     "domain": "openrouter.ai",
     "name": "OpenRouter",
     "saas_id": "openrouter",
@@ -226,5 +315,5 @@
       "1.4.0"
     ]
   },
-  "status": "insufficient_recommendations"
+  "status": "ok"
 }

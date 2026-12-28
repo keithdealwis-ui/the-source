@@ -1,0 +1,1893 @@
+{
+  "anomalies": [],
+  "attempt": 1,
+  "canonical": {
+    "changed": true,
+    "commit_tag": "cycle/2026-12-28-schedule-a1",
+    "dataset_version_after": "dd19b7b880716f97",
+    "dataset_version_before": "5b15dafff5464498"
+  },
+  "corpus": {
+    "at": "2026-12-27T23:41:27Z",
+    "candidates_found_by_strategy": {
+      "community_radar:bluesky": {
+        "admitted": 1,
+        "found": 24,
+        "new_to_corpus": 1
+      },
+      "community_radar:bluesky+hn": {
+        "admitted": 0,
+        "found": 26,
+        "new_to_corpus": 2
+      },
+      "community_radar:forem": {
+        "admitted": 0,
+        "found": 20,
+        "new_to_corpus": 1
+      },
+      "community_radar:hn": {
+        "admitted": 3,
+        "found": 325,
+        "new_to_corpus": 15
+      },
+      "ecosystems_awesome:ecosystems-awesome-selfhosted": {
+        "admitted": 1,
+        "found": 227,
+        "new_to_corpus": 30
+      },
+      "github_search:gh-topic-alternative-active": {
+        "admitted": 0,
+        "found": 35,
+        "new_to_corpus": 1
+      },
+      "github_search:gh-topic-open-source-alternative-new": {
+        "admitted": 0,
+        "found": 1,
+        "new_to_corpus": 1
+      },
+      "github_search:gh-topic-saas-alternative": {
+        "admitted": 0,
+        "found": 2,
+        "new_to_corpus": 0
+      },
+      "github_search:gh-topic-self-hosted-new": {
+        "admitted": 3,
+        "found": 246,
+        "new_to_corpus": 9
+      },
+      "github_search:gh-topic-selfhosted-active": {
+        "admitted": 0,
+        "found": 321,
+        "new_to_corpus": 6
+      }
+    },
+    "corpus_added": 8,
+    "corpus_collapsed": 0,
+    "corpus_removed": 0,
+    "corpus_version_after": "6b05cd690f3ff561",
+    "corpus_version_before": "9d5da18845010fa2",
+    "dropped": {
+      "already_in_corpus": 1136,
+      "already_in_corpus_after_rename": 3,
+      "archived": 4,
+      "fork_alias": 3,
+      "intake_noise:curated_list": 7,
+      "intake_noise:documentation": 1,
+      "intake_noise:learning_material": 7,
+      "intake_noise:personal_configuration": 1,
+      "intake_noise:prompt_pack": 4,
+      "intake_noise:template_or_example": 2,
+      "repository_not_found": 4,
+      "stale_no_meaningful_activity_12_months": 21
+    },
+    "historical": 0,
+    "looked_up": 65,
+    "manifest_sha256_after": "aefec7f5f09917badc38a353647e1c26744f3a9ea4e76a6b7544ee80c113cdc0",
+    "manifest_sha256_before": "3543d41f0bb3ea91e7b3696db84c1e38d52df46a2e5490261f48a48fec0da5c2",
+    "membership_after": 25566,
+    "membership_as_of": "2026-12-27T23:41:27Z",
+    "membership_before": 25558,
+    "method": "the-source.corpus-admit/1",
+    "noise_gate": true,
+    "pool_candidates": 1201,
+    "quick": {
+      "health_rescored": 167,
+      "pairings_rescored": 3,
+      "runtime_s": 107.97
+    },
+    "top_new_by_stars": [
+      {
+        "id": "github.com/rss2email/rss2email",
+        "licence_status": "recognised",
+        "stars": 466,
+        "strategies": [
+          "ecosystems_awesome:ecosystems-awesome-selfhosted"
+        ]
+      },
+      {
+        "id": "github.com/oy-ai/konyok",
+        "licence_status": "recognised",
+        "stars": 185,
+        "strategies": [
+          "github_search:gh-topic-self-hosted-new"
+        ]
+      },
+      {
+        "id": "github.com/zhengnanli/round-gauge",
+        "licence_status": "recognised",
+        "stars": 95,
+        "strategies": [
+          "community_radar:hn"
+        ]
+      },
+      {
+        "id": "github.com/ghassan-gaidi/parrot",
+        "licence_status": "recognised",
+        "stars": 68,
+        "strategies": [
+          "community_radar:hn"
+        ]
+      },
+      {
+        "id": "github.com/owenliu0924/keyup",
+        "licence_status": "recognised",
+        "stars": 64,
+        "strategies": [
+          "github_search:gh-topic-self-hosted-new"
+        ]
+      },
+      {
+        "id": "github.com/namhuynh208/mypay-qr-payment-checker",
+        "licence_status": "recognised",
+        "stars": 60,
+        "strategies": [
+          "github_search:gh-topic-self-hosted-new"
+        ]
+      },
+      {
+        "id": "github.com/carsonboo/2026-schedule-c-csv-categorizer",
+        "licence_status": "recognised",
+        "stars": 30,
+        "strategies": [
+          "community_radar:hn"
+        ]
+      },
+      {
+        "id": "github.com/jaredhuling/turboglmm",
+        "licence_status": "issue",
+        "stars": 20,
+        "strategies": [
+          "community_radar:bluesky"
+        ]
+      }
+    ]
+  },
+  "counts": {
+    "added": 7,
+    "candidates": 1690,
+    "canonical_checks": 38,
+    "canonical_projects": 702,
+    "canonical_projects_removed": 3,
+    "canonical_relationships": 1629,
+    "canonical_relationships_added": 8,
+    "canonical_relationships_removed": 9,
+    "canonical_saas_products": 386,
+    "canonical_warnings": 0,
+    "changed": 75,
+    "corpus_added": 8,
+    "corpus_collapsed": 0,
+    "corpus_removed": 0,
+    "deep_enriched": 82,
+    "deferred": 466,
+    "deferred_deep_rotation": 0,
+    "deferred_new_pair_scoring": 0,
+    "deferred_rescoring": 466,
+    "discovered": 12,
+    "discovered_in_corpus": 8,
+    "discovered_pool": 4,
+    "failed": 0,
+    "intake_pending": 22,
+    "intake_promoted": 6,
+    "membership_after": 25566,
+    "membership_before": 25558,
+    "momentum_measured": 1661,
+    "radar_pool_added": 5,
+    "radar_ranked": 50,
+    "recommendation_evaluated": 1628,
+    "recommendation_failed": 337,
+    "recommendation_passed": 1291,
+    "refreshed_records": 1668,
+    "rejected": 0,
+    "rescored": 40,
+    "retained": 8,
+    "stale_or_abandoned_detected": 1,
+    "supported_saas_ok": 214,
+    "unchanged": 1608
+  },
+  "cycle_key": "2026-12-28",
+  "ended_at": "2026-12-28T00:02:14Z",
+  "error": null,
+  "failures": [],
+  "history_day": "2026-12-28",
+  "retries": {
+    "deep_enrichment": 0,
+    "light_refresh": 0
+  },
+  "run_id": "2026-12-28-schedule-a1",
+  "schedule": {
+    "cadence": "daily",
+    "time": "03:00",
+    "timezone": "Asia/Dubai",
+    "weekday": null,
+    "window_hours": 4
+  },
+  "started_at": "2026-12-27T23:41:26Z",
+  "status": "succeeded",
+  "strategies": [
+    {
+      "advanced": 2,
+      "detail": [
+        {
+          "from": "5008048500e9a7856862ea87e2be30ac0048e1c8",
+          "source_id": "solvohq",
+          "status": "unchanged"
+        },
+        {
+          "entries": [
+            1369,
+            1372
+          ],
+          "from": "e7c26972a85142f3ef5d6537be55929c834db6fe",
+          "source_id": "awesome-selfhosted",
+          "status": "advanced",
+          "to": "4960171bf2e3ccedc50f4cbbfa4ce92ec8911f7a"
+        },
+        {
+          "from": "e5a1bd6153c602404c6f25a97b178228b755aebb",
+          "source_id": "runacapital",
+          "status": "unchanged"
+        },
+        {
+          "from": "bce3d3144b245b2146e6e3032d716f27b70a7ef9",
+          "source_id": "opensaasdirectory",
+          "status": "unchanged"
+        },
+        {
+          "from": "faee982e0cc2f5cec6caebfaa23e6e2bd1816e8d",
+          "source_id": "emmraan",
+          "status": "unchanged"
+        },
+        {
+          "from": "5e019c471bcb398dde3e3dff38fbedc2da2ee2f6",
+          "source_id": "btwso",
+          "status": "unchanged"
+        },
+        {
+          "from": "401bc408a04e8442ed9370156be98b408cfade16",
+          "source_id": "diegoleme",
+          "status": "unchanged"
+        },
+        {
+          "entries": [
+            77,
+            77
+          ],
+          "from": "3a3980cc31bcc55536e6dbd21cd20e30545152ab",
+          "source_id": "altstack",
+          "status": "advanced",
+          "to": "9ec78d656d3cd3359648e27a5b35062a0df9fa09"
+        },
+        {
+          "from": "bca6ae8e8eab1c12de15e87f98d28732ef79fd70",
+          "source_id": "fossalt",
+          "status": "unchanged"
+        }
+      ],
+      "id": "upstream_lists",
+      "kept": [],
+      "sources": 9,
+      "status": "ok"
+    },
+    {
+      "admitted_to_intake_ledger": [],
+      "blocked": [
+        {
+          "oss_id": "github.com/chatwoot/chatwoot",
+          "quick_fit": 100.0,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--github.com/chatwoot/chatwoot (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "crisp",
+          "stars": 41950,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/chatwoot/chatwoot",
+          "quick_fit": 100.0,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--github.com/chatwoot/chatwoot (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "drift",
+          "stars": 41950,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/chatwoot/chatwoot",
+          "quick_fit": 100.0,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--github.com/chatwoot/chatwoot (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "help-scout",
+          "stars": 41950,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/chatwoot/chatwoot",
+          "quick_fit": 100.0,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--github.com/chatwoot/chatwoot (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "intercom",
+          "stars": 41950,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/chatwoot/chatwoot",
+          "quick_fit": 100.0,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--github.com/chatwoot/chatwoot (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "livechat",
+          "stars": 41950,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/chatwoot/chatwoot",
+          "quick_fit": 100.0,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--github.com/chatwoot/chatwoot (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "zendesk",
+          "stars": 41950,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/tooljet/tooljet",
+          "quick_fit": 100.0,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--github.com/tooljet/tooljet (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "mendix",
+          "stars": 41415,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/tooljet/tooljet",
+          "quick_fit": 100.0,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--github.com/tooljet/tooljet (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "retool",
+          "stars": 41415,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/qdrant/qdrant",
+          "quick_fit": 100.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: vector database; not a site-search service"
+          ],
+          "saas_id": "algolia",
+          "stars": 36192,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/temporalio/temporal",
+          "quick_fit": 100.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: workflow engine programmed in code; not a no-code automation product"
+          ],
+          "saas_id": "zapier",
+          "stars": 25282,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/dagster-io/dagster",
+          "quick_fit": 100.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: orchestrator; supplies no managed connectors"
+          ],
+          "saas_id": "fivetran",
+          "stars": 16591,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/getlago/lago",
+          "quick_fit": 99.9,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: billing and metering; does not process payments"
+          ],
+          "saas_id": "stripe",
+          "stars": 11032,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/encoredev/encore",
+          "quick_fit": 99.8,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: backend development framework; not a hosted backend service"
+          ],
+          "saas_id": "firebase",
+          "stars": 12877,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/quickwit-oss/tantivy",
+          "quick_fit": 98.4,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: search library; not a product"
+          ],
+          "saas_id": "algolia",
+          "stars": 16644,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/highlight/highlight",
+          "quick_fit": 96.6,
+          "reasons": [
+            "oss_recommendable",
+            "no_recognised_open_source_licence"
+          ],
+          "saas_id": "fullstory",
+          "stars": 9406,
+          "status": "flagged_licence_exception"
+        },
+        {
+          "oss_id": "github.com/radix-ui/primitives",
+          "quick_fit": 95.5,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: UI component library; not a design tool"
+          ],
+          "saas_id": "figma",
+          "stars": 19879,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/openstatushq/openstatus",
+          "quick_fit": 95.3,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: status page and uptime monitor; not an observability platform"
+          ],
+          "saas_id": "datadog",
+          "stars": 9332,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/openstatushq/openstatus",
+          "quick_fit": 95.3,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: status page and uptime monitor; not an observability platform"
+          ],
+          "saas_id": "new-relic",
+          "stars": 9332,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/plasmicapp/plasmic",
+          "quick_fit": 95.1,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: visual page builder; not a headless CMS"
+          ],
+          "saas_id": "contentful",
+          "stars": 7211,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/plasmicapp/plasmic",
+          "quick_fit": 95.1,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: visual page builder; not a design tool"
+          ],
+          "saas_id": "figma",
+          "stars": 7211,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/illacloud/illa-builder",
+          "quick_fit": 94.6,
+          "reasons": [
+            "oss_recommendable",
+            "stale_no_meaningful_activity_12_months"
+          ],
+          "saas_id": "retool",
+          "stars": 12376,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/mastodon/mastodon",
+          "quick_fit": 90.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: social network; not a tool for scheduling posts to other networks"
+          ],
+          "saas_id": "buffer",
+          "stars": 50909,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/lovell/sharp",
+          "quick_fit": 90.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: image processing library; not a media service"
+          ],
+          "saas_id": "cloudinary",
+          "stars": 32966,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/kestra-io/kestra",
+          "quick_fit": 90.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: orchestrator; supplies no managed connectors"
+          ],
+          "saas_id": "fivetran",
+          "stars": 30612,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/prefecthq/prefect",
+          "quick_fit": 90.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: orchestrator; supplies no managed connectors"
+          ],
+          "saas_id": "fivetran",
+          "stars": 24384,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/datarhei/restreamer",
+          "quick_fit": 86.1,
+          "reasons": [
+            "oss_recommendable",
+            "stale_no_meaningful_activity_12_months"
+          ],
+          "saas_id": "twitch",
+          "stars": 5264,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/jellyfin/jellyfin",
+          "quick_fit": 80.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: personal media server; not video hosting for publishing"
+          ],
+          "saas_id": "vimeo",
+          "stars": 60933,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/qdrant/qdrant",
+          "quick_fit": 80.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: vector database; not a machine-learning platform"
+          ],
+          "saas_id": "google-vertex-ai",
+          "stars": 36192,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/pulumi/pulumi",
+          "quick_fit": 80.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: infrastructure-as-code tool; not a platform that runs applications"
+          ],
+          "saas_id": "heroku",
+          "stars": 26055,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/huggingface/sentence-transformers",
+          "quick_fit": 80.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: embedding library; not a model-serving API"
+          ],
+          "saas_id": "openai-api",
+          "stars": 19427,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "codeberg.org/forgejo/forgejo",
+          "quick_fit": 79.6,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--codeberg.org/forgejo/forgejo (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "bitbucket",
+          "stars": 5979,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "codeberg.org/forgejo/forgejo",
+          "quick_fit": 79.6,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--codeberg.org/forgejo/forgejo (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "github",
+          "stars": 5979,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "codeberg.org/forgejo/forgejo",
+          "quick_fit": 79.6,
+          "reasons": [
+            "evidence_not_contradicted",
+            "held_for_review: licence--codeberg.org/forgejo/forgejo (contradictory_evidence; see review_queue.jsonl)"
+          ],
+          "saas_id": "gitlab",
+          "stars": 5979,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/permitio/opal",
+          "quick_fit": 79.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: policy administration layer; not an identity provider"
+          ],
+          "saas_id": "auth0",
+          "stars": 5532,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/permitio/opal",
+          "quick_fit": 79.0,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: policy administration layer; not an identity provider"
+          ],
+          "saas_id": "okta",
+          "stars": 5532,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/excalidraw/excalidraw",
+          "quick_fit": 78.4,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: whiteboard; not an interface design tool"
+          ],
+          "saas_id": "figma",
+          "stars": 138098,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/usefathom/fathom",
+          "quick_fit": 76.2,
+          "reasons": [
+            "oss_recommendable",
+            "stale_no_meaningful_activity_12_months"
+          ],
+          "saas_id": "google-analytics",
+          "stars": 8039,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/discourse/discourse",
+          "quick_fit": 75.5,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: forum; not real-time chat"
+          ],
+          "saas_id": "discord",
+          "stars": 48229,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/postgres/postgres",
+          "quick_fit": 75.5,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: relational database; not a key-value store"
+          ],
+          "saas_id": "amazon-dynamodb",
+          "stars": 23357,
+          "status": "rejected"
+        },
+        {
+          "oss_id": "github.com/postgres/postgres",
+          "quick_fit": 75.5,
+          "reasons": [
+            "passed_plausibility_review",
+            "review: the claim is generic; the product is a managed database platform, not a database engine"
+          ],
+          "saas_id": "planetscale",
+          "stars": 23357,
+          "status": "rejected"
+        }
+      ],
+      "blocked_count": 40,
+      "candidates": 102,
+      "deferred_admissions": 0,
+      "full_scored_not_canonical": 60,
+      "id": "promotion_queue",
+      "scoring_priority": [
+        "github.com/jellyfin/jellyfin"
+      ],
+      "status": "ok",
+      "thresholds": {
+        "max_admissions_per_cycle": 5,
+        "min_quick_fit": 75,
+        "min_stars": 5000
+      }
+    },
+    {
+      "admitted_entries": 90,
+      "id": "intake_ledger",
+      "ledger_version": "f4291c08600aa54f35480edd318b209068431499",
+      "status": "ok"
+    },
+    {
+      "as_of": "2026-12-27T23:41:27Z",
+      "found": 1668,
+      "http_calls": 64,
+      "id": "light_refresh",
+      "repositories": 1690,
+      "retries": 0,
+      "status": "ok",
+      "still_failing": []
+    },
+    {
+      "errors": [],
+      "id": "discovery_search",
+      "known_in_corpus": 95,
+      "lanes": [
+        {
+          "id": "gh-topic-self-hosted-new",
+          "provider": "github_search",
+          "query": "topic:self-hosted created:>=2026-12-20 stars:>=50",
+          "returned": 46,
+          "status": "ok"
+        },
+        {
+          "id": "gh-topic-open-source-alternative-new",
+          "provider": "github_search",
+          "query": "topic:open-source-alternative created:>=2026-12-20 stars:>=50",
+          "returned": 0,
+          "status": "ok"
+        },
+        {
+          "id": "gh-topic-alternative-active",
+          "provider": "github_search",
+          "query": "topic:alternative pushed:>=2026-12-20 stars:>=50 archived:false",
+          "returned": 22,
+          "status": "ok"
+        },
+        {
+          "id": "gh-topic-saas-alternative",
+          "provider": "github_search",
+          "query": "topic:saas-alternative stars:>=50 archived:false",
+          "returned": 1,
+          "status": "ok"
+        },
+        {
+          "id": "gh-topic-selfhosted-active",
+          "provider": "github_search",
+          "query": "topic:selfhosted pushed:>=2026-12-20 stars:>=50 archived:false",
+          "returned": 251,
+          "status": "ok"
+        },
+        {
+          "id": "ecosystems-awesome-selfhosted",
+          "provider": "ecosystems_awesome",
+          "query": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "returned": 227,
+          "status": "ok"
+        }
+      ],
+      "new_candidates": [
+        "github.com/lcomplete/huntly",
+        "github.com/namhuynh208/mypay-qr-payment-checker",
+        "github.com/owenliu0924/keyup",
+        "github.com/oy-ai/konyok"
+      ],
+      "new_count": 4,
+      "pool_size": 1196,
+      "returned": 547,
+      "seen_again": 441,
+      "status": "ok"
+    },
+    {
+      "day": "2026-12-27",
+      "degraded_providers": [],
+      "id": "corroboration",
+      "providers": {
+        "depsdev": {
+          "agreement": 0.9551,
+          "answered": 120,
+          "asked": 120,
+          "canonical_effect": "none: flags only; the host's own answer stays canonical",
+          "coverage": 0.7417,
+          "disagreeing_keys": {
+            "github.com/abhinavxd/libredesk": [
+              "stars"
+            ],
+            "github.com/cloudquery/cloudquery": [
+              "licence"
+            ],
+            "github.com/cortezaproject/corteza": [
+              "stars"
+            ],
+            "github.com/ctrlpanel-gg/panel": [
+              "licence"
+            ]
+          },
+          "disagreements_by_field": {
+            "licence": 2,
+            "stars": 2
+          },
+          "errors": 0,
+          "not_covered": [
+            "github.com/advplyr/audiobookshelf",
+            "github.com/apocas/restai",
+            "github.com/attestate/kiwistand",
+            "github.com/azure/agent-landing-zone",
+            "github.com/bangle-io/bangle-io",
+            "github.com/coffey-labs/ihasmail",
+            "github.com/corgicorner/bisibility",
+            "github.com/daggerhashimoto/openclaw-nerve",
+            "github.com/dani-garcia/vaultwarden",
+            "github.com/devops-ia/helm-opencti",
+            "github.com/digorpeptra/bicraft",
+            "github.com/heyiamrado/pilotdive",
+            "github.com/ideaplexa/voicetypr",
+            "github.com/jub0t/concat",
+            "github.com/klausschaefers/quant-ux",
+            "github.com/linbei0/ecomgen",
+            "github.com/mcankul/offpdf",
+            "github.com/mlcraft-io/mlcraft",
+            "github.com/monica-pass/monica",
+            "github.com/nexvisionlab/darkweb-search-engine",
+            "github.com/nyakang/nyaterm",
+            "github.com/open-net-worth-ai/open-net-worth",
+            "github.com/openpromoter/openpromoter",
+            "github.com/oso95/scroll-world",
+            "github.com/pageai-pro/page-ui",
+            "github.com/rbbydotdev/someday",
+            "github.com/realodix/urlhub",
+            "github.com/savvyagents/larasend",
+            "github.com/smartscanapp/smartscan-android",
+            "github.com/tymeslot/tymeslot",
+            "github.com/zachlatta/freeflow"
+          ],
+          "reason": null,
+          "status": "ok",
+          "trusted_for": [
+            "existence",
+            "licence (SPDX)",
+            "star order of magnitude"
+          ]
+        },
+        "ecosystems": {
+          "agreement": 1.0,
+          "answered": 120,
+          "asked": 120,
+          "canonical_effect": "none: flags only; the host's own answer stays canonical",
+          "coverage": 0.9917,
+          "disagreeing_keys": {},
+          "disagreements_by_field": {},
+          "errors": 0,
+          "not_covered": [
+            "github.com/djylb/nps"
+          ],
+          "reason": null,
+          "status": "ok",
+          "trusted_for": [
+            "existence",
+            "archive state",
+            "licence",
+            "repository id (uuid = GitHub databaseId)",
+            "star order of magnitude"
+          ]
+        }
+      },
+      "sample": 120,
+      "status": "ok"
+    },
+    {
+      "by_class": {
+        "changed": 75,
+        "new": 7,
+        "unchanged": 1608
+      },
+      "changed": [
+        {
+          "key": "github.com/1186258278/openclawchinesetranslation",
+          "reasons": [
+            "release v2026.12.20-zh.1 -> v2026.12.21-zh.1"
+          ]
+        },
+        {
+          "key": "github.com/afaneca/myfin",
+          "reasons": [
+            "release 10.12.0 -> 10.13.0"
+          ]
+        },
+        {
+          "key": "github.com/amalshaji/portr",
+          "reasons": [
+            "release v2.1.0 -> v2.1.1"
+          ]
+        },
+        {
+          "key": "github.com/apache/logging-log4net",
+          "reasons": [
+            "release rel/3.6.0 -> rel/3.7.0"
+          ]
+        },
+        {
+          "key": "github.com/aster-privacy/aster-mail",
+          "reasons": [
+            "release v1.5.6 -> v1.5.9"
+          ]
+        },
+        {
+          "key": "github.com/b-editor/beutl",
+          "reasons": [
+            "release v2.0.0-preview.23 -> v2.0.0-preview.24"
+          ]
+        },
+        {
+          "key": "github.com/babarot/oksskolten",
+          "reasons": [
+            "release v0.6.0 -> v0.7.1"
+          ]
+        },
+        {
+          "key": "github.com/cap-go/capgo",
+          "reasons": [
+            "release capgo-32.3.16 -> capgo-32.3.17"
+          ]
+        },
+        {
+          "key": "github.com/casejs/case",
+          "reasons": [
+            "release manifest@6.35.3 -> manifest@6.35.7"
+          ]
+        },
+        {
+          "key": "github.com/clearflask/clearflask",
+          "reasons": [
+            "release 2.7.7 -> 2.7.10"
+          ]
+        },
+        {
+          "key": "github.com/clickhouse/clickhouse",
+          "reasons": [
+            "release v26.8.77.10-lts -> v26.8.78.4-lts"
+          ]
+        },
+        {
+          "key": "github.com/codexu/note-gen",
+          "reasons": [
+            "release note-gen-v0.42.0 -> note-gen-v0.43.0"
+          ]
+        },
+        {
+          "key": "github.com/comett1225/absentmotion",
+          "reasons": [
+            "release v5.7.1 -> v6.0.0"
+          ]
+        },
+        {
+          "key": "github.com/crow-hq/llm-wiki-v2",
+          "reasons": [
+            "release v2.1.1 -> v2.2.0"
+          ]
+        },
+        {
+          "key": "github.com/cube-js/cube.js",
+          "reasons": [
+            "release v1.8.47 -> v1.8.48"
+          ]
+        },
+        {
+          "key": "github.com/customermates/customermates",
+          "reasons": [
+            "release v1.14.1 -> v1.17.0"
+          ]
+        },
+        {
+          "key": "github.com/cybertimon/rapidraw",
+          "reasons": [
+            "release v1.7.4 -> v1.7.5"
+          ]
+        },
+        {
+          "key": "github.com/dennisbauer/recurringexpensetracker",
+          "reasons": [
+            "release v0.21.5 -> v0.22.0"
+          ]
+        },
+        {
+          "key": "github.com/dherault/serverless-offline",
+          "reasons": [
+            "release v14.8.7 -> v14.8.8"
+          ]
+        },
+        {
+          "key": "github.com/django-crm/django-crm",
+          "reasons": [
+            "release v1.62.0 -> v1.66.0"
+          ]
+        },
+        {
+          "key": "github.com/docker-mailserver/docker-mailserver",
+          "reasons": [
+            "release v18.1.1 -> v18.1.2"
+          ]
+        },
+        {
+          "key": "github.com/douglasdemoura/chroncal",
+          "reasons": [
+            "release v0.18.0 -> v0.18.1"
+          ]
+        },
+        {
+          "key": "github.com/dqev/reicon",
+          "reasons": [
+            "release v2.0.0 -> v2.0.1"
+          ]
+        },
+        {
+          "key": "github.com/drewthomasson/ebook2audiobook",
+          "reasons": [
+            "release v26.12.25 -> v26.12.27"
+          ]
+        },
+        {
+          "key": "github.com/ether/etherpad",
+          "reasons": [
+            "release v3.4.0 -> v3.5.0"
+          ]
+        },
+        {
+          "key": "github.com/fbuchner/meerkat-crm",
+          "reasons": [
+            "release v1.8.0 -> v2.0.1"
+          ]
+        },
+        {
+          "key": "github.com/freika/dawarich",
+          "reasons": [
+            "release 1.26.4 -> 1.26.5"
+          ]
+        },
+        {
+          "key": "github.com/getopenpost/openpost",
+          "reasons": [
+            "release v9.39.0 -> v9.44.1"
+          ]
+        },
+        {
+          "key": "github.com/ghostfolio/ghostfolio",
+          "reasons": [
+            "release 3.109.0 -> 3.110.1"
+          ]
+        },
+        {
+          "key": "github.com/gohugoio/hugo",
+          "reasons": [
+            "release v0.173.1 -> v0.173.2"
+          ]
+        },
+        {
+          "key": "github.com/golmenero/ratelog",
+          "reasons": [
+            "release v2.7.0 -> v2.8.0"
+          ]
+        },
+        {
+          "key": "github.com/goposta/posta",
+          "reasons": [
+            "release v0.23.0 -> v0.24.0"
+          ]
+        },
+        {
+          "key": "github.com/gotenberg/gotenberg",
+          "reasons": [
+            "release v9.17.0 -> v9.17.1"
+          ]
+        },
+        {
+          "key": "github.com/h4ckf0r0day/obscura",
+          "reasons": [
+            "release v0.2.9 -> v0.3.0"
+          ]
+        },
+        {
+          "key": "github.com/hitkeep/hitkeep",
+          "reasons": [
+            "release v2.22.1 -> v2.22.2"
+          ]
+        },
+        {
+          "key": "github.com/huanshere/videolingo",
+          "reasons": [
+            "release v3.2.0 -> v3.3.0"
+          ]
+        },
+        {
+          "key": "github.com/jiangnangenius/floe-agent",
+          "reasons": [
+            "release v1.9.20 -> v1.9.21"
+          ]
+        },
+        {
+          "key": "github.com/jub0t/concat",
+          "reasons": [
+            "release v0.2.14 -> v0.2.15"
+          ]
+        },
+        {
+          "key": "github.com/kdlbs/kandev",
+          "reasons": [
+            "release v0.110.0 -> v0.111.0"
+          ]
+        },
+        {
+          "key": "github.com/keploy/keploy",
+          "reasons": [
+            "release v3.8.9 -> v3.8.10"
+          ]
+        },
+        {
+          "key": "github.com/kimai/kimai",
+          "reasons": [
+            "release 2.77.0 -> 2.78.0"
+          ]
+        },
+        {
+          "key": "github.com/kunkundi/crossdesk",
+          "reasons": [
+            "release v1.7.13-4-20261221 -> v1.7.14-20261228"
+          ]
+        },
+        {
+          "key": "github.com/leejet/stable-diffusion.cpp",
+          "reasons": [
+            "release master-1339-75c49f8 -> master-1352-400a530"
+          ]
+        },
+        {
+          "key": "github.com/lightdash/lightdash",
+          "reasons": [
+            "release 3.556.0 -> 3.556.1"
+          ]
+        },
+        {
+          "key": "github.com/marseventh/cloudflare-imgbed",
+          "reasons": [
+            "release v2.8.0 -> v2.8.1"
+          ]
+        },
+        {
+          "key": "github.com/mesutpiskin/keycloak-2fa-email-authenticator",
+          "reasons": [
+            "release v26.7.2 -> v26.8.0"
+          ]
+        },
+        {
+          "key": "github.com/misskey-dev/misskey",
+          "reasons": [
+            "release 2026.12.0 -> 2026.12.1"
+          ]
+        },
+        {
+          "key": "github.com/mnfst/manifest",
+          "reasons": [
+            "release manifest@6.35.3 -> manifest@6.35.7"
+          ]
+        },
+        {
+          "key": "github.com/modelscope/funclip",
+          "reasons": [
+            "release v2.3.0 -> v2.3.1"
+          ]
+        },
+        {
+          "key": "github.com/mrrobotogit/tiramisu",
+          "reasons": [
+            "release v1.14.10 -> v1.14.12"
+          ]
+        },
+        {
+          "key": "github.com/nyakang/nyaterm",
+          "reasons": [
+            "release v2.1.9 -> v2.2.0"
+          ]
+        },
+        {
+          "key": "github.com/pdovhomilja/nextcrm-app",
+          "reasons": [
+            "release v1.9.0 -> v1.10.1"
+          ]
+        },
+        {
+          "key": "github.com/pion/webrtc",
+          "reasons": [
+            "release v4.2.31 -> v5.0.0-rc.6"
+          ]
+        },
+        {
+          "key": "github.com/pocket-id/pocket-id",
+          "reasons": [
+            "release v3.4.0 -> v3.5.0"
+          ]
+        },
+        {
+          "key": "github.com/qwenaudio/sensevoice",
+          "reasons": [
+            "release v2026.12.21 -> v2026.12.27"
+          ]
+        },
+        {
+          "key": "github.com/relaticle/relaticle",
+          "reasons": [
+            "release v3.23.0 -> v3.25.1"
+          ]
+        },
+        {
+          "key": "github.com/requarks/wiki",
+          "reasons": [
+            "release 3.12.0 -> 3.13.0"
+          ]
+        },
+        {
+          "key": "github.com/riley-dorrington/job-board-aggregator",
+          "reasons": [
+            "release jobs-20261226-1515 -> jobs-20261227-1536"
+          ]
+        },
+        {
+          "key": "github.com/rodrgds/openpost",
+          "reasons": [
+            "release v9.39.0 -> v9.44.1"
+          ]
+        },
+        {
+          "key": "github.com/router-for-me/cliproxyapi",
+          "reasons": [
+            "release v8.1.38 -> v8.1.39"
+          ]
+        },
+        {
+          "key": "github.com/rssnext/folo",
+          "reasons": [
+            "release desktop/v1.19.0 -> desktop/v1.20.0"
+          ]
+        },
+        {
+          "key": "github.com/satisfecho/pos",
+          "reasons": [
+            "release v2.3.154 -> v2.3.162"
+          ]
+        },
+        {
+          "key": "github.com/selkies-project/selkies",
+          "reasons": [
+            "release 2.3.1 -> 2.3.2"
+          ]
+        },
+        {
+          "key": "github.com/slatebox/slatebox",
+          "reasons": [
+            "release v2.80.0 -> v2.84.0"
+          ]
+        },
+        {
+          "key": "github.com/sneg55/warpdrive",
+          "reasons": [
+            "release v2.47.0 -> v2.49.0"
+          ]
+        },
+        {
+          "key": "github.com/supercorp-ai/superci",
+          "reasons": [
+            "release v0.29.0 -> v0.30.0"
+          ]
+        },
+        {
+          "key": "github.com/superlinked/sie",
+          "reasons": [
+            "release v0.14.1 -> v0.15.0"
+          ]
+        },
+        {
+          "key": "github.com/titraio/titra",
+          "reasons": [
+            "release v1.3.0 -> v1.3.1"
+          ]
+        },
+        {
+          "key": "github.com/tryghost/ghost",
+          "reasons": [
+            "release v6.85.1 -> v6.85.2"
+          ]
+        },
+        {
+          "key": "github.com/tymeslot/tymeslot",
+          "reasons": [
+            "release v1.67.0 -> v1.67.1"
+          ]
+        },
+        {
+          "key": "github.com/vnotex/vnote",
+          "reasons": [
+            "release v4.21.0 -> v4.22.0"
+          ]
+        },
+        {
+          "key": "github.com/warmbly/warmbly",
+          "reasons": [
+            "release v0.9.42 -> v1.0.0"
+          ]
+        },
+        {
+          "key": "github.com/wekan/wekan",
+          "reasons": [
+            "release v13.99 -> v14.05"
+          ]
+        },
+        {
+          "key": "github.com/yanisplugg/yptun",
+          "reasons": [
+            "release v4.0.5 -> v4.0.6"
+          ]
+        },
+        {
+          "key": "github.com/ylianst/meshcentral",
+          "reasons": [
+            "identity github.com/ylianst/meshcentral -> github.com/meshcentral-org/meshcentral"
+          ]
+        }
+      ],
+      "deferred_rotation": 0,
+      "http_calls": 279,
+      "id": "deep_enrichment",
+      "kept_previous_after_failure": [],
+      "max_age_days": 14,
+      "release_coalesced": 0,
+      "retries": 0,
+      "selected": 82,
+      "status": "ok"
+    },
+    {
+      "deferred_to_next_cycle": 0,
+      "errors": [],
+      "id": "new_pair_scoring",
+      "not_scorable": [
+        {
+          "category": "Audio production",
+          "oss_id": "github.com/sergree/matchering",
+          "saas_id": "emastered"
+        },
+        {
+          "category": "Audio production",
+          "oss_id": "github.com/sergree/matchering",
+          "saas_id": "landr"
+        },
+        {
+          "category": "Video streaming",
+          "oss_id": "github.com/jellyfin/jellyfin",
+          "saas_id": "netflix"
+        },
+        {
+          "category": "Sales intelligence",
+          "oss_id": "github.com/getbeton/inspector",
+          "saas_id": "pocus"
+        },
+        {
+          "category": "Sales intelligence",
+          "oss_id": "github.com/loootai/looot-intent",
+          "saas_id": "pocus"
+        }
+      ],
+      "not_scorable_no_job_definition": 5,
+      "pairs_scored": 9,
+      "projects_scored": 8,
+      "promoted_first": [],
+      "status": "ok"
+    },
+    {
+      "candidates": 506,
+      "deferred_to_next_cycle": 466,
+      "errors": [],
+      "id": "rescoring",
+      "projects": [
+        "github.com/meshcentral-org/meshcentral",
+        "github.com/aws/aws-sam-cli",
+        "github.com/azure/agent-landing-zone",
+        "github.com/azure/api-management-developer-portal",
+        "github.com/azure/co-op-translator",
+        "github.com/babarot/oksskolten",
+        "github.com/better-auth/better-auth",
+        "github.com/bewcloud/bewcloud",
+        "github.com/binwiederhier/ntfy",
+        "github.com/bitwarden/clients",
+        "github.com/bitwarden/server",
+        "github.com/blakeblackshear/frigate",
+        "github.com/bookstackapp/bookstack",
+        "github.com/brandonp2412/fitbook",
+        "github.com/brufdev/many-notes",
+        "github.com/btcpayserver/btcpayserver",
+        "github.com/bytedesk/bytedesk",
+        "github.com/bzsanti/oxidize-python",
+        "github.com/capsoftware/cap",
+        "github.com/caronc/apprise",
+        "github.com/changemakerstudios/papercut-smtp",
+        "github.com/chatboxai/chatbox",
+        "github.com/chevereto/chevereto",
+        "github.com/chnapy/pkvault",
+        "github.com/chobbledotcom/tickets",
+        "github.com/cjpais/handy",
+        "github.com/cloudposse/atmos",
+        "github.com/coder/code-server",
+        "github.com/coder/coder",
+        "github.com/cogwheel0/conduit",
+        "github.com/coleam00/archon",
+        "github.com/comett1225/absentmotion",
+        "github.com/concretecms/concretecms",
+        "github.com/convertigo/convertigo",
+        "github.com/coolstartnow/isms-builder",
+        "github.com/cortezaproject/corteza",
+        "github.com/crow-hq/llm-wiki-v2",
+        "github.com/crowdsecurity/crowdsec",
+        "github.com/customermates/customermates",
+        "github.com/datacleaner/datacleaner"
+      ],
+      "queue": {
+        "carried_in": 547,
+        "carried_out": 530,
+        "detected_today": 75,
+        "dropped_unscorable": 2,
+        "oldest_queued_on": "2026-12-18",
+        "waiting_release_interval": 64
+      },
+      "rescored": 40,
+      "status": "ok"
+    },
+    {
+      "by_tier": {
+        "corroborated": {
+          "evaluated": 214,
+          "pass_rate": 0.9299,
+          "passed": 199
+        },
+        "job_matched": {
+          "evaluated": 945,
+          "pass_rate": 0.7196,
+          "passed": 680
+        },
+        "single_source": {
+          "evaluated": 469,
+          "pass_rate": 0.8785,
+          "passed": 412
+        }
+      },
+      "evaluated": 1628,
+      "failed": 337,
+      "failed_by_reason": {
+        "fit_below_job_matched_floor": 265,
+        "fit_below_single_source_floor": 23,
+        "not_credible": 49,
+        "not_publishable": 27,
+        "not_scored": 1
+      },
+      "id": "recommendation_gate",
+      "not_scored": 1,
+      "pass_rate": 0.793,
+      "passed": 1291,
+      "relationships": 1629,
+      "replacement_fit_min": {
+        "corroborated": 60,
+        "job_matched": 75,
+        "single_source": 65
+      },
+      "rule": "the-source.recommendation-gate/1",
+      "status": "ok"
+    },
+    {
+      "day": "2026-12-28",
+      "days_held": 76,
+      "id": "history",
+      "pruned": [],
+      "rows": 1690,
+      "sha256": "b1891fa8f21f8c82a744a501ca7d759ca078b83412b39775119de8f98cdc8f2f",
+      "status": "ok"
+    },
+    {
+      "id": "momentum",
+      "methodology_version": "1.1.0",
+      "on": "2026-12-28",
+      "status": "ok",
+      "windows": {
+        "1": {
+          "acceleration": "measured",
+          "acceleration_measurable_from": "2026-10-04",
+          "measurable_from": "2026-10-03",
+          "measured": 1661,
+          "status": "measured"
+        },
+        "30": {
+          "acceleration": "measured",
+          "acceleration_measurable_from": "2026-12-01",
+          "measurable_from": "2026-11-01",
+          "measured": 1612,
+          "status": "measured"
+        },
+        "7": {
+          "acceleration": "insufficient_history",
+          "acceleration_measurable_from": "2026-10-16",
+          "measurable_from": "2026-10-09",
+          "measured": 1645,
+          "status": "measured"
+        },
+        "90": {
+          "acceleration": "insufficient_history",
+          "acceleration_measurable_from": "2027-03-31",
+          "measurable_from": "2026-12-31",
+          "measured": 0,
+          "status": "insufficient_history"
+        }
+      }
+    },
+    {
+      "candidates": [
+        {
+          "key": "github.com/openai/math",
+          "rank": 1,
+          "score": 16.6648,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/anthropics/crypto-notes",
+          "rank": 2,
+          "score": 8.0687,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/cybertofue/superintelligence-1",
+          "rank": 3,
+          "score": 7.137,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/umi-eng/tailbone",
+          "rank": 4,
+          "score": 6.9433,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/anomalyco/blood",
+          "rank": 5,
+          "score": 6.8408,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/maxgramser/homeassistant_espscreen",
+          "rank": 6,
+          "score": 6.5278,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/daedlock/hyperbox",
+          "rank": 7,
+          "score": 6.1906,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/tencent-hunyuan/hy4.1-flash",
+          "rank": 8,
+          "score": 5.711,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/1c3d1v3r/c-portify",
+          "rank": 9,
+          "score": 5.6821,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/socksthewolf/agenticalert",
+          "rank": 10,
+          "score": 5.6303,
+          "status": "candidate"
+        }
+      ],
+      "counts": {
+        "candidates": 30,
+        "mentions_held": 512,
+        "mentions_in_window": 178,
+        "mentions_in_window_by_source": {
+          "bluesky": 90,
+          "forem": 26,
+          "hn": 62,
+          "instagram": 0,
+          "x": 0
+        },
+        "ranked": 50,
+        "ranked_by_status": {
+          "candidate": 37,
+          "canonical": 0,
+          "corpus": 1,
+          "not_found": 0,
+          "unresolved": 12
+        },
+        "repositories_mentioned": 174,
+        "resolutions_held": 895,
+        "stars": {
+          "radar_only_without_stars": 0,
+          "ranked_with_stars": 49,
+          "ranked_without_stars": 1,
+          "readings_held": 179
+        },
+        "truncated": 124
+      },
+      "id": "community_radar",
+      "methodology_version": "1.1.0",
+      "pool_added": [
+        "github.com/carsonboo/2026-schedule-c-csv-categorizer",
+        "github.com/effessdev/esp-idf",
+        "github.com/ghassan-gaidi/parrot",
+        "github.com/jaredhuling/turboglmm",
+        "github.com/zhengnanli/round-gauge"
+      ],
+      "resolve": {
+        "asked": 11,
+        "deferred": 0,
+        "resolved": 11,
+        "transient_failures": []
+      },
+      "sources": {
+        "bluesky": {
+          "errors": [],
+          "gone": 0,
+          "http_calls": 2,
+          "items_read": 100,
+          "mentions": 57,
+          "status": "ok"
+        },
+        "forem": {
+          "errors": [],
+          "gone": 0,
+          "http_calls": 43,
+          "items_read": 37,
+          "mentions": 24,
+          "status": "ok"
+        },
+        "hn": {
+          "errors": [],
+          "gone": 0,
+          "http_calls": 303,
+          "items_read": 300,
+          "mentions": 34,
+          "status": "ok"
+        },
+        "instagram": {
+          "errors": [
+            "INSTAGRAM_ACCESS_TOKEN or INSTAGRAM_USER_ID is not set: Instagram is not asked"
+          ],
+          "gone": 0,
+          "http_calls": 0,
+          "items_read": 0,
+          "mentions": 0,
+          "status": "unconfigured"
+        },
+        "x": {
+          "errors": [
+            "X_BEARER_TOKEN is not set: X is not asked"
+          ],
+          "gone": 0,
+          "http_calls": 0,
+          "items_read": 0,
+          "mentions": 0,
+          "status": "unconfigured"
+        }
+      },
+      "stars": {
+        "asked": 27,
+        "error": null,
+        "found": 27,
+        "http_calls": 1,
+        "missing_before": 0,
+        "not_found": 0,
+        "status": "ok"
+      },
+      "status": "ok",
+      "top": [
+        {
+          "key": "github.com/openai/math",
+          "rank": 1,
+          "score": 16.6648,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/anthropics/crypto-notes",
+          "rank": 2,
+          "score": 8.0687,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/cybertofue/superintelligence-1",
+          "rank": 3,
+          "score": 7.137,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/umi-eng/tailbone",
+          "rank": 4,
+          "score": 6.9433,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/anomalyco/blood",
+          "rank": 5,
+          "score": 6.8408,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/maxgramser/homeassistant_espscreen",
+          "rank": 6,
+          "score": 6.5278,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/daedlock/hyperbox",
+          "rank": 7,
+          "score": 6.1906,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/tencent-hunyuan/hy4.1-flash",
+          "rank": 8,
+          "score": 5.711,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/1c3d1v3r/c-portify",
+          "rank": 9,
+          "score": 5.6821,
+          "status": "candidate"
+        },
+        {
+          "key": "github.com/socksthewolf/agenticalert",
+          "rank": 10,
+          "score": 5.6303,
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "admitted": 8,
+      "corpus_version_after": "6b05cd690f3ff561",
+      "dropped": {
+        "already_in_corpus": 1136,
+        "already_in_corpus_after_rename": 3,
+        "archived": 4,
+        "fork_alias": 3,
+        "intake_noise:curated_list": 7,
+        "intake_noise:documentation": 1,
+        "intake_noise:learning_material": 7,
+        "intake_noise:personal_configuration": 1,
+        "intake_noise:prompt_pack": 4,
+        "intake_noise:template_or_example": 2,
+        "repository_not_found": 4,
+        "stale_no_meaningful_activity_12_months": 21
+      },
+      "id": "corpus_admission",
+      "looked_up": 65,
+      "membership_as_of": "2026-12-27T23:41:27Z",
+      "pool_candidates": 1201,
+      "status": "ok"
+    },
+    {
+      "baseline_dataset_version": "3275503f8976b0b5",
+      "constraint_violations": 0,
+      "errors": [],
+      "id": "golden_queries",
+      "negative_passed": 2,
+      "precision@5": 0.6348,
+      "queries": 48,
+      "recall@5": 0.6904,
+      "status": "ok"
+    }
+  ],
+  "timings_s": {
+    "build_validate": 196.0,
+    "canonical": 300.6,
+    "community_radar": 18.9,
+    "corpus_admission": 227.4,
+    "corroboration": 9.1,
+    "deep_enrichment": 22.8,
+    "discovery_search": 12.7,
+    "golden_queries": 7.5,
+    "history": 0.1,
+    "intake_ledger": 2.7,
+    "light_refresh": 101.9,
+    "momentum": 6.8,
+    "promotion_queue": 1.2,
+    "scoring": 324.4,
+    "upstream_lists": 13.8
+  },
+  "transitions": {
+    "became_recommendable": [],
+    "launch_preserve_served": {
+      "kept": 379,
+      "not_kept": [
+        {
+          "oss_id": "github.com/ylianst/meshcentral",
+          "reason": "no longer claimed by any source",
+          "saas_id": "anydesk"
+        },
+        {
+          "oss_id": "github.com/ylianst/meshcentral",
+          "reason": "no longer claimed by any source",
+          "saas_id": "chrome-remote-desktop"
+        },
+        {
+          "oss_id": "github.com/ylianst/meshcentral",
+          "reason": "no longer claimed by any source",
+          "saas_id": "connectwise-screenconnect"
+        },
+        {
+          "oss_id": "github.com/ylianst/meshcentral",
+          "reason": "no longer claimed by any source",
+          "saas_id": "splashtop"
+        },
+        {
+          "oss_id": "github.com/ylianst/meshcentral",
+          "reason": "no longer claimed by any source",
+          "saas_id": "teamviewer"
+        }
+      ],
+      "served_before": 384
+    },
+    "no_longer_recommendable": [
+      {
+        "lane": "rejected",
+        "oss_id": "github.com/needim/gider.im-pwa",
+        "reasons": [
+          "stale_no_meaningful_activity_12_months"
+        ]
+      }
+    ]
+  },
+  "trigger": "schedule"
+}

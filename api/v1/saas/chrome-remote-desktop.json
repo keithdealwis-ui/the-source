@@ -3,16 +3,17 @@
   "catalogue": {
     "audience": "b2c",
     "rank": 208,
-    "reason": "3 recommendations passed the full evaluation",
+    "reason": "2 of the 3 recommendations needed have passed the full evaluation; 1 fully evaluated relationships did not qualify as recommendations",
     "reasons": [
-      "full_evaluation"
+      "fewer_than_minimum",
+      "evaluated_not_recommended"
     ],
-    "status": "ok"
+    "status": "partial"
   },
-  "dataset_version": "5b15dafff5464498",
+  "dataset_version": "dd19b7b880716f97",
   "last_checked": {
-    "newest": "2026-12-27T00:33:30Z",
-    "oldest": "2026-12-27T00:33:30Z"
+    "newest": "2026-12-27T23:41:27Z",
+    "oldest": "2026-12-27T23:41:27Z"
   },
   "more_available": 0,
   "provenance": {
@@ -34,7 +35,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-27T00:33:30Z"
+          "validated_as_of": "2026-12-27T23:41:27Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -75,7 +76,7 @@
         "tag": "nightly"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-27T00:33:30Z",
+      "live_checked_at": "2026-12-27T23:41:27Z",
       "maintenance_status": "active",
       "name": "RustDesk",
       "note": {
@@ -110,7 +111,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 137765
+      "stars": 137949
     },
     {
       "evidence": {
@@ -124,7 +125,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-27T00:33:30Z"
+          "validated_as_of": "2026-12-27T23:41:27Z"
         },
         "replacement_fit": {
           "caps": [
@@ -166,13 +167,13 @@
         }
       },
       "github_url": "https://github.com/kunkundi/crossdesk",
-      "last_meaningful_activity_at": "2026-12-18T22:07:12Z",
+      "last_meaningful_activity_at": "2026-12-27T21:08:24Z",
       "latest_release": {
-        "published_at": "2026-12-18T22:07:12Z",
-        "tag": "v1.7.13-2-20261219"
+        "published_at": "2026-12-27T21:08:24Z",
+        "tag": "v1.7.14-20261228"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-27T00:33:30Z",
+      "live_checked_at": "2026-12-27T23:41:27Z",
       "maintenance_status": "active",
       "name": "crossdesk",
       "note": {
@@ -213,110 +214,12 @@
       "sources": [
         "job_match"
       ],
-      "stars": 14929
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": false,
-          "evidence_class": "job_matched",
-          "provenance": [
-            {
-              "locator": "data/job_match/ledger.json#github.com/ylianst/meshcentral",
-              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
-              "source_id": "job_match"
-            }
-          ],
-          "validated_as_of": "2026-12-27T00:33:30Z"
-        },
-        "replacement_fit": {
-          "caps": [
-            {
-              "cap": 80.0,
-              "id": "uncorroborated_pairing",
-              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Chrome Remote Desktop as what it replaces"
-            }
-          ],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [],
-            "corroborated": false,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 100.0,
-            "ease_of_adoption": 93.2,
-            "economic_advantage": 80.0,
-            "feature_equivalence": 33.3,
-            "integrations_extensibility": 100.0,
-            "migration_friction": null,
-            "production_commercial_readiness": 100.0
-          },
-          "evidence_families": [
-            "quickstart",
-            "sso",
-            "support"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/Ylianst/MeshCentral",
-      "last_meaningful_activity_at": "2026-12-19T21:39:32Z",
-      "latest_release": {
-        "published_at": "2026-11-25T22:38:53Z",
-        "tag": "1.3.2"
-      },
-      "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-27T00:33:30Z",
-      "maintenance_status": "active",
-      "name": "MeshCentral",
-      "note": {
-        "gaps": [
-          "feature parity"
-        ],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "self-hosting and data ownership"
-        ],
-        "text": "Strongest on core use-case coverage and self-hosting and data ownership; weakest on feature parity."
-      },
-      "oss_id": "github.com/ylianst/meshcentral",
-      "project_health": {
-        "band": "Exceptional",
-        "confidence": 95.0,
-        "score": 93.3,
-        "trajectory": "Rising"
-      },
-      "rank": 3,
-      "replacement_fit": {
-        "caps": [
-          {
-            "cap": 80.0,
-            "id": "uncorroborated_pairing",
-            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Chrome Remote Desktop as what it replaces"
-          }
-        ],
-        "confidence": 81.5,
-        "evaluated_at": "2026-12-18T02:32:44Z",
-        "score": 80.0,
-        "score_version": "1.4.0"
-      },
-      "repo_url": "https://github.com/Ylianst/MeshCentral",
-      "self_hosting": {
-        "basis": "container image or self-hosting evidence found",
-        "self_hostable": true
-      },
-      "sources": [
-        "job_match"
-      ],
-      "stars": 7982
+      "stars": 14988
     }
   ],
   "saas": {
     "category": "Remote access",
-    "compare_path": "/open-source/chrome-remote-desktop-alternatives",
+    "compare_path": null,
     "domain": "remotedesktop.google.com",
     "name": "Chrome Remote Desktop",
     "saas_id": "chrome-remote-desktop",
@@ -329,5 +232,5 @@
       "1.4.0"
     ]
   },
-  "status": "ok"
+  "status": "insufficient_recommendations"
 }

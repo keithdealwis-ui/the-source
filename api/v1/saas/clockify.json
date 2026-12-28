@@ -3,22 +3,23 @@
   "catalogue": {
     "audience": "b2b",
     "rank": 174,
-    "reason": "4 recommendations passed the full evaluation",
+    "reason": "5 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "5b15dafff5464498",
+  "dataset_version": "dd19b7b880716f97",
   "last_checked": {
-    "newest": "2026-12-27T00:33:30Z",
-    "oldest": "2026-12-27T00:33:30Z"
+    "newest": "2026-12-27T23:41:27Z",
+    "oldest": "2026-12-27T23:41:27Z"
   },
   "more_available": 0,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
       "btwso",
+      "intake",
       "job_match"
     ]
   },
@@ -35,7 +36,7 @@
               "source_id": "btwso"
             }
           ],
-          "validated_as_of": "2026-12-27T00:33:30Z"
+          "validated_as_of": "2026-12-27T23:41:27Z"
         },
         "replacement_fit": {
           "caps": [
@@ -79,7 +80,7 @@
         "tag": "v0.25.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-27T00:33:30Z",
+      "live_checked_at": "2026-12-27T23:41:27Z",
       "maintenance_status": "active",
       "name": "Solidtime",
       "note": {
@@ -120,7 +121,7 @@
       "sources": [
         "btwso"
       ],
-      "stars": 9202
+      "stars": 9203
     },
     {
       "evidence": {
@@ -134,7 +135,7 @@
               "source_id": "btwso"
             }
           ],
-          "validated_as_of": "2026-12-27T00:33:30Z"
+          "validated_as_of": "2026-12-27T23:41:27Z"
         },
         "replacement_fit": {
           "caps": [
@@ -175,13 +176,13 @@
         }
       },
       "github_url": "https://github.com/kimai/kimai",
-      "last_meaningful_activity_at": "2026-12-17T23:51:59Z",
+      "last_meaningful_activity_at": "2026-12-27T13:19:10Z",
       "latest_release": {
-        "published_at": "2026-12-17T23:51:59Z",
-        "tag": "2.76.0"
+        "published_at": "2026-12-27T13:19:10Z",
+        "tag": "2.78.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-27T00:33:30Z",
+      "live_checked_at": "2026-12-27T23:41:27Z",
       "maintenance_status": "active",
       "name": "Kimai",
       "note": {
@@ -228,6 +229,95 @@
       "evidence": {
         "relationship": {
           "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-c7cb878304db323e.json",
+              "source_commit": "f4291c08600aa54f35480edd318b209068431499",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-27T23:41:27Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 100.0,
+            "ease_of_adoption": 40.8,
+            "economic_advantage": 40.0,
+            "feature_equivalence": 85.0,
+            "integrations_extensibility": null,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 100.0
+          },
+          "evidence_families": [
+            "data_ownership",
+            "import",
+            "multi_user",
+            "quickstart",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/Louis-Navarro/tea-time",
+      "last_meaningful_activity_at": "2026-12-27T14:41:52Z",
+      "latest_release": {
+        "published_at": "2026-12-27T13:39:25Z",
+        "tag": "v1"
+      },
+      "licence_spdx": "Apache-2.0",
+      "live_checked_at": "2026-12-27T23:41:27Z",
+      "maintenance_status": "active",
+      "name": "tea-time",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "self-hosting and data ownership"
+        ],
+        "text": "Strongest on core use-case coverage and self-hosting and data ownership."
+      },
+      "oss_id": "github.com/louis-navarro/tea-time",
+      "project_health": {
+        "band": "Caution",
+        "confidence": 87.6,
+        "score": 51.1,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 3,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 83.5,
+        "evaluated_at": "2026-12-27T23:41:27Z",
+        "score": 84.3,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/Louis-Navarro/tea-time",
+      "self_hosting": {
+        "basis": "container image or self-hosting evidence found",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 0
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
           "evidence_class": "job_matched",
           "provenance": [
             {
@@ -236,7 +326,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-27T00:33:30Z"
+          "validated_as_of": "2026-12-27T23:41:27Z"
         },
         "replacement_fit": {
           "caps": [
@@ -282,7 +372,7 @@
         "tag": "v20.4.0"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-27T00:33:30Z",
+      "live_checked_at": "2026-12-27T23:41:27Z",
       "maintenance_status": "active",
       "name": "Super Productivity",
       "note": {
@@ -301,7 +391,7 @@
         "score": 95.9,
         "trajectory": "Stable"
       },
-      "rank": 3,
+      "rank": 4,
       "replacement_fit": {
         "caps": [
           {
@@ -323,7 +413,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 24959
+      "stars": 24972
     },
     {
       "evidence": {
@@ -337,7 +427,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-27T00:33:30Z"
+          "validated_as_of": "2026-12-27T23:41:27Z"
         },
         "replacement_fit": {
           "caps": [
@@ -377,13 +467,13 @@
         }
       },
       "github_url": "https://github.com/titraio/titra",
-      "last_meaningful_activity_at": "2026-12-12T07:21:13Z",
+      "last_meaningful_activity_at": "2026-12-27T09:22:43Z",
       "latest_release": {
-        "published_at": "2026-12-12T07:21:13Z",
-        "tag": "v1.2.2"
+        "published_at": "2026-12-27T09:22:43Z",
+        "tag": "v1.3.1"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-27T00:33:30Z",
+      "live_checked_at": "2026-12-27T23:41:27Z",
       "maintenance_status": "active",
       "name": "titra",
       "note": {
@@ -402,7 +492,7 @@
         "score": 80.3,
         "trajectory": "Stable"
       },
-      "rank": 4,
+      "rank": 5,
       "replacement_fit": {
         "caps": [
           {
@@ -424,7 +514,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 499
+      "stars": 500
     }
   ],
   "saas": {

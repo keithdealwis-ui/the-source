@@ -1,21 +1,18 @@
 {
-  "as_of": "2026-12-27T00:33:30Z",
+  "as_of": "2026-12-27T23:41:27Z",
   "collection": {
-    "as_of": "2026-12-27T00:33:30Z",
+    "as_of": "2026-12-27T23:41:27Z",
     "resolve": {
-      "asked": 13,
+      "asked": 11,
       "deferred": 0,
       "pool_added": [
-        "github.com/alphaxiv/openresearch",
-        "github.com/bazelbuild/bazel",
-        "github.com/cybertofue/superintelligence-1",
-        "github.com/maxgramser/homeassistant_espscreen",
-        "github.com/quantumtechcoder/forxmas-2026",
-        "github.com/resarytrew/bookworm",
-        "github.com/rysana-os/ftlc",
-        "github.com/umi-eng/tailbone"
+        "github.com/carsonboo/2026-schedule-c-csv-categorizer",
+        "github.com/effessdev/esp-idf",
+        "github.com/ghassan-gaidi/parrot",
+        "github.com/jaredhuling/turboglmm",
+        "github.com/zhengnanli/round-gauge"
       ],
-      "resolved": 13,
+      "resolved": 11,
       "transient_failures": []
     },
     "sources": {
@@ -26,16 +23,16 @@
         "http_calls": 2,
         "items_read": 100,
         "listed": 100,
-        "mentions": 51,
+        "mentions": 57,
         "status": "ok"
       },
       "forem": {
         "errors": [],
         "gone": 0,
-        "http_calls": 45,
-        "items_read": 39,
-        "listed": 39,
-        "mentions": 26,
+        "http_calls": 43,
+        "items_read": 37,
+        "listed": 37,
+        "mentions": 24,
         "status": "ok"
       },
       "hn": {
@@ -43,7 +40,7 @@
         "gone": 0,
         "http_calls": 303,
         "items_read": 300,
-        "listed": 345,
+        "listed": 364,
         "mentions": 34,
         "status": "ok"
       },
@@ -71,10 +68,10 @@
       }
     },
     "stars": {
-      "asked": 0,
+      "asked": 27,
       "error": null,
-      "found": 0,
-      "http_calls": 0,
+      "found": 27,
+      "http_calls": 1,
       "missing_before": 0,
       "not_found": 0,
       "status": "ok"
@@ -82,46 +79,46 @@
   },
   "counts": {
     "candidates": 30,
-    "mentions_held": 502,
-    "mentions_in_window": 182,
+    "mentions_held": 512,
+    "mentions_in_window": 178,
     "mentions_in_window_by_source": {
-      "bluesky": 86,
-      "forem": 27,
-      "hn": 69,
+      "bluesky": 90,
+      "forem": 26,
+      "hn": 62,
       "instagram": 0,
       "x": 0
     },
     "ranked": 50,
     "ranked_by_status": {
-      "candidate": 36,
-      "canonical": 1,
+      "candidate": 37,
+      "canonical": 0,
       "corpus": 1,
       "not_found": 0,
       "unresolved": 12
     },
-    "repositories_mentioned": 168,
-    "resolutions_held": 884,
+    "repositories_mentioned": 174,
+    "resolutions_held": 895,
     "stars": {
       "radar_only_without_stars": 0,
       "ranked_with_stars": 49,
       "ranked_without_stars": 1,
-      "readings_held": 171
+      "readings_held": 179
     },
-    "truncated": 118
+    "truncated": 124
   },
   "files": {
-    "candidates.jsonl": "312262c6a89c84e4fde255d517335ccfb04015502c0ff3a570af90f395fc6efc",
-    "collection.json": "468fac46aaa631cfa5143791e052fb9a542fe74b8cbbdc829a053705367dd648",
-    "mentions.jsonl": "77568a44779928115bb692fd3423b50763e5952ff47dff8e81d7332ead2a2ab8",
-    "radar.jsonl": "2bea5857ebd11d164ab8964a6f653fa59525c300b24270b85c30281682789026",
-    "resolved.jsonl": "63d71ed19c3a8f1902985367275cb7ad96d5b17996cce23128ce79fe04a2d416",
-    "stars.jsonl": "a7f92f559cc4d922c80242e92c8a19c008f71ff61ed5afaa272744e5d9c5014f"
+    "candidates.jsonl": "24a214fa1efb3d521c40d7f74c3c585e8be7b9ada25c52d21a8b78f4e8095e92",
+    "collection.json": "c01fa9374fabc22bede159d5472714159246a2391ca860e9933ce2f413243b87",
+    "mentions.jsonl": "cfb12ea559443b1672722cc9b3354985eb7d865fc192d372eab4cca54f4e1e69",
+    "radar.jsonl": "12359985b360eb9529cae60a6f10e4651de3eea10b34324b799aa947191dfce8",
+    "resolved.jsonl": "fdf13f36281a666e1d16734038aba2719c48572236c9d6a7f8cfd35a87904fd2",
+    "stars.jsonl": "1505f78dbe37fc46d93123fd21e219c7a3588956553e71c71b86c6771c16ba36"
   },
   "inputs": {
-    "data/canonical/oss_projects.jsonl": "3ab558184426c9ba77638f164d740a6de690620bff01fe857e41241eec307477",
-    "data/dataset/oss_projects.jsonl": "07a06e7982c9a85647fac380ad733ba138be8e8ce0bed80715b4b75f53cfe0d0",
-    "data/discovery/candidates.jsonl": "73a54573e5484890611ddb2c4df14636697ef2fd68ecc3ee49ae75ed153321c3",
-    "data/live/snapshot.json": "b3ebc97a6108c485f27d6efca2b9258c4467308dc1ee6747e3bda17df9b090a7"
+    "data/canonical/oss_projects.jsonl": "ded95de322a5202770226b0a7bf62d0e6040d63001d8c7e1e1b9084127b0740e",
+    "data/dataset/oss_projects.jsonl": "98c0857c4164eada409b13cd01a0830736e5de18093023282b0dfbb7b802885a",
+    "data/discovery/candidates.jsonl": "8677263795eb94a6a00014754bc389e228b57f4d667d44d2bd5f0d1798002d3e",
+    "data/live/snapshot.json": "cf012330ff251111cd66db9e12f1e6a2278954879a9ab273ad2bf769909a4b7e"
   },
   "methodology": {
     "doc": "docs/RADAR.md",
