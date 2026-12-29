@@ -1,0 +1,87 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-29T04:13:02Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "Hariprashad-Ravikumar/Open-OverLeaf",
+      "created_at": "2026-12-27T21:18:43Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-29T04:13:02Z",
+      "forks": 7,
+      "found": true,
+      "host_repo_id": 1514279442,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 27,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 2,
+        "tags_seen": 2
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-28T19:23:27Z",
+      "stars": 30
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-28T19:02:36Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261229; 1 observation(s)",
+  "oss_id": "github.com/hariprashad-ravikumar/open-overleaf",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'overleaf' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/hariprashad-ravikumar/open-overleaf",
+  "request_id": "wr-b7fe5ea8b6c2975d",
+  "saas_hint": "overleaf",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-29T04:13:02Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/hariprashad-ravikumar/open-overleaf",
+      "score": 63.4,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "open_core_markers",
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2026-12-28T00:37:03Z",
+  "submitted_by": "waiting-room:grokbot"
+}

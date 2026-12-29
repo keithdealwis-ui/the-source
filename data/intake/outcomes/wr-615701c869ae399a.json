@@ -1,0 +1,141 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-29T04:13:10Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "EchelonOne-io/malone",
+      "created_at": "2026-12-28T07:03:54Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-29T04:13:10Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1514752689,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 5,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-28T07:24:46Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-28T07:24:47Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Social media management",
+        "excerpt": "l media scheduler and publishing queue (buffer alternative) built with sveltekit and sqlite.",
+        "field": "description",
+        "matched": "buffer alternative",
+        "saas_id": "buffer",
+        "saas_name": "Buffer"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 0
+    }
+  },
+  "note": "waiting-room batch wr-20261229; 1 observation(s)",
+  "oss_id": "github.com/echelonone-io/malone",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/echelonone-io/malone",
+  "request_id": "wr-615701c869ae399a",
+  "saas_hint": "buffer",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Developing",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-29T04:13:10Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/echelonone-io/malone",
+      "score": 58.8,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 50.0,
+          "ease_of_adoption": 98.2,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 73.3,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 80.0
+        },
+        "evaluated_at": "2026-12-29T04:13:10Z",
+        "evidence_families": [
+          "api",
+          "demo",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/echelonone-io/malone",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "buffer",
+        "score": 84.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.4
+      }
+    ]
+  },
+  "submitted_at": "2026-12-28T08:27:38Z",
+  "submitted_by": "waiting-room:grokbot"
+}
