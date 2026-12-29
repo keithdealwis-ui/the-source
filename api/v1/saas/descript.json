@@ -3,17 +3,18 @@
   "catalogue": {
     "audience": "both",
     "rank": 179,
-    "reason": "2 of the 3 recommendations needed have passed the full evaluation; 1 fully evaluated relationships did not qualify as recommendations",
+    "reason": "2 of the 3 recommendations needed have passed the full evaluation; 1 fully evaluated relationships did not qualify as recommendations; 1 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision",
     "reasons": [
       "fewer_than_minimum",
-      "evaluated_not_recommended"
+      "evaluated_not_recommended",
+      "outside_launch_selection"
     ],
     "status": "partial"
   },
-  "dataset_version": "dd19b7b880716f97",
+  "dataset_version": "d0265d780821d365",
   "last_checked": {
-    "newest": "2026-12-27T23:41:27Z",
-    "oldest": "2026-12-27T23:41:27Z"
+    "newest": "2026-12-29T00:58:03Z",
+    "oldest": "2026-12-29T00:58:03Z"
   },
   "more_available": 0,
   "provenance": {
@@ -41,7 +42,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-27T23:41:27Z"
+          "validated_as_of": "2026-12-29T00:58:03Z"
         },
         "replacement_fit": {
           "caps": [
@@ -81,7 +82,7 @@
         "tag": "31.12.0"
       },
       "licence_spdx": "Unlicense",
-      "live_checked_at": "2026-12-27T23:41:27Z",
+      "live_checked_at": "2026-12-29T00:58:03Z",
       "maintenance_status": "active",
       "name": "auto-editor",
       "note": {
@@ -125,7 +126,7 @@
         "diegoleme",
         "job_match"
       ],
-      "stars": 6639
+      "stars": 6661
     },
     {
       "evidence": {
@@ -139,7 +140,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-27T23:41:27Z"
+          "validated_as_of": "2026-12-29T00:58:03Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -177,7 +178,7 @@
         "tag": "v3.111.1"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-27T23:41:27Z",
+      "live_checked_at": "2026-12-29T00:58:03Z",
       "maintenance_status": "maintained",
       "name": "timeline-studio",
       "note": {

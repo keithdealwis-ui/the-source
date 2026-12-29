@@ -3,22 +3,23 @@
   "catalogue": {
     "audience": "both",
     "rank": 67,
-    "reason": "3 recommendations passed the full evaluation",
+    "reason": "4 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "dd19b7b880716f97",
+  "dataset_version": "d0265d780821d365",
   "last_checked": {
-    "newest": "2026-12-27T23:41:27Z",
-    "oldest": "2026-12-27T23:41:27Z"
+    "newest": "2026-12-29T00:58:03Z",
+    "oldest": "2026-12-29T00:58:03Z"
   },
   "more_available": 0,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
       "diegoleme",
+      "intake",
       "job_match",
       "solvohq"
     ]
@@ -36,7 +37,7 @@
               "source_id": "solvohq"
             }
           ],
-          "validated_as_of": "2026-12-27T23:41:27Z"
+          "validated_as_of": "2026-12-29T00:58:03Z"
         },
         "replacement_fit": {
           "caps": [
@@ -77,7 +78,7 @@
         "tag": "v3.4.0"
       },
       "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-27T23:41:27Z",
+      "live_checked_at": "2026-12-29T00:58:03Z",
       "maintenance_status": "active",
       "name": "Harper",
       "note": {
@@ -118,7 +119,7 @@
       "sources": [
         "solvohq"
       ],
-      "stars": 18647
+      "stars": 18687
     },
     {
       "evidence": {
@@ -137,7 +138,7 @@
               "source_id": "diegoleme"
             }
           ],
-          "validated_as_of": "2026-12-27T23:41:27Z"
+          "validated_as_of": "2026-12-29T00:58:03Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -170,7 +171,7 @@
       "last_meaningful_activity_at": "2026-12-21T21:30:26Z",
       "latest_release": null,
       "licence_spdx": "LGPL-2.1",
-      "live_checked_at": "2026-12-27T23:41:27Z",
+      "live_checked_at": "2026-12-29T00:58:03Z",
       "maintenance_status": "active",
       "name": "LanguageTool",
       "note": {
@@ -208,7 +209,101 @@
         "solvohq",
         "diegoleme"
       ],
-      "stars": 15418
+      "stars": 15423
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-6e56c28ae9ca9602.json",
+              "source_commit": "4346baa6b0ba0e59b7c660edc7b08422e3022d39",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2026-12-29T00:58:03Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 50.0,
+            "ease_of_adoption": 80.0,
+            "economic_advantage": 20.0,
+            "feature_equivalence": 85.0,
+            "integrations_extensibility": 25.0,
+            "migration_friction": 66.7,
+            "production_commercial_readiness": 80.0
+          },
+          "evidence_families": [
+            "data_ownership",
+            "demo",
+            "import",
+            "multi_user",
+            "plugins",
+            "quickstart",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/Habiff/pencraft",
+      "last_meaningful_activity_at": "2026-12-24T20:44:09Z",
+      "latest_release": {
+        "published_at": "2026-12-24T20:44:09Z",
+        "tag": "v2.1.3"
+      },
+      "licence_spdx": "MIT",
+      "live_checked_at": "2026-12-29T00:58:03Z",
+      "maintenance_status": "active",
+      "name": "pencraft",
+      "note": {
+        "gaps": [
+          "cost advantage",
+          "integrations and extensibility"
+        ],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "feature parity"
+        ],
+        "text": "Strongest on core use-case coverage and feature parity; weakest on cost advantage and integrations and extensibility."
+      },
+      "oss_id": "github.com/habiff/pencraft",
+      "project_health": {
+        "band": "Developing",
+        "confidence": 87.6,
+        "score": 69.0,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 3,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2026-12-29T00:58:03Z",
+        "score": 72.9,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/Habiff/pencraft",
+      "self_hosting": {
+        "basis": "no self-hosting evidence found; not evidence of absence",
+        "self_hostable": null
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 2
     },
     {
       "evidence": {
@@ -222,7 +317,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-27T23:41:27Z"
+          "validated_as_of": "2026-12-29T00:58:03Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -262,7 +357,7 @@
         "tag": "v0.11.0-beta.8"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-27T23:41:27Z",
+      "live_checked_at": "2026-12-29T00:58:03Z",
       "maintenance_status": "active",
       "name": "Lexicon",
       "note": {
@@ -283,7 +378,7 @@
         "score": 72.0,
         "trajectory": "Insufficient history"
       },
-      "rank": 3,
+      "rank": 4,
       "replacement_fit": {
         "caps": [],
         "confidence": 84.5,
