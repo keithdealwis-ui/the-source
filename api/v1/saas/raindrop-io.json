@@ -9,10 +9,10 @@
     ],
     "status": "ok"
   },
-  "dataset_version": "d0265d780821d365",
+  "dataset_version": "f92d26a08a31c6d4",
   "last_checked": {
-    "newest": "2026-12-29T00:58:03Z",
-    "oldest": "2026-12-29T00:58:03Z"
+    "newest": "2026-12-30T03:27:27Z",
+    "oldest": "2026-12-30T03:27:27Z"
   },
   "more_available": 0,
   "provenance": {
@@ -34,10 +34,16 @@
               "source_id": "solvohq"
             }
           ],
-          "validated_as_of": "2026-12-29T00:58:03Z"
+          "validated_as_of": "2026-12-30T03:27:27Z"
         },
         "replacement_fit": {
-          "caps": [],
+          "caps": [
+            {
+              "cap": 80.0,
+              "id": "uncorroborated_pairing",
+              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Raindrop.io as what it replaces"
+            }
+          ],
           "core_gate": "passed",
           "corroboration": {
             "basis": [],
@@ -45,7 +51,7 @@
             "readme_checked": true
           },
           "dimensions": {
-            "core_use_case_coverage": 62.5,
+            "core_use_case_coverage": 100.0,
             "deployment_ownership": 43.8,
             "ease_of_adoption": 100.0,
             "economic_advantage": 60.0,
@@ -75,32 +81,38 @@
         "tag": "v0.36.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-29T00:58:03Z",
+      "live_checked_at": "2026-12-30T03:27:27Z",
       "maintenance_status": "active",
       "name": "Karakeep",
       "note": {
         "gaps": [],
         "origin": "derived",
         "strengths": [
-          "ease of adoption",
-          "feature parity"
+          "core use-case coverage",
+          "ease of adoption"
         ],
-        "text": "Strongest on ease of adoption and feature parity."
+        "text": "Strongest on core use-case coverage and ease of adoption."
       },
       "oss_id": "github.com/karakeep-app/karakeep",
       "project_health": {
         "band": "Exceptional",
-        "confidence": 96.6,
-        "score": 87.2,
-        "trajectory": "Stable"
+        "confidence": 95.0,
+        "score": 85.7,
+        "trajectory": "Rising"
       },
       "rank": 1,
       "replacement_fit": {
-        "caps": [],
+        "caps": [
+          {
+            "cap": 80.0,
+            "id": "uncorroborated_pairing",
+            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Raindrop.io as what it replaces"
+          }
+        ],
         "confidence": 86.5,
-        "evaluated_at": "2026-11-23T00:10:59Z",
-        "score": 75.2,
-        "score_version": "1.3.0"
+        "evaluated_at": "2026-12-30T03:27:27Z",
+        "score": 80.0,
+        "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/karakeep-app/karakeep",
       "self_hosting": {
@@ -110,7 +122,7 @@
       "sources": [
         "solvohq"
       ],
-      "stars": 31572
+      "stars": 31602
     },
     {
       "evidence": {
@@ -124,7 +136,7 @@
               "source_id": "solvohq"
             }
           ],
-          "validated_as_of": "2026-12-29T00:58:03Z"
+          "validated_as_of": "2026-12-30T03:27:27Z"
         },
         "replacement_fit": {
           "caps": [
@@ -170,7 +182,7 @@
         "tag": "v1.47.0"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-29T00:58:03Z",
+      "live_checked_at": "2026-12-30T03:27:27Z",
       "maintenance_status": "active",
       "name": "Linkding",
       "note": {
@@ -211,7 +223,7 @@
       "sources": [
         "solvohq"
       ],
-      "stars": 11565
+      "stars": 11569
     },
     {
       "evidence": {
@@ -225,7 +237,7 @@
               "source_id": "solvohq"
             }
           ],
-          "validated_as_of": "2026-12-29T00:58:03Z"
+          "validated_as_of": "2026-12-30T03:27:27Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -264,7 +276,7 @@
         "tag": "v5.1"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-29T00:58:03Z",
+      "live_checked_at": "2026-12-30T03:27:27Z",
       "maintenance_status": "active",
       "name": "Buku",
       "note": {
@@ -299,7 +311,7 @@
       "sources": [
         "solvohq"
       ],
-      "stars": 7279
+      "stars": 7280
     }
   ],
   "saas": {

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T00:58:03Z",
+  "as_of": "2026-12-30T03:27:27Z",
   "field_origin": {
     "derived": "computed by The Source from live fields and config/policy.yaml",
     "imported": "copied from an upstream list at harvest; never refreshed; each value names its source",
@@ -9,12 +9,12 @@
     "by_source": {
       "altstack": {
         "decision": "allow_with_conditions",
-        "entries": 77,
-        "entries_with_saas_claim": 77,
+        "entries": 78,
+        "entries_with_saas_claim": 78,
         "harvested": true,
         "licence_file_sha256": "c76f488fd52bf3c9bac423df8456156f997835d1bc012f4786d07c1208aad409",
-        "pinned_commit": "9ec78d656d3cd3359648e27a5b35062a0df9fa09",
-        "relationship_claims": 87,
+        "pinned_commit": "aeadd9ea485ba6915d4b71e880991f3defe7b7fd",
+        "relationship_claims": 88,
         "unparseable_files": 0
       },
       "awesome-selfhosted": {
@@ -23,7 +23,7 @@
         "entries_with_saas_claim": 94,
         "harvested": true,
         "licence_file_sha256": "34d1847bcb6c290b476a37bbb1aaab22e83af45f3af6ee20624d66c183249957",
-        "pinned_commit": "d683a6c9b332d2534faec289ff788b9892d22e40",
+        "pinned_commit": "63729ddc6326e48eeacb979b0d80c18f9a1c7120",
         "relationship_claims": 152,
         "unparseable_files": 0
       },
@@ -49,12 +49,12 @@
       },
       "emmraan": {
         "decision": "allow",
-        "entries": 63,
-        "entries_with_saas_claim": 63,
+        "entries": 64,
+        "entries_with_saas_claim": 64,
         "harvested": true,
         "licence_file_sha256": "cc749dffc88eef1456b2e57eb350ef42d82f8a92d7ab8f32a4427cbf11f3d6cf",
-        "pinned_commit": "faee982e0cc2f5cec6caebfaa23e6e2bd1816e8d",
-        "relationship_claims": 130,
+        "pinned_commit": "1adf1b1bc27e338764d4e8544a7e6f450412e6df",
+        "relationship_claims": 132,
         "unparseable_files": 0
       },
       "fossalt": {
@@ -69,12 +69,12 @@
       },
       "intake": {
         "decision": "allow",
-        "entries": 94,
-        "entries_with_saas_claim": 94,
+        "entries": 98,
+        "entries_with_saas_claim": 98,
         "harvested": true,
         "licence_file_sha256": "ccc2475e96c83d6774422c036d4e7b7f495de3522c25bd03f852d78edff5a022",
-        "pinned_commit": "4346baa6b0ba0e59b7c660edc7b08422e3022d39",
-        "relationship_claims": 138,
+        "pinned_commit": "f0621c8d20cd35e6dcf87033dcd054b05d21209a",
+        "relationship_claims": 144,
         "unparseable_files": 0
       },
       "job_match": {
@@ -118,18 +118,18 @@
         "unparseable_files": 0
       }
     },
-    "entries_read": 3706,
-    "relationship_claims_read": 6113
+    "entries_read": 3712,
+    "relationship_claims_read": 6122
   },
   "lanes": {
     "oss_projects": {
       "licence_exception": 31,
-      "recommendable": 1505,
+      "recommendable": 1511,
       "rejected": 133
     },
     "relationships": {
       "licence_exception": 28,
-      "recommendable": 2197,
+      "recommendable": 2206,
       "rejected": 3060
     }
   },
@@ -393,8 +393,8 @@
       "zuora"
     ],
     "catalogue_served_relationships": 1250,
-    "oss_distinct_products": 702,
-    "oss_projects": 703,
+    "oss_distinct_products": 706,
+    "oss_projects": 707,
     "relationships": 1632,
     "relationships_corroborated_by_2plus_sources": 215,
     "relationships_share_alike_only": 1,
@@ -440,9 +440,9 @@
   },
   "publication_status": "public",
   "reconciled": {
-    "oss_candidates": 1669,
-    "oss_candidates_before_identity_merge": 1694,
-    "relationship_candidates": 5285,
+    "oss_candidates": 1675,
+    "oss_candidates_before_identity_merge": 1700,
+    "relationship_candidates": 5294,
     "renamed_or_duplicate_repositories_merged": 25,
     "saas_products_named": 571
   },
@@ -2350,16 +2350,16 @@
   "schema_version": "1.0.0",
   "verified": {
     "maintenance_status": {
-      "active": 1419,
-      "maintained": 135,
+      "active": 1422,
+      "maintained": 138,
       "stale": 92,
       "unverified": 23
     },
-    "oss_recommendable": 1505,
+    "oss_recommendable": 1511,
     "oss_rejected": 164,
     "relationships_flagged_licence_exception": 28,
     "relationships_rejected": 3060,
-    "relationships_validated": 2197,
+    "relationships_validated": 2206,
     "saas_with_validated_alternatives": 504
   }
 }

@@ -68,7 +68,7 @@ SOFTWARE.
 
 ## Emmraan/awesome-saas-alternatives
 
-- Source: https://github.com/Emmraan/awesome-saas-alternatives at commit faee982e0cc2f5cec6caebfaa23e6e2bd1816e8d
+- Source: https://github.com/Emmraan/awesome-saas-alternatives at commit 1adf1b1bc27e338764d4e8544a7e6f450412e6df
 - Licence: MIT
 - Attribution: Emmraan/awesome-saas-alternatives, Copyright (c) 2026 awesome-saas-alternatives contributors, MIT License
 
@@ -152,7 +152,7 @@ SOFTWARE.
 
 ## altstackHQ/altstack-data
 
-- Source: https://github.com/altstackHQ/altstack-data at commit 9ec78d656d3cd3359648e27a5b35062a0df9fa09
+- Source: https://github.com/altstackHQ/altstack-data at commit aeadd9ea485ba6915d4b71e880991f3defe7b7fd
 - Licence: Apache-2.0 (LICENSE file) / CC-BY-4.0 (README statement)
 - Attribution: The AltStack data (altstackHQ/altstack-data), https://github.com/altstackHQ/altstack-data, licensed CC BY 4.0 per its README and Apache-2.0 per its LICENSE file; facts extracted, no text reproduced
 
@@ -164,7 +164,7 @@ SOFTWARE.
 
 ## keithdealwis-ui/the-source
 
-- Source: https://github.com/keithdealwis-ui/the-source/blob/main/data/intake/admitted/ at commit 4346baa6b0ba0e59b7c660edc7b08422e3022d39
+- Source: https://github.com/keithdealwis-ui/the-source/blob/main/data/intake/admitted/ at commit f0621c8d20cd35e6dcf87033dcd054b05d21209a
 - Licence: n/a (The Source's own assessment record)
 - Attribution: The Source intake ledger (data/intake/admitted/): relationships stated by each project in its own public repository and assessed by The Source
 
