@@ -9,10 +9,10 @@
     ],
     "status": "ok"
   },
-  "dataset_version": "f92d26a08a31c6d4",
+  "dataset_version": "360080b9dc1a2c69",
   "last_checked": {
-    "newest": "2026-12-30T03:27:27Z",
-    "oldest": "2026-12-30T03:27:27Z"
+    "newest": "2026-12-31T01:00:04Z",
+    "oldest": "2026-12-31T01:00:04Z"
   },
   "more_available": 0,
   "provenance": {
@@ -35,16 +35,10 @@
               "source_id": "emmraan"
             }
           ],
-          "validated_as_of": "2026-12-30T03:27:27Z"
+          "validated_as_of": "2026-12-31T01:00:04Z"
         },
         "replacement_fit": {
-          "caps": [
-            {
-              "cap": 80.0,
-              "id": "uncorroborated_pairing",
-              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Microsoft Outlook as what it replaces"
-            }
-          ],
+          "caps": [],
           "core_gate": "passed",
           "corroboration": {
             "basis": [],
@@ -53,16 +47,17 @@
           },
           "dimensions": {
             "core_use_case_coverage": 100.0,
-            "deployment_ownership": 92.5,
-            "ease_of_adoption": 64.8,
+            "deployment_ownership": 46.2,
+            "ease_of_adoption": 78.5,
             "economic_advantage": 68.0,
-            "feature_equivalence": 50.0,
-            "integrations_extensibility": null,
-            "migration_friction": 100.0,
-            "production_commercial_readiness": 100.0
+            "feature_equivalence": 92.5,
+            "integrations_extensibility": 0.0,
+            "migration_friction": 0.0,
+            "production_commercial_readiness": 80.0
           },
           "evidence_families": [
-            "import",
+            "demo",
+            "multi_user",
             "quickstart",
             "self_host",
             "support"
@@ -77,37 +72,34 @@
         "tag": "2026-12b"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-30T03:27:27Z",
+      "live_checked_at": "2026-12-31T01:00:04Z",
       "maintenance_status": "active",
       "name": "Mailcow",
       "note": {
-        "gaps": [],
+        "gaps": [
+          "integrations and extensibility",
+          "migration path"
+        ],
         "origin": "derived",
         "strengths": [
           "core use-case coverage",
-          "migration path"
+          "feature parity"
         ],
-        "text": "Strongest on core use-case coverage and migration path."
+        "text": "Strongest on core use-case coverage and feature parity; weakest on integrations and extensibility and migration path."
       },
       "oss_id": "github.com/mailcow/mailcow-dockerized",
       "project_health": {
         "band": "Exceptional",
         "confidence": 95.0,
-        "score": 86.3,
-        "trajectory": "Stable"
+        "score": 88.8,
+        "trajectory": "Rising"
       },
       "rank": 1,
       "replacement_fit": {
-        "caps": [
-          {
-            "cap": 80.0,
-            "id": "uncorroborated_pairing",
-            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name Microsoft Outlook as what it replaces"
-          }
-        ],
-        "confidence": 81.5,
-        "evaluated_at": "2026-11-26T23:42:16Z",
-        "score": 80.0,
+        "caps": [],
+        "confidence": 84.5,
+        "evaluated_at": "2026-12-31T01:00:04Z",
+        "score": 66.7,
         "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/mailcow/mailcow-dockerized",
@@ -118,7 +110,7 @@
       "sources": [
         "emmraan"
       ],
-      "stars": 14006
+      "stars": 14011
     },
     {
       "evidence": {
@@ -132,7 +124,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-30T03:27:27Z"
+          "validated_as_of": "2026-12-31T01:00:04Z"
         },
         "replacement_fit": {
           "caps": [
@@ -169,13 +161,13 @@
         }
       },
       "github_url": "https://github.com/docker-mailserver/docker-mailserver",
-      "last_meaningful_activity_at": "2026-12-27T17:08:35Z",
+      "last_meaningful_activity_at": "2026-12-30T16:30:06Z",
       "latest_release": {
-        "published_at": "2026-12-27T13:26:20Z",
-        "tag": "v18.1.2"
+        "published_at": "2026-12-30T16:30:06Z",
+        "tag": "v18.1.3"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-30T03:27:27Z",
+      "live_checked_at": "2026-12-31T01:00:04Z",
       "maintenance_status": "active",
       "name": "docker-mailserver",
       "note": {
@@ -230,7 +222,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-30T03:27:27Z"
+          "validated_as_of": "2026-12-31T01:00:04Z"
         },
         "replacement_fit": {
           "caps": [
@@ -278,7 +270,7 @@
         "tag": "v0.0.17"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-30T03:27:27Z",
+      "live_checked_at": "2026-12-31T01:00:04Z",
       "maintenance_status": "active",
       "name": "mox",
       "note": {
@@ -319,7 +311,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 6023
+      "stars": 6024
     },
     {
       "evidence": {
@@ -333,7 +325,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-30T03:27:27Z"
+          "validated_as_of": "2026-12-31T01:00:04Z"
         },
         "replacement_fit": {
           "caps": [
@@ -374,7 +366,7 @@
         "tag": "v2.15.0"
       },
       "licence_spdx": "LGPL-2.1",
-      "live_checked_at": "2026-12-30T03:27:27Z",
+      "live_checked_at": "2026-12-31T01:00:04Z",
       "maintenance_status": "active",
       "name": "cypht",
       "note": {

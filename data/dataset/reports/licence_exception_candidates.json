@@ -325,6 +325,45 @@
   },
   {
     "detected": {
+      "closest_standard_licences": [
+        "AGPL-3.0"
+      ],
+      "enterprise_directories": [],
+      "host_licence_name": "Other",
+      "host_spdx": "NOASSERTION",
+      "licence_files": [
+        "LICENCE"
+      ],
+      "restriction_markers": [
+        "additional permission",
+        "commercial",
+        "directories",
+        "enterprise",
+        "files in",
+        "licensed under something that is not a recognised open licence",
+        "may not",
+        "reference to an ee/ or enterprise/ path",
+        "required"
+      ]
+    },
+    "issue_category": "open_core",
+    "maintenance": "active",
+    "name": "Hi.Events",
+    "oss_id": "github.com/hieventsdev/hi.events",
+    "reason": "licence text scopes or splits the licence: commercial, directories, enterprise, files in, reference to an ee/ or enterprise/ path",
+    "recommendation_eligible": false,
+    "relationships_flagged": 1,
+    "repo_url": "https://github.com/HiEventsDev/Hi.Events",
+    "review_status": "flagged_retained_not_reviewed_individually",
+    "upstream_claims": [
+      {
+        "source_id": "altstack",
+        "value": "AGPL-3.0"
+      }
+    ]
+  },
+  {
+    "detected": {
       "closest_standard_licences": [],
       "enterprise_directories": [],
       "host_licence_name": null,
@@ -414,6 +453,56 @@
     "repo_url": "https://github.com/pi-hole/pi-hole",
     "review_status": "flagged_retained_not_reviewed_individually",
     "upstream_claims": []
+  },
+  {
+    "detected": {
+      "closest_standard_licences": [
+        "AGPL-3.0"
+      ],
+      "enterprise_directories": [],
+      "host_licence_name": "Other",
+      "host_spdx": "NOASSERTION",
+      "licence_files": [
+        "LICENSE"
+      ],
+      "restriction_markers": [
+        "additional terms",
+        "applies",
+        "apply",
+        "as a service",
+        "as follows",
+        "cannot",
+        "commercial",
+        "different license",
+        "except",
+        "exceptions",
+        "files in",
+        "may not",
+        "not allowed",
+        "only",
+        "provided that you",
+        "required",
+        "saas",
+        "separate license",
+        "shall not",
+        "unless"
+      ]
+    },
+    "issue_category": "open_core",
+    "maintenance": "active",
+    "name": "pretix",
+    "oss_id": "github.com/pretix/pretix",
+    "reason": "licence text scopes or splits the licence: as follows, commercial, different license, files in, separate license",
+    "recommendation_eligible": false,
+    "relationships_flagged": 1,
+    "repo_url": "https://github.com/pretix/pretix",
+    "review_status": "flagged_retained_not_reviewed_individually",
+    "upstream_claims": [
+      {
+        "source_id": "altstack",
+        "value": "AGPL-3.0"
+      }
+    ]
   },
   {
     "detected": {
