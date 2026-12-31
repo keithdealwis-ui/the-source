@@ -1,0 +1,140 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-31T02:38:06Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "leafen-org/leafen-messenger",
+      "created_at": "2026-12-28T22:52:26Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-31T02:38:06Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1515798206,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU Affero General Public License v3.0",
+      "licence_spdx": "AGPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 2,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-28T22:53:46Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a tag",
+      "days_since_meaningful_activity": 2,
+      "last_meaningful_activity_at": "2026-12-28T21:52:10Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Team chat",
+        "excerpt": "leafen messenger: the open-source slack alternative. made to let you bring your slack and k",
+        "field": "description",
+        "matched": "slack alternative",
+        "saas_id": "slack",
+        "saas_name": "Slack"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 0
+    }
+  },
+  "note": "waiting-room batch wr-20261230; 1 observation(s)",
+  "oss_id": "github.com/leafen-org/leafen-messenger",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/leafen-org/leafen-messenger",
+  "request_id": "wr-15b5163cc46bf2d6",
+  "saas_hint": "slack",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-31T02:38:06Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/leafen-org/leafen-messenger",
+      "score": 43.8,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "open_core_markers",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 43.8,
+          "ease_of_adoption": 40.0,
+          "economic_advantage": 45.0,
+          "feature_equivalence": 61.7,
+          "integrations_extensibility": 50.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 50.0
+        },
+        "evaluated_at": "2026-12-31T02:38:06Z",
+        "evidence_families": [
+          "api",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/leafen-org/leafen-messenger",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "slack",
+        "score": 66.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 66.9
+      }
+    ]
+  },
+  "submitted_at": "2026-12-29T08:37:36Z",
+  "submitted_by": "waiting-room:grokbot"
+}

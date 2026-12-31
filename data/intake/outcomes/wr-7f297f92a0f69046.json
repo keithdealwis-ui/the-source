@@ -1,0 +1,190 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-31T02:40:28Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "backmeupplz/tugport",
+      "created_at": "2026-10-22T19:40:15Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-31T02:40:28Z",
+      "forks": 1,
+      "found": true,
+      "host_repo_id": 1430198091,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 239,
+        "commits_inspected": 1,
+        "issues_closed_12m": 1,
+        "merged_prs_inspected": 6,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-30T07:43:53Z",
+      "stars": 22
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-30T07:49:28Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Platform as a service",
+        "excerpt": "/a> </p> --- tugport is a self-hosted alternative to heroku and vercel for docker apps, and an alternative to coolify, dokploy and easypanel: you push code, and it builds and runs",
+        "field": "readme",
+        "matched": "heroku",
+        "saas_id": "heroku",
+        "saas_name": "Heroku"
+      },
+      {
+        "category": "Platform as a service",
+        "excerpt": "self-hosted heroku and vercel alternative in one rust binary: deploy docker apps",
+        "field": "description",
+        "matched": "vercel alternative",
+        "saas_id": "vercel",
+        "saas_name": "Vercel"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 13
+    }
+  },
+  "note": "waiting-room batch wr-20261230; 1 observation(s)",
+  "oss_id": "github.com/backmeupplz/tugport",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/backmeupplz/tugport",
+  "request_id": "wr-7f297f92a0f69046",
+  "saas_hint": "heroku",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 86.8,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-31T02:40:28Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/backmeupplz/tugport",
+      "score": 71.9,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 50.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 40.0
+        },
+        "evaluated_at": "2026-12-31T02:40:28Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "demo",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "webhook"
+        ],
+        "oss_id": "github.com/backmeupplz/tugport",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "heroku",
+        "score": 81.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 81.4
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 50.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 40.0
+        },
+        "evaluated_at": "2026-12-31T02:40:28Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "demo",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "webhook"
+        ],
+        "oss_id": "github.com/backmeupplz/tugport",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "vercel",
+        "score": 81.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 81.4
+      }
+    ]
+  },
+  "submitted_at": "2026-12-30T09:47:20Z",
+  "submitted_by": "waiting-room:grokbot"
+}

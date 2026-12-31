@@ -1,0 +1,188 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-31T02:41:07Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "gotempsh/temps",
+      "created_at": "2025-10-21T10:30:44Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-31T02:41:07Z",
+      "forks": 109,
+      "found": true,
+      "host_repo_id": 1080410643,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 6023,
+        "commits_inspected": 1,
+        "issues_closed_12m": 530,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-30T23:33:40Z",
+      "stars": 1235
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-30T22:50:51Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Error tracking",
+        "excerpt": "topic sentry-alternative",
+        "field": "topics",
+        "matched": "sentry-alternative",
+        "saas_id": "sentry",
+        "saas_name": "Sentry"
+      },
+      {
+        "category": "Platform as a service",
+        "excerpt": "topic vercel-alternative",
+        "field": "topics",
+        "matched": "vercel-alternative",
+        "saas_id": "vercel",
+        "saas_name": "Vercel"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261230; 1 observation(s)",
+  "oss_id": "github.com/gotempsh/temps",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/gotempsh/temps",
+  "request_id": "wr-bc87bc34b7047242",
+  "saas_hint": "vercel",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Exceptional",
+      "confidence": 93.9,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-31T02:41:07Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/gotempsh/temps",
+      "score": 87.9,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Rising",
+      "watch_outs": []
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 73.3,
+          "integrations_extensibility": 25.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 50.0
+        },
+        "evaluated_at": "2026-12-31T02:41:07Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "demo",
+          "import",
+          "quickstart",
+          "self_host",
+          "support"
+        ],
+        "oss_id": "github.com/gotempsh/temps",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "sentry",
+        "score": 82.5,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 82.5
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 100.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 25.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 50.0
+        },
+        "evaluated_at": "2026-12-31T02:41:07Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "demo",
+          "import",
+          "quickstart",
+          "self_host",
+          "support"
+        ],
+        "oss_id": "github.com/gotempsh/temps",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "vercel",
+        "score": 85.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 85.4
+      }
+    ]
+  },
+  "submitted_at": "2026-12-30T13:54:16Z",
+  "submitted_by": "waiting-room:grokbot"
+}

@@ -1,0 +1,138 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-31T02:39:48Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "greathiago/gemini-skydive",
+      "created_at": "2026-12-29T23:16:02Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-31T02:39:48Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1517324043,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 2,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-30T05:07:38Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-30T05:07:31Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Managed database",
+        "excerpt": "lightweight windows alternative to openai skydive powered by google ai pro (gemini helium/neon), deskdive, and zero-wake browser cdp.",
+        "field": "description",
+        "matched": "neon",
+        "saas_id": "neon",
+        "saas_name": "Neon"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 0
+    }
+  },
+  "note": "waiting-room batch wr-20261230; 1 observation(s)",
+  "oss_id": "github.com/greathiago/gemini-skydive",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced",
+    "hinted SaaS 'skydive' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/greathiago/gemini-skydive",
+  "request_id": "wr-2abf2252cfdf59f9",
+  "saas_hint": "skydive",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-31T02:39:48Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/greathiago/gemini-skydive",
+      "score": 40.0,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "failed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": false,
+        "dimensions": {
+          "core_use_case_coverage": 0.0,
+          "deployment_ownership": 25.0,
+          "ease_of_adoption": 58.2,
+          "economic_advantage": 40.0,
+          "feature_equivalence": 0.0,
+          "integrations_extensibility": 25.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 0.0
+        },
+        "evaluated_at": "2026-12-31T02:39:48Z",
+        "evidence_families": [
+          "api",
+          "demo",
+          "quickstart"
+        ],
+        "oss_id": "github.com/greathiago/gemini-skydive",
+        "publish": false,
+        "refusal_reasons": [
+          "core use case not evidenced (core gate failed)"
+        ],
+        "saas_id": "neon",
+        "score": 22.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 22.4
+      }
+    ]
+  },
+  "submitted_at": "2026-12-30T00:40:36Z",
+  "submitted_by": "waiting-room:grokbot"
+}

@@ -1,0 +1,139 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-31T02:41:35Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "eliasconrad/openpassword",
+      "created_at": "2026-12-30T09:07:30Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-31T02:41:35Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1517844644,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU Affero General Public License v3.0",
+      "licence_spdx": "AGPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 3,
+        "commits_inspected": 3,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 1,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-30T09:25:23Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-30T09:07:47Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Password management",
+        "excerpt": "the free, open-source alternative to 1password. all the features on your mac, built fo",
+        "field": "description",
+        "matched": "1password",
+        "saas_id": "1password",
+        "saas_name": "1Password"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 10
+    }
+  },
+  "note": "waiting-room batch wr-20261230; 1 observation(s)",
+  "oss_id": "github.com/eliasconrad/openpassword",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/eliasconrad/openpassword",
+  "request_id": "wr-31385863266299a6",
+  "saas_hint": "1password",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 87.6,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-31T02:41:35Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/eliasconrad/openpassword",
+      "score": 52.3,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 43.8,
+          "ease_of_adoption": 60.0,
+          "economic_advantage": 30.0,
+          "feature_equivalence": 85.0,
+          "integrations_extensibility": 50.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 60.0
+        },
+        "evaluated_at": "2026-12-31T02:41:35Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "support"
+        ],
+        "oss_id": "github.com/eliasconrad/openpassword",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "1password",
+        "score": 73.6,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 73.6
+      }
+    ]
+  },
+  "submitted_at": "2026-12-30T17:49:47Z",
+  "submitted_by": "waiting-room:grokbot"
+}

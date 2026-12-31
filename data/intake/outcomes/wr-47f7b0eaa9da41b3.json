@@ -1,0 +1,143 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-31T02:41:30Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "alizamanian79/dastak",
+      "created_at": "2026-12-30T12:53:37Z",
+      "default_branch": "master",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-31T02:41:30Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1518089843,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 7,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-30T13:42:29Z",
+      "stars": 1
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-30T13:30:03Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "API tooling",
+        "excerpt": "dastak: free, open-source, self-hosted postman alternative. web api client (rest) with collections",
+        "field": "description",
+        "matched": "postman alternative",
+        "saas_id": "postman",
+        "saas_name": "Postman"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 0
+    }
+  },
+  "note": "waiting-room batch wr-20261230; 1 observation(s)",
+  "oss_id": "github.com/alizamanian79/dastak",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/alizamanian79/dastak",
+  "request_id": "wr-47f7b0eaa9da41b3",
+  "saas_hint": "postman",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-31T02:41:30Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/alizamanian79/dastak",
+      "score": 47.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "open_core_markers",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 72.3,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 85.0,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 75.0
+        },
+        "evaluated_at": "2026-12-31T02:41:30Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support"
+        ],
+        "oss_id": "github.com/alizamanian79/dastak",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "postman",
+        "score": 89.1,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 89.1
+      }
+    ]
+  },
+  "submitted_at": "2026-12-30T17:49:46Z",
+  "submitted_by": "waiting-room:grokbot"
+}

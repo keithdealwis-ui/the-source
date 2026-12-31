@@ -1,0 +1,199 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-31T02:40:42Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "chattermate/chattermate.chat",
+      "created_at": "2025-02-01T10:05:57Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-31T02:40:42Z",
+      "forks": 88,
+      "found": true,
+      "host_repo_id": 925617132,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 1838,
+        "commits_inspected": 1,
+        "issues_closed_12m": 49,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-30T13:34:00Z",
+      "stars": 214
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a merged_pr",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2026-12-30T13:34:01Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Customer support",
+        "excerpt": "ols and bring-your-own llm. self-hosted alternative to intercom, zendesk & chatbase. apache-2.0.",
+        "field": "description",
+        "matched": "intercom",
+        "saas_id": "intercom",
+        "saas_name": "Intercom"
+      },
+      {
+        "category": "Customer support",
+        "excerpt": "ols and bring-your-own llm. self-hosted alternative to intercom, zendesk & chatbase. apache-2.0.",
+        "field": "description",
+        "matched": "zendesk",
+        "saas_id": "zendesk",
+        "saas_name": "Zendesk"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20261230; 1 observation(s)",
+  "oss_id": "github.com/chattermate/chattermate.chat",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced",
+    "hinted SaaS 'chatbase' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/chattermate/chattermate.chat",
+  "request_id": "wr-30cfb2936f7f3e43",
+  "saas_hint": "chatbase",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 95.0,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-31T02:40:42Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/chattermate/chattermate.chat",
+      "score": 81.4,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Rising",
+      "watch_outs": [
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2026-12-31T02:40:42Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/chattermate/chattermate.chat",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "intercom",
+        "score": 94.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 94.9
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2026-12-31T02:40:42Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/chattermate/chattermate.chat",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "zendesk",
+        "score": 94.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 94.9
+      }
+    ]
+  },
+  "submitted_at": "2026-12-30T13:53:12Z",
+  "submitted_by": "waiting-room:grokbot"
+}

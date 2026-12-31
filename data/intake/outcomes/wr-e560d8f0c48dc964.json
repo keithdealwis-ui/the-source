@@ -1,0 +1,139 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2026-12-31T02:38:40Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "xSnehank/groundsoar",
+      "created_at": "2026-12-28T08:02:51Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2026-12-31T02:38:40Z",
+      "forks": 0,
+      "found": true,
+      "host_repo_id": 1514812075,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 9,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 0,
+        "releases_seen": 0,
+        "tags_seen": 0
+      },
+      "provider": "github",
+      "pushed_at": "2026-12-29T05:40:26Z",
+      "stars": 0
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a code_commit",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-29T05:40:22Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "AI assistant",
+        "excerpt": "# groundsoar: a free, open-source alternative to chatgpt and openai skydive for windows **talk to your pc and it does the work",
+        "field": "readme",
+        "matched": "chatgpt",
+        "saas_id": "chatgpt",
+        "saas_name": "ChatGPT"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 14
+    }
+  },
+  "note": "waiting-room batch wr-20261230; 1 observation(s)",
+  "oss_id": "github.com/xsnehank/groundsoar",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced",
+    "hinted SaaS 'skydive' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/xsnehank/groundsoar",
+  "request_id": "wr-e560d8f0c48dc964",
+  "saas_hint": "skydive",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Caution",
+      "confidence": 85.1,
+      "disqualifiers": [],
+      "evaluated_at": "2026-12-31T02:38:40Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/xsnehank/groundsoar",
+      "score": 45.1,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "no_releases",
+        "open_core_markers",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 25.0,
+          "ease_of_adoption": 60.0,
+          "economic_advantage": 20.0,
+          "feature_equivalence": 61.7,
+          "integrations_extensibility": 25.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 25.0
+        },
+        "evaluated_at": "2026-12-31T02:38:40Z",
+        "evidence_families": [
+          "api",
+          "demo",
+          "import",
+          "quickstart",
+          "support"
+        ],
+        "oss_id": "github.com/xsnehank/groundsoar",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "chatgpt",
+        "score": 61.8,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 61.8
+      }
+    ]
+  },
+  "submitted_at": "2026-12-29T08:38:56Z",
+  "submitted_by": "waiting-room:grokbot"
+}
