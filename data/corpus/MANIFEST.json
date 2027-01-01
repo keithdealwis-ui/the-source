@@ -1,14 +1,14 @@
 {
-  "as_of": "2027-01-01T03:43:19Z",
+  "as_of": "2027-01-01T13:11:30Z",
   "attribution": "The Source (github.com/keithdealwis-ui/the-source), by Keith de Alwis",
-  "corpus_version": "890ef3ebdba07e32",
+  "corpus_version": "bf70131f5425044f",
   "counts": {
-    "archived": 207,
+    "archived": 234,
     "by_lane": {
       "discover": 25306,
       "replace": 485
     },
-    "host_not_found": 234,
+    "host_not_found": 275,
     "identity": {
       "collapsed": 9,
       "collapsed_by_reason": {
@@ -17,12 +17,12 @@
       },
       "forks": 0,
       "forks_of_corpus_projects": 0,
-      "mirrors": 60,
+      "mirrors": 62,
       "mirrors_of_corpus_projects": 0,
-      "renamed": 247,
+      "renamed": 263,
       "sibling_groups": 146,
       "sibling_repositories": 313,
-      "with_identity": 626
+      "with_identity": 644
     },
     "licence_classification": {
       "missing": 590,
@@ -40,7 +40,7 @@
     "licence_issue": 4371,
     "maintainer_seeded": 68,
     "projects": 25606,
-    "with_description": 25138
+    "with_description": 25139
   },
   "edition_check": {
     "generated_exceptions": "config/licence_exceptions.generated.yaml",
@@ -55,8 +55,8 @@
     "scope": "rows classified open_core"
   },
   "files": {
-    "live.jsonl": "75c0e64850d4c38b555b368cb275d9667d04eed72d1c9fc64b1c48d60e2cdd9d",
-    "projects.jsonl": "6b64bd6cfe0b85e7bc62ddaab67d83c583ed48fe91a54ad9a390ae451235d467"
+    "live.jsonl": "96409c3b3354e59ce85f65d91220d9cf87009da3d2394bf81febc508cad693ae",
+    "projects.jsonl": "ee1e72e497908824954356d662c348a2bad7475872f5c2add72cdc4ec193ccd1"
   },
   "identity": {
     "facts": {
@@ -76,7 +76,7 @@
     "scope": "rows with licence.status == 'issue'"
   },
   "live_observed_as_of": {
-    "newest": "2027-01-01T03:43:19Z",
+    "newest": "2027-01-01T13:11:30Z",
     "oldest": "2026-10-23T09:33:53Z"
   },
   "membership": {
@@ -115,19 +115,19 @@
   "refresh": {
     "cadence": "weekly",
     "last": {
-      "at": "2026-12-26T11:15:41Z",
-      "batches": 506,
-      "changed_metadata": 1080,
-      "completed_at": "2026-12-26T11:15:41Z",
+      "at": "2027-01-01T13:11:30Z",
+      "batches": 507,
+      "changed_metadata": 1118,
+      "completed_at": "2027-01-01T13:11:30Z",
       "method": "GitHub GraphQL, 50 repositories per request; REST only to follow a rename; GitLab and Codeberg through hosts.py; resumable chunks of 2500 rows inside a 40 min budget per run",
-      "not_found": 234,
+      "not_found": 275,
       "not_on_github": 0,
-      "renamed": 31,
-      "requests": 1630,
-      "resolved": 25287,
+      "renamed": 29,
+      "requests": 1680,
+      "resolved": 25301,
       "runs": 1,
-      "unresolved": 28,
-      "waited_seconds": 2850
+      "unresolved": 30,
+      "waited_seconds": 3240
     },
     "stale_after_days": 10
   },
