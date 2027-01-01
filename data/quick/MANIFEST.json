@@ -1,33 +1,33 @@
 {
-  "as_of": "2026-12-31T01:00:04Z",
+  "as_of": "2027-01-01T03:43:19Z",
   "calibration": "none (V3)",
   "catalogue_digest": "8398bd3acf2fb533",
   "config_digest": "aa4a9cd8489c553b",
-  "corpus_version": "85108822677ff2b6",
+  "corpus_version": "890ef3ebdba07e32",
   "counts": {
-    "eligible": 21292,
-    "eligible_with_health": 21126,
+    "eligible": 21301,
+    "eligible_with_health": 21135,
     "fit_bands": {
       "Moderate": 229,
-      "Strong": 938,
+      "Strong": 940,
       "Weak": 15
     },
     "health_bands": {
-      "Moderate": 6596,
-      "Poor": 1118,
-      "Strong": 13862,
-      "Weak": 3785
+      "Moderate": 6637,
+      "Poor": 1123,
+      "Strong": 13810,
+      "Weak": 3802
     },
-    "health_rows": 25361,
-    "paired_projects": 719,
-    "paired_projects_with_fit": 719,
-    "pairings": 1182,
+    "health_rows": 25372,
+    "paired_projects": 721,
+    "paired_projects_with_fit": 721,
+    "pairings": 1184,
     "pairings_by_evidence": {
-      "description": 229,
-      "replace_lane": 836,
-      "topic": 220
+      "description": 230,
+      "replace_lane": 840,
+      "topic": 221
     },
-    "projects": 25595,
+    "projects": 25606,
     "recommendation_eligible": 0
   },
   "coverage": {
@@ -35,14 +35,14 @@
     "target_pct": 95.0
   },
   "files": {
-    "health.jsonl": "065002616877d563ce1197aa6dbe77c5c7e9cea1fdafd87ddbbab7279fc32e3d",
-    "pairings.jsonl": "2faa8bc1064e0ff66b014719579fdebf7bd7c2eed3b2562b2a272280c9f9b0d4"
+    "health.jsonl": "30cc72d04b1acca09a5574dc79f9911e7efb90c48cfe179dc2d799f7e07249a2",
+    "pairings.jsonl": "b8451a5aada27c2c2c77131decefd56077579d90cb25e9bdde6e2737bfaa466e"
   },
   "label": "quick",
   "last_run": {
     "api_calls": 0,
     "api_calls_allowed": 0,
-    "at": "2026-12-31T01:00:04Z",
+    "at": "2027-01-01T03:43:19Z",
     "caps": {
       "max_rescore_per_run": 20000,
       "max_runtime_s": 600
@@ -50,17 +50,17 @@
     "deferred": 0,
     "failure_count": 0,
     "failures": [],
-    "health_rescored": 234,
-    "health_unchanged": 25127,
+    "health_rescored": 301,
+    "health_unchanged": 25071,
     "mode": "incremental",
     "not_scored": {
       "host_not_found": 234
     },
     "pairings_removed": 0,
-    "pairings_rescored": 5,
-    "pairings_unchanged": 1177,
-    "projects": 25595,
-    "runtime_s": 60.26
+    "pairings_rescored": 9,
+    "pairings_unchanged": 1175,
+    "projects": 25606,
+    "runtime_s": 90.39
   },
   "methodology": "docs/QUICK-SCORING.md",
   "methods": {
@@ -68,7 +68,7 @@
     "health": "the-source.quick-health/1",
     "pairing": "source_pipeline/intake.find_evidence on description and topics, plus Replace lane pairings (data/dataset/relationships.jsonl)"
   },
-  "quick_version": "0e0510ba9019ad6b",
+  "quick_version": "f81e2cf8a7a1157c",
   "rule": "quick score: programmatic and uncalibrated; never a recommendation. Only the full evaluation (Project Health and Replacement Fit in the canonical layer) recommends",
   "schema": "the-source.quick/1"
 }

@@ -3,7 +3,7 @@
   "catalogue": {
     "audience": "b2c",
     "rank": 166,
-    "reason": "1 of the 3 recommendations needed have passed the full evaluation; 2 fully evaluated relationships did not qualify as recommendations; 2 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision",
+    "reason": "2 of the 3 recommendations needed have passed the full evaluation; 2 fully evaluated relationships did not qualify as recommendations; 2 validated relationships are outside the published launch corpus (config/policy.yaml launch, edges_max 400); publishing them is a launch-policy decision",
     "reasons": [
       "fewer_than_minimum",
       "evaluated_not_recommended",
@@ -11,19 +11,107 @@
     ],
     "status": "partial"
   },
-  "dataset_version": "360080b9dc1a2c69",
+  "dataset_version": "42af8d6cc5e915ae",
   "last_checked": {
-    "newest": "2026-12-31T01:00:04Z",
-    "oldest": "2026-12-31T01:00:04Z"
+    "newest": "2027-01-01T03:43:19Z",
+    "oldest": "2027-01-01T03:43:19Z"
   },
   "more_available": 0,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
+      "intake",
       "job_match"
     ]
   },
   "recommendations": [
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-b2e5cb0887f453d2.json",
+              "source_commit": "e197f0d2d0d74729e63b9b15fc56f8e13bb2c8ec",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2027-01-01T03:43:19Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 100.0,
+            "ease_of_adoption": 72.8,
+            "economic_advantage": 80.0,
+            "feature_equivalence": 85.0,
+            "integrations_extensibility": 100.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 50.0
+          },
+          "evidence_families": [
+            "api",
+            "demo",
+            "import",
+            "quickstart",
+            "self_host",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/inertialfram-e/orbitmoney",
+      "last_meaningful_activity_at": "2026-12-28T17:46:14Z",
+      "latest_release": null,
+      "licence_spdx": "MIT",
+      "live_checked_at": "2027-01-01T03:43:19Z",
+      "maintenance_status": "active",
+      "name": "orbitmoney",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "self-hosting and data ownership"
+        ],
+        "text": "Strongest on core use-case coverage and self-hosting and data ownership."
+      },
+      "oss_id": "github.com/inertialfram-e/orbitmoney",
+      "project_health": {
+        "band": "Caution",
+        "confidence": 85.1,
+        "score": 41.6,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 1,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2027-01-01T03:43:19Z",
+        "score": 87.7,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/inertialfram-e/orbitmoney",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 0
+    },
     {
       "evidence": {
         "relationship": {
@@ -36,7 +124,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [
@@ -83,7 +171,7 @@
         "tag": "v0.30.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "securo",
       "note": {
@@ -104,7 +192,7 @@
         "score": 85.4,
         "trajectory": "Insufficient history"
       },
-      "rank": 1,
+      "rank": 2,
       "replacement_fit": {
         "caps": [
           {
@@ -126,7 +214,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 5009
+      "stars": 5011
     }
   ],
   "saas": {

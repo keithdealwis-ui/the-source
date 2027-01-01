@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T01:00:04Z",
+  "as_of": "2027-01-01T03:43:19Z",
   "checks": [
     {
       "criterion": 1,
@@ -28,7 +28,7 @@
       "failures": 0,
       "id": "schema.oss",
       "kind": "assertion",
-      "observed": 1679,
+      "observed": 1697,
       "ok": true
     },
     {
@@ -38,7 +38,7 @@
       "failures": 0,
       "id": "schema.edge",
       "kind": "assertion",
-      "observed": 5298,
+      "observed": 5322,
       "ok": true
     },
     {
@@ -81,7 +81,7 @@
       "failures": 0,
       "id": "provenance.edge",
       "kind": "assertion",
-      "observed": 5298,
+      "observed": 5322,
       "ok": true
     },
     {
@@ -91,7 +91,7 @@
       "failures": 0,
       "id": "provenance.oss",
       "kind": "assertion",
-      "observed": 1679,
+      "observed": 1697,
       "ok": true
     },
     {
@@ -138,7 +138,7 @@
           "piotrkulpinski/open-source-alternatives",
           "tycrek/degoogle"
         ],
-        "staged_claims": 3716
+        "staged_claims": 3734
       },
       "ok": true
     },
@@ -159,7 +159,7 @@
       "failures": 0,
       "id": "dedupe.oss_ids_unique",
       "kind": "assertion",
-      "observed": 1679,
+      "observed": 1697,
       "ok": true
     },
     {
@@ -169,7 +169,7 @@
       "failures": 0,
       "id": "dedupe.edge_ids_unique",
       "kind": "assertion",
-      "observed": 5298,
+      "observed": 5322,
       "ok": true
     },
     {
@@ -179,7 +179,7 @@
       "failures": 0,
       "id": "dedupe.one_record_per_repository",
       "kind": "assertion",
-      "observed": 1654,
+      "observed": 1672,
       "ok": true
     },
     {
@@ -209,7 +209,7 @@
       "failures": 0,
       "id": "activity.recommended_within_12_months",
       "kind": "assertion",
-      "observed": 1512,
+      "observed": 1530,
       "ok": true
     },
     {
@@ -219,7 +219,7 @@
       "failures": 0,
       "id": "activity.evidence_is_not_docs_only",
       "kind": "assertion",
-      "observed": 5520,
+      "observed": 5571,
       "ok": true
     },
     {
@@ -249,7 +249,7 @@
       "failures": 0,
       "id": "licence.recommended_have_recognised_licence",
       "kind": "assertion",
-      "observed": 1512,
+      "observed": 1530,
       "ok": true
     },
     {
@@ -305,12 +305,12 @@
       "observed": {
         "oss_projects": {
           "licence_exception": 33,
-          "recommendable": 1512,
+          "recommendable": 1530,
           "rejected": 134
         },
         "relationships": {
           "licence_exception": 30,
-          "recommendable": 2205,
+          "recommendable": 2229,
           "rejected": 3063
         }
       },
@@ -334,8 +334,8 @@
       "id": "maintenance.classification_matches_definition",
       "kind": "assertion",
       "observed": {
-        "active": 1424,
-        "maintained": 138,
+        "active": 1443,
+        "maintained": 137,
         "stale": 92,
         "unverified": 25
       },
@@ -358,7 +358,7 @@
       "failures": 0,
       "id": "stars.do_not_change_any_verdict",
       "kind": "assertion",
-      "observed": 1679,
+      "observed": 1697,
       "ok": true
     },
     {
@@ -378,7 +378,7 @@
       "failures": 0,
       "id": "origin.no_unlabelled_fields",
       "kind": "assertion",
-      "observed": 1679,
+      "observed": 1697,
       "ok": true
     },
     {
@@ -388,7 +388,7 @@
       "failures": 0,
       "id": "origin.live_matches_snapshot",
       "kind": "assertion",
-      "observed": 1679,
+      "observed": 1697,
       "ok": true
     },
     {
@@ -466,7 +466,7 @@
       "kind": "assertion",
       "observed": {
         "floor": 100,
-        "launch_saas": 386,
+        "launch_saas": 385,
         "mode": "floor"
       },
       "ok": true
@@ -479,10 +479,10 @@
       "id": "launch.targets",
       "kind": "assertion",
       "observed": {
-        "oss_distinct_products": 707,
-        "oss_projects": 708,
+        "oss_distinct_products": 714,
+        "oss_projects": 715,
         "relationships": 1632,
-        "saas_products": 386
+        "saas_products": 385
       },
       "ok": true
     }
@@ -505,13 +505,13 @@
       "kind": "observation",
       "observed": {
         "examples": [
-          "github.com/stirling-tools/stirling-pdf (100336 stars: no_recognised_open_source_licence)",
-          "github.com/opendatalab/mineru (89735 stars: no_recognised_open_source_licence)",
+          "github.com/stirling-tools/stirling-pdf (100417 stars: no_recognised_open_source_licence)",
+          "github.com/opendatalab/mineru (90667 stars: no_recognised_open_source_licence)",
           "github.com/nomic-ai/gpt4all (77333 stars: stale_no_meaningful_activity_12_months)",
-          "github.com/pi-hole/pi-hole (63187 stars: no_recognised_open_source_licence)",
-          "github.com/pocketbase/pocketbase (61666 stars: archived)"
+          "github.com/pi-hole/pi-hole (63206 stars: no_recognised_open_source_licence)",
+          "github.com/pocketbase/pocketbase (61682 stars: archived)"
         ],
-        "launch_projects_under_500_stars": 147,
+        "launch_projects_under_500_stars": 153,
         "rejected_with_10k_plus_stars": 39
       }
     },
@@ -521,12 +521,12 @@
       "id": "strategy.harvest_broad_reject_aggressive",
       "kind": "observation",
       "observed": {
-        "entries_read": 3716,
-        "oss_candidates": 1679,
-        "oss_recommendable": 1512,
+        "entries_read": 3734,
+        "oss_candidates": 1697,
+        "oss_recommendable": 1530,
         "rejections_recorded": 3303,
-        "relationship_claims_read": 6126,
-        "relationships_validated": 2205
+        "relationship_claims_read": 6150,
+        "relationships_validated": 2229
       }
     }
   ],

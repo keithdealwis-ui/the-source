@@ -3,18 +3,18 @@
   "catalogue": {
     "audience": "b2b",
     "rank": 119,
-    "reason": "6 recommendations passed the full evaluation",
+    "reason": "7 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "360080b9dc1a2c69",
+  "dataset_version": "42af8d6cc5e915ae",
   "last_checked": {
-    "newest": "2026-12-31T01:00:04Z",
-    "oldest": "2026-12-31T01:00:04Z"
+    "newest": "2027-01-01T03:43:19Z",
+    "oldest": "2027-01-01T03:43:19Z"
   },
-  "more_available": 1,
+  "more_available": 2,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
@@ -33,12 +33,108 @@
           "evidence_class": "self_described",
           "provenance": [
             {
-              "locator": "data/intake/admitted/wr-3a0fe24ac4f9f469.json",
-              "source_commit": "f0621c8d20cd35e6dcf87033dcd054b05d21209a",
+              "locator": "data/intake/admitted/wr-30cfb2936f7f3e43.json",
+              "source_commit": "e197f0d2d0d74729e63b9b15fc56f8e13bb2c8ec",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 100.0,
+            "ease_of_adoption": 80.0,
+            "economic_advantage": 80.0,
+            "feature_equivalence": 92.5,
+            "integrations_extensibility": 100.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 100.0
+          },
+          "evidence_families": [
+            "api",
+            "cloud_option",
+            "data_ownership",
+            "demo",
+            "import",
+            "multi_user",
+            "plugins",
+            "quickstart",
+            "self_host",
+            "sso",
+            "support",
+            "webhook"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/chattermate/chattermate.chat",
+      "last_meaningful_activity_at": "2026-12-31T07:23:28Z",
+      "latest_release": {
+        "published_at": "2026-12-28T12:58:36Z",
+        "tag": "v1.0.46"
+      },
+      "licence_spdx": "Apache-2.0",
+      "live_checked_at": "2027-01-01T03:43:19Z",
+      "maintenance_status": "active",
+      "name": "chattermate.chat",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "self-hosting and data ownership"
+        ],
+        "text": "Strongest on core use-case coverage and self-hosting and data ownership."
+      },
+      "oss_id": "github.com/chattermate/chattermate.chat",
+      "project_health": {
+        "band": "Healthy",
+        "confidence": 95.0,
+        "score": 81.4,
+        "trajectory": "Rising"
+      },
+      "rank": 1,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2027-01-01T03:43:19Z",
+        "score": 94.9,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/chattermate/chattermate.chat",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 214
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-3a0fe24ac4f9f469.json",
+              "source_commit": "e197f0d2d0d74729e63b9b15fc56f8e13bb2c8ec",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -85,7 +181,7 @@
         "tag": "v2.4.0"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "chatty",
       "note": {
@@ -104,7 +200,7 @@
         "score": 72.2,
         "trajectory": "Insufficient history"
       },
-      "rank": 1,
+      "rank": 2,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
@@ -144,7 +240,7 @@
               "source_id": "altstack"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -188,7 +284,7 @@
       },
       "licence_disclosure": "source-available: licensed under Commons Clause + AGPL-3.0, which is not an OSI-approved open-source licence",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "maintained",
       "name": "Chaskiq",
       "note": {
@@ -209,7 +305,7 @@
         "score": 65.8,
         "trajectory": "Insufficient history"
       },
-      "rank": 2,
+      "rank": 3,
       "replacement_fit": {
         "caps": [],
         "confidence": 95.0,
@@ -241,7 +337,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -278,13 +374,13 @@
         }
       },
       "github_url": "https://github.com/abhinavxd/libredesk",
-      "last_meaningful_activity_at": "2026-12-17T17:28:18Z",
+      "last_meaningful_activity_at": "2026-12-29T16:13:36Z",
       "latest_release": {
-        "published_at": "2026-12-02T18:11:08Z",
-        "tag": "v2.10.0"
+        "published_at": "2026-12-23T18:26:25Z",
+        "tag": "v2.11.0-rc.4"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "libredesk",
       "note": {
@@ -303,7 +399,7 @@
         "score": 82.1,
         "trajectory": "Rising"
       },
-      "rank": 3,
+      "rank": 4,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
@@ -319,7 +415,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 5905
+      "stars": 5923
     },
     {
       "evidence": {
@@ -333,7 +429,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [
@@ -378,7 +474,7 @@
         "tag": "7.3.1"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "Zammad",
       "note": {
@@ -397,7 +493,7 @@
         "score": 82.9,
         "trajectory": "Rising"
       },
-      "rank": 4,
+      "rank": 5,
       "replacement_fit": {
         "caps": [
           {
@@ -420,94 +516,6 @@
         "job_match"
       ],
       "stars": 6241
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": false,
-          "evidence_class": "job_matched",
-          "provenance": [
-            {
-              "locator": "data/job_match/ledger.json#github.com/bytedesk/bytedesk",
-              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
-              "source_id": "job_match"
-            }
-          ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
-        },
-        "replacement_fit": {
-          "caps": [],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [],
-            "corroborated": false,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 43.8,
-            "ease_of_adoption": 80.0,
-            "economic_advantage": 60.0,
-            "feature_equivalence": 100.0,
-            "integrations_extensibility": 50.0,
-            "migration_friction": 66.7,
-            "production_commercial_readiness": 80.0
-          },
-          "evidence_families": [
-            "api",
-            "demo",
-            "multi_user",
-            "plugins",
-            "quickstart",
-            "self_host",
-            "support"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/Bytedesk/bytedesk",
-      "last_meaningful_activity_at": "2026-12-15T23:36:40Z",
-      "latest_release": {
-        "published_at": "2026-12-05T05:35:09Z",
-        "tag": "v5.5.0"
-      },
-      "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-31T01:00:04Z",
-      "maintenance_status": "active",
-      "name": "bytedesk",
-      "note": {
-        "gaps": [],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "feature parity"
-        ],
-        "text": "Strongest on core use-case coverage and feature parity."
-      },
-      "oss_id": "github.com/bytedesk/bytedesk",
-      "project_health": {
-        "band": "Healthy",
-        "confidence": 96.6,
-        "score": 73.0,
-        "trajectory": "Declining"
-      },
-      "rank": 5,
-      "replacement_fit": {
-        "caps": [],
-        "confidence": 86.5,
-        "evaluated_at": "2026-12-27T23:41:27Z",
-        "score": 79.0,
-        "score_version": "1.4.0"
-      },
-      "repo_url": "https://github.com/Bytedesk/bytedesk",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "job_match"
-      ],
-      "stars": 558
     }
   ],
   "saas": {

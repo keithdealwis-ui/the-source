@@ -3,16 +3,16 @@
   "catalogue": {
     "audience": "b2b",
     "rank": 103,
-    "reason": "3 recommendations passed the full evaluation",
+    "reason": "4 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "360080b9dc1a2c69",
+  "dataset_version": "42af8d6cc5e915ae",
   "last_checked": {
-    "newest": "2026-12-31T01:00:04Z",
-    "oldest": "2026-12-31T01:00:04Z"
+    "newest": "2027-01-01T03:43:19Z",
+    "oldest": "2027-01-01T03:43:19Z"
   },
   "more_available": 0,
   "provenance": {
@@ -31,11 +31,11 @@
           "provenance": [
             {
               "locator": "data/intake/admitted/promotion-3a9a24db650a8d2b.json",
-              "source_commit": "f0621c8d20cd35e6dcf87033dcd054b05d21209a",
+              "source_commit": "e197f0d2d0d74729e63b9b15fc56f8e13bb2c8ec",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -71,13 +71,13 @@
         }
       },
       "github_url": "https://github.com/every-app/open-seo",
-      "last_meaningful_activity_at": "2026-12-15T17:57:08Z",
+      "last_meaningful_activity_at": "2026-12-31T03:17:13Z",
       "latest_release": {
-        "published_at": "2026-12-15T17:57:08Z",
-        "tag": "v0.1.36"
+        "published_at": "2026-12-24T21:58:57Z",
+        "tag": "v0.1.38"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "open-seo",
       "note": {
@@ -112,7 +112,7 @@
       "sources": [
         "intake"
       ],
-      "stars": 31804
+      "stars": 31870
     },
     {
       "evidence": {
@@ -122,11 +122,11 @@
           "provenance": [
             {
               "locator": "data/intake/admitted/wr-d961410e17be64b5.json",
-              "source_commit": "f0621c8d20cd35e6dcf87033dcd054b05d21209a",
+              "source_commit": "e197f0d2d0d74729e63b9b15fc56f8e13bb2c8ec",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -162,13 +162,13 @@
         }
       },
       "github_url": "https://github.com/every-app/every-app",
-      "last_meaningful_activity_at": "2026-12-16T02:47:15Z",
+      "last_meaningful_activity_at": "2026-12-22T04:14:47Z",
       "latest_release": {
-        "published_at": "2026-12-16T02:47:15Z",
-        "tag": "gateway-v0.5.0"
+        "published_at": "2026-12-22T04:14:47Z",
+        "tag": "gateway-v0.5.2"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "every-app",
       "note": {
@@ -203,7 +203,100 @@
       "sources": [
         "intake"
       ],
-      "stars": 1512
+      "stars": 1521
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-a8fa75eeca367925.json",
+              "source_commit": "e197f0d2d0d74729e63b9b15fc56f8e13bb2c8ec",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2027-01-01T03:43:19Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 68.8,
+            "ease_of_adoption": 100.0,
+            "economic_advantage": 60.0,
+            "feature_equivalence": 100.0,
+            "integrations_extensibility": 50.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 60.0
+          },
+          "evidence_families": [
+            "api",
+            "data_ownership",
+            "demo",
+            "import",
+            "multi_user",
+            "quickstart",
+            "self_host",
+            "support",
+            "webhook"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/kwebby/Ranknest-AI-Semrush-Alternative",
+      "last_meaningful_activity_at": "2026-12-29T10:55:29Z",
+      "latest_release": {
+        "published_at": "2026-12-29T10:55:29Z",
+        "tag": "v0.8.1"
+      },
+      "licence_spdx": "AGPL-3.0",
+      "live_checked_at": "2027-01-01T03:43:19Z",
+      "maintenance_status": "active",
+      "name": "Ranknest-AI-Semrush-Alternative",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "ease of adoption"
+        ],
+        "text": "Strongest on core use-case coverage and ease of adoption."
+      },
+      "oss_id": "github.com/kwebby/ranknest-ai-semrush-alternative",
+      "project_health": {
+        "band": "Developing",
+        "confidence": 87.6,
+        "score": 57.7,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 3,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2027-01-01T03:43:19Z",
+        "score": 85.9,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/kwebby/Ranknest-AI-Semrush-Alternative",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 0
     },
     {
       "evidence": {
@@ -217,7 +310,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -257,7 +350,7 @@
         "tag": "v0.58.1"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "bisibility",
       "note": {
@@ -278,7 +371,7 @@
         "score": 73.8,
         "trajectory": "Insufficient history"
       },
-      "rank": 3,
+      "rank": 4,
       "replacement_fit": {
         "caps": [],
         "confidence": 84.5,

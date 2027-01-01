@@ -3,18 +3,18 @@
   "catalogue": {
     "audience": "b2b",
     "rank": 28,
-    "reason": "7 recommendations passed the full evaluation",
+    "reason": "8 recommendations passed the full evaluation",
     "reasons": [
       "full_evaluation"
     ],
     "status": "ok"
   },
-  "dataset_version": "360080b9dc1a2c69",
+  "dataset_version": "42af8d6cc5e915ae",
   "last_checked": {
-    "newest": "2026-12-31T01:00:04Z",
-    "oldest": "2026-12-31T01:00:04Z"
+    "newest": "2027-01-01T03:43:19Z",
+    "oldest": "2027-01-01T03:43:19Z"
   },
-  "more_available": 2,
+  "more_available": 3,
   "provenance": {
     "notice": "data/canonical/NOTICE.md",
     "sources": [
@@ -33,12 +33,102 @@
           "evidence_class": "self_described",
           "provenance": [
             {
-              "locator": "data/intake/admitted/wr-34d400c6235fd0db.json",
-              "source_commit": "f0621c8d20cd35e6dcf87033dcd054b05d21209a",
+              "locator": "data/intake/admitted/wr-30612d3feb151f8f.json",
+              "source_commit": "e197f0d2d0d74729e63b9b15fc56f8e13bb2c8ec",
               "source_id": "intake"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "self_described",
+              "readme_names_product"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 75.0,
+            "ease_of_adoption": 60.0,
+            "economic_advantage": 80.0,
+            "feature_equivalence": 100.0,
+            "integrations_extensibility": 50.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 25.0
+          },
+          "evidence_families": [
+            "api",
+            "data_ownership",
+            "import",
+            "multi_user",
+            "plugins",
+            "quickstart",
+            "self_host"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/clawnify/OpenCRM",
+      "last_meaningful_activity_at": "2026-12-30T12:29:00Z",
+      "latest_release": null,
+      "licence_spdx": "MIT",
+      "live_checked_at": "2027-01-01T03:43:19Z",
+      "maintenance_status": "active",
+      "name": "OpenCRM",
+      "note": {
+        "gaps": [
+          "production readiness"
+        ],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "feature parity"
+        ],
+        "text": "Strongest on core use-case coverage and feature parity; weakest on production readiness."
+      },
+      "oss_id": "github.com/clawnify/opencrm",
+      "project_health": {
+        "band": "Developing",
+        "confidence": 88.4,
+        "score": 64.5,
+        "trajectory": "Insufficient history"
+      },
+      "rank": 1,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 86.5,
+        "evaluated_at": "2027-01-01T03:43:19Z",
+        "score": 78.0,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/clawnify/OpenCRM",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "intake"
+      ],
+      "stars": 52
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": false,
+          "evidence_class": "self_described",
+          "provenance": [
+            {
+              "locator": "data/intake/admitted/wr-34d400c6235fd0db.json",
+              "source_commit": "e197f0d2d0d74729e63b9b15fc56f8e13bb2c8ec",
+              "source_id": "intake"
+            }
+          ],
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -80,7 +170,7 @@
         "tag": "v0.30.0"
       },
       "licence_spdx": "Apache-2.0",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "agentic-crm",
       "note": {
@@ -101,7 +191,7 @@
         "score": 77.9,
         "trajectory": "Insufficient history"
       },
-      "rank": 1,
+      "rank": 2,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
@@ -136,7 +226,7 @@
               "source_id": "diegoleme"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -182,7 +272,7 @@
       },
       "licence_disclosure": "open core: recommendation covers the AGPL-3.0-only core; parts under Customermates Commercial License are excluded",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "Customermates",
       "note": {
@@ -201,7 +291,7 @@
         "score": 81.0,
         "trajectory": "Insufficient history"
       },
-      "rank": 2,
+      "rank": 3,
       "replacement_fit": {
         "caps": [],
         "confidence": 90.5,
@@ -242,7 +332,7 @@
               "source_id": "diegoleme"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -284,7 +374,7 @@
       },
       "licence_disclosure": "open core: recommendation covers the AGPL-3.0 core; parts under Twenty commercial licence are excluded",
       "licence_spdx": "NOASSERTION",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "Twenty",
       "note": {
@@ -306,7 +396,7 @@
         "score": 92.7,
         "trajectory": "Rising"
       },
-      "rank": 3,
+      "rank": 4,
       "replacement_fit": {
         "caps": [],
         "confidence": 95.0,
@@ -324,7 +414,7 @@
         "btwso",
         "diegoleme"
       ],
-      "stars": 62975
+      "stars": 63009
     },
     {
       "evidence": {
@@ -338,7 +428,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
+          "validated_as_of": "2027-01-01T03:43:19Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -381,7 +471,7 @@
         "tag": "v1.69.0"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2026-12-31T01:00:04Z",
+      "live_checked_at": "2027-01-01T03:43:19Z",
       "maintenance_status": "active",
       "name": "Django-CRM",
       "note": {
@@ -400,7 +490,7 @@
         "score": 88.4,
         "trajectory": "Rising"
       },
-      "rank": 4,
+      "rank": 5,
       "replacement_fit": {
         "caps": [],
         "confidence": 86.5,
@@ -416,111 +506,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 2493
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": false,
-          "evidence_class": "job_matched",
-          "provenance": [
-            {
-              "locator": "data/job_match/ledger.json#github.com/dolibarr/dolibarr",
-              "source_commit": "b9be7c612e7324680852cf3ca79d0efe635c7abd",
-              "source_id": "job_match"
-            }
-          ],
-          "validated_as_of": "2026-12-31T01:00:04Z"
-        },
-        "replacement_fit": {
-          "caps": [
-            {
-              "cap": 80.0,
-              "id": "uncorroborated_pairing",
-              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name HubSpot as what it replaces"
-            }
-          ],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [],
-            "corroborated": false,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 96.2,
-            "ease_of_adoption": 80.0,
-            "economic_advantage": 51.0,
-            "feature_equivalence": 92.5,
-            "integrations_extensibility": 75.0,
-            "migration_friction": 66.7,
-            "production_commercial_readiness": 100.0
-          },
-          "evidence_families": [
-            "api",
-            "cloud_option",
-            "data_ownership",
-            "demo",
-            "import",
-            "multi_user",
-            "plugins",
-            "quickstart",
-            "self_host",
-            "sso",
-            "support"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/Dolibarr/dolibarr",
-      "last_meaningful_activity_at": "2026-12-20T22:58:24Z",
-      "latest_release": {
-        "published_at": "2026-11-25T18:37:46Z",
-        "tag": "24.0.4"
-      },
-      "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2026-12-31T01:00:04Z",
-      "maintenance_status": "active",
-      "name": "Dolibarr",
-      "note": {
-        "gaps": [],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "production readiness"
-        ],
-        "text": "Strongest on core use-case coverage and production readiness."
-      },
-      "oss_id": "github.com/dolibarr/dolibarr",
-      "project_health": {
-        "band": "Exceptional",
-        "confidence": 92.1,
-        "score": 91.9,
-        "trajectory": "Rising"
-      },
-      "rank": 5,
-      "replacement_fit": {
-        "caps": [
-          {
-            "cap": 80.0,
-            "id": "uncorroborated_pairing",
-            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name HubSpot as what it replaces"
-          }
-        ],
-        "confidence": 84.5,
-        "evaluated_at": "2026-12-04T23:47:38Z",
-        "score": 80.0,
-        "score_version": "1.4.0"
-      },
-      "repo_url": "https://github.com/Dolibarr/dolibarr",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "job_match"
-      ],
-      "stars": 8025
+      "stars": 2492
     }
   ],
   "saas": {

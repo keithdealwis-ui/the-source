@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T01:00:04Z",
+  "as_of": "2027-01-01T03:43:19Z",
   "field_origin": {
     "derived": "computed by The Source from live fields and config/policy.yaml",
     "imported": "copied from an upstream list at harvest; never refreshed; each value names its source",
@@ -69,12 +69,12 @@
       },
       "intake": {
         "decision": "allow",
-        "entries": 98,
-        "entries_with_saas_claim": 98,
+        "entries": 116,
+        "entries_with_saas_claim": 116,
         "harvested": true,
         "licence_file_sha256": "ccc2475e96c83d6774422c036d4e7b7f495de3522c25bd03f852d78edff5a022",
-        "pinned_commit": "f0621c8d20cd35e6dcf87033dcd054b05d21209a",
-        "relationship_claims": 144,
+        "pinned_commit": "e197f0d2d0d74729e63b9b15fc56f8e13bb2c8ec",
+        "relationship_claims": 168,
         "unparseable_files": 0
       },
       "job_match": {
@@ -118,18 +118,18 @@
         "unparseable_files": 0
       }
     },
-    "entries_read": 3716,
-    "relationship_claims_read": 6126
+    "entries_read": 3734,
+    "relationship_claims_read": 6150
   },
   "lanes": {
     "oss_projects": {
       "licence_exception": 33,
-      "recommendable": 1512,
+      "recommendable": 1530,
       "rejected": 134
     },
     "relationships": {
       "licence_exception": 30,
-      "recommendable": 2205,
+      "recommendable": 2229,
       "rejected": 3063
     }
   },
@@ -255,7 +255,6 @@
       "imgur",
       "inoreader",
       "instagram",
-      "instatus",
       "iterable",
       "jamf",
       "jumpcloud",
@@ -393,14 +392,14 @@
       "zuora"
     ],
     "catalogue_served_relationships": 1250,
-    "oss_distinct_products": 707,
-    "oss_projects": 708,
+    "oss_distinct_products": 714,
+    "oss_projects": 715,
     "relationships": 1632,
     "relationships_corroborated_by_2plus_sources": 215,
     "relationships_share_alike_only": 1,
     "saas_added_beyond_floor": 31,
-    "saas_named_by_a_single_source": 102,
-    "saas_products": 386,
+    "saas_named_by_a_single_source": 103,
+    "saas_products": 385,
     "saas_target_decision_ref": "dr-KEI-805-507e4f70",
     "saas_target_is": "floor",
     "targets": {
@@ -440,9 +439,9 @@
   },
   "publication_status": "public",
   "reconciled": {
-    "oss_candidates": 1679,
-    "oss_candidates_before_identity_merge": 1704,
-    "relationship_candidates": 5298,
+    "oss_candidates": 1697,
+    "oss_candidates_before_identity_merge": 1722,
+    "relationship_candidates": 5322,
     "renamed_or_duplicate_repositories_merged": 25,
     "saas_products_named": 571
   },
@@ -2350,16 +2349,16 @@
   "schema_version": "1.0.0",
   "verified": {
     "maintenance_status": {
-      "active": 1424,
-      "maintained": 138,
+      "active": 1443,
+      "maintained": 137,
       "stale": 92,
       "unverified": 25
     },
-    "oss_recommendable": 1512,
+    "oss_recommendable": 1530,
     "oss_rejected": 167,
     "relationships_flagged_licence_exception": 30,
     "relationships_rejected": 3063,
-    "relationships_validated": 2205,
+    "relationships_validated": 2229,
     "saas_with_validated_alternatives": 504
   }
 }
