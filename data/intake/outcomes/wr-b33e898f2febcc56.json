@@ -1,0 +1,85 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2027-01-02T02:41:53Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "Apache-2.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "icodehq/icode-dive",
+      "created_at": "2026-12-15T07:17:07Z",
+      "default_branch": "master",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2027-01-02T02:41:54Z",
+      "forks": 29,
+      "found": true,
+      "host_repo_id": 1497409915,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "Apache License 2.0",
+      "licence_spdx": "Apache-2.0",
+      "observed": {
+        "commits_in_12m_window": 333,
+        "commits_inspected": 3,
+        "issues_closed_12m": 3,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2027-01-01T04:04:26Z",
+      "stars": 626
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-31T17:48:50Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20270101; 1 observation(s)",
+  "oss_id": "github.com/icodehq/icode-dive",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'skydive' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/icodehq/icode-dive",
+  "request_id": "wr-b33e898f2febcc56",
+  "saas_hint": "skydive",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 90.8,
+      "disqualifiers": [],
+      "evaluated_at": "2027-01-02T02:41:54Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/icodehq/icode-dive",
+      "score": 77.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2027-01-01T05:48:44Z",
+  "submitted_by": "waiting-room:grokbot"
+}

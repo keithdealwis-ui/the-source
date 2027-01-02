@@ -1,0 +1,86 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2027-01-02T02:43:16Z",
+  "canonical": {
+    "status": "not_admitted"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "GPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "awake-client/awake",
+      "created_at": "2026-11-04T20:36:07Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2027-01-02T02:43:16Z",
+      "forks": 1,
+      "found": true,
+      "host_repo_id": 1446171887,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU General Public License v3.0",
+      "licence_spdx": "GPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 413,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 3,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2027-01-01T16:13:02Z",
+      "stars": 11
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2027-01-01T16:28:15Z",
+      "status": "active"
+    },
+    "saas_relationships": [],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 10
+    }
+  },
+  "note": "waiting-room batch wr-20270101; 1 observation(s)",
+  "oss_id": "github.com/awake-client/awake",
+  "outcome": "needs_more_evidence",
+  "reasons": [
+    "no_evidenced_saas_relationship",
+    "hinted SaaS 'postman' is not evidenced by the repository itself"
+  ],
+  "repo_url": "https://github.com/awake-client/awake",
+  "request_id": "wr-161a403bc59d6822",
+  "saas_hint": "postman",
+  "scores": {
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 90.0,
+      "disqualifiers": [],
+      "evaluated_at": "2027-01-02T02:43:16Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/awake-client/awake",
+      "score": 76.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": []
+  },
+  "submitted_at": "2027-01-01T17:42:09Z",
+  "submitted_by": "waiting-room:grokbot"
+}

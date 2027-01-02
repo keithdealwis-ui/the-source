@@ -1,0 +1,259 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2027-01-02T02:43:22Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "AGPL-3.0",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "leafen-org/leafen",
+      "created_at": "2026-11-04T05:10:31Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2027-01-02T02:43:22Z",
+      "forks": 9,
+      "found": true,
+      "host_repo_id": 1445188591,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "GNU Affero General Public License v3.0",
+      "licence_spdx": "AGPL-3.0",
+      "observed": {
+        "commits_in_12m_window": 74,
+        "commits_inspected": 1,
+        "issues_closed_12m": 32,
+        "merged_prs_inspected": 5,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2027-01-01T21:06:24Z",
+      "stars": 222
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 1,
+      "last_meaningful_activity_at": "2026-12-31T13:12:00Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Documents",
+        "excerpt": "topic google-docs-alternative",
+        "field": "topics",
+        "matched": "google-docs-alternative",
+        "saas_id": "google-docs",
+        "saas_name": "Google Docs"
+      },
+      {
+        "category": "Knowledge management",
+        "excerpt": "leafen pages: the open-source notion alternative. made to let you bring what you have in",
+        "field": "description",
+        "matched": "notion alternative",
+        "saas_id": "notion",
+        "saas_name": "Notion"
+      },
+      {
+        "category": "Team chat",
+        "excerpt": "topic slack-alternative",
+        "field": "topics",
+        "matched": "slack-alternative",
+        "saas_id": "slack",
+        "saas_name": "Slack"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 17
+    }
+  },
+  "note": "waiting-room batch wr-20270101; 1 observation(s)",
+  "oss_id": "github.com/leafen-org/leafen",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/leafen-org/leafen",
+  "request_id": "wr-8a4d617013b307fe",
+  "saas_hint": "notion",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 93.7,
+      "disqualifiers": [],
+      "evaluated_at": "2027-01-02T02:43:22Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/leafen-org/leafen",
+      "score": 84.9,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "open_core_markers"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 93.8,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 45.0,
+          "feature_equivalence": 61.7,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 66.7,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2027-01-02T02:43:22Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/leafen-org/leafen",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "google-docs",
+        "score": 84.5,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.5
+      },
+      {
+        "caps": [
+          {
+            "cap": 75.0,
+            "dimension": "feature_equivalence",
+            "excluded_features": [
+              "version"
+            ],
+            "id": "feature_out_of_scope",
+            "reason": "Feature equivalence capped at 75: the project's README lists 1 of Notion's features as out of scope or not supported (version)",
+            "score_before": 92.5
+          }
+        ],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 93.8,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 45.0,
+          "feature_equivalence": 75.0,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2027-01-02T02:43:22Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/leafen-org/leafen",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "notion",
+        "score": 89.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 89.9
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 93.8,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 45.0,
+          "feature_equivalence": 61.7,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 100.0
+        },
+        "evaluated_at": "2027-01-02T02:43:22Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/leafen-org/leafen",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "slack",
+        "score": 87.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 87.9
+      }
+    ]
+  },
+  "submitted_at": "2027-01-01T21:41:11Z",
+  "submitted_by": "waiting-room:grokbot"
+}

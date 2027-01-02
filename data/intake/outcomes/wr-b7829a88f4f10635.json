@@ -1,0 +1,196 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2027-01-02T02:41:38Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "duckduckdeploy/openseo",
+      "created_at": "2026-10-15T19:06:01Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2027-01-02T02:41:38Z",
+      "forks": 30,
+      "found": true,
+      "host_repo_id": 1421211019,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 89,
+        "commits_inspected": 2,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 10,
+        "releases_seen": 1,
+        "tags_seen": 1
+      },
+      "provider": "github",
+      "pushed_at": "2027-01-01T04:45:23Z",
+      "stars": 90
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2027-01-01T04:45:24Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "SEO",
+        "excerpt": "an open-source seo tool and self-hosted alternative to ahrefs and semrush: keyword research, rank tracking, backl",
+        "field": "description",
+        "matched": "ahrefs",
+        "saas_id": "ahrefs",
+        "saas_name": "Ahrefs"
+      },
+      {
+        "category": "SEO",
+        "excerpt": "an open-source seo tool and self-hosted alternative to ahrefs and semrush: keyword research, rank tracking, backl",
+        "field": "description",
+        "matched": "semrush",
+        "saas_id": "semrush",
+        "saas_name": "Semrush"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 20
+    }
+  },
+  "note": "waiting-room batch wr-20270101; 1 observation(s)",
+  "oss_id": "github.com/duckduckdeploy/openseo",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/duckduckdeploy/openseo",
+  "request_id": "wr-b7829a88f4f10635",
+  "saas_hint": "ahrefs",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 88.4,
+      "disqualifiers": [],
+      "evaluated_at": "2027-01-02T02:41:38Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/duckduckdeploy/openseo",
+      "score": 71.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 100.0,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 80.0
+        },
+        "evaluated_at": "2027-01-02T02:41:38Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support"
+        ],
+        "oss_id": "github.com/duckduckdeploy/openseo",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "ahrefs",
+        "score": 91.5,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 91.5
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 100.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 80.0,
+          "feature_equivalence": 100.0,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 80.0
+        },
+        "evaluated_at": "2027-01-02T02:41:38Z",
+        "evidence_families": [
+          "api",
+          "cloud_option",
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support"
+        ],
+        "oss_id": "github.com/duckduckdeploy/openseo",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "semrush",
+        "score": 91.5,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 91.5
+      }
+    ]
+  },
+  "submitted_at": "2027-01-01T05:48:21Z",
+  "submitted_by": "waiting-room:grokbot"
+}

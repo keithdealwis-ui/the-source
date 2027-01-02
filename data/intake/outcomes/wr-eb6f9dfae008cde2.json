@@ -1,0 +1,195 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2027-01-02T02:42:53Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "Vytral/harly",
+      "created_at": "2026-05-22T20:32:29Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2027-01-02T02:42:54Z",
+      "forks": 25,
+      "found": true,
+      "host_repo_id": 1247030826,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 2759,
+        "commits_inspected": 6,
+        "issues_closed_12m": 14,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2027-01-01T07:26:12Z",
+      "stars": 32
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2027-01-01T07:25:29Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Applicant tracking",
+        "excerpt": "ed applicant tracking system (ats) — an alternative to ashby, greenhouse, and workable.",
+        "field": "description",
+        "matched": "greenhouse",
+        "saas_id": "greenhouse",
+        "saas_name": "Greenhouse"
+      },
+      {
+        "category": "Applicant tracking",
+        "excerpt": "ed applicant tracking system (ats) — an alternative to ashby, greenhouse, and workable.",
+        "field": "description",
+        "matched": "workable",
+        "saas_id": "workable",
+        "saas_name": "Workable"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 10
+    }
+  },
+  "note": "waiting-room batch wr-20270101; 1 observation(s)",
+  "oss_id": "github.com/vytral/harly",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/vytral/harly",
+  "request_id": "wr-eb6f9dfae008cde2",
+  "saas_hint": "greenhouse",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 92.1,
+      "disqualifiers": [],
+      "evaluated_at": "2027-01-02T02:42:54Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/vytral/harly",
+      "score": 81.6,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "open_core_markers",
+        "pre_1_0"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 80.0
+        },
+        "evaluated_at": "2027-01-02T02:42:54Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/vytral/harly",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "greenhouse",
+        "score": 89.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 89.4
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 100.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 80.0
+        },
+        "evaluated_at": "2027-01-02T02:42:54Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "sso",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/vytral/harly",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "workable",
+        "score": 89.4,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 89.4
+      }
+    ]
+  },
+  "submitted_at": "2027-01-01T13:48:40Z",
+  "submitted_by": "waiting-room:grokbot"
+}

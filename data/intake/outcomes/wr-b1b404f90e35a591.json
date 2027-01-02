@@ -1,0 +1,249 @@
+{
+  "advisory_notice": "A preliminary human or conversational assessment is advisory only and was not used.",
+  "assessed_at": "2027-01-02T02:42:27Z",
+  "canonical": {
+    "promoted_in_run": null,
+    "status": "pending_promotion"
+  },
+  "evidence": {
+    "licence": {
+      "recognised": true,
+      "spdx": "MIT",
+      "status": "recognised"
+    },
+    "live": {
+      "archived": false,
+      "canonical_name": "just-every/run-uptime",
+      "created_at": "2026-10-11T01:18:43Z",
+      "default_branch": "main",
+      "disabled": false,
+      "empty": false,
+      "fetched_at": "2027-01-02T02:42:27Z",
+      "forks": 1,
+      "found": true,
+      "host_repo_id": 1413816690,
+      "is_fork": false,
+      "is_mirror": false,
+      "licence_name": "MIT License",
+      "licence_spdx": "MIT",
+      "observed": {
+        "commits_in_12m_window": 1643,
+        "commits_inspected": 1,
+        "issues_closed_12m": 0,
+        "merged_prs_inspected": 10,
+        "releases_seen": 3,
+        "tags_seen": 3
+      },
+      "provider": "github",
+      "pushed_at": "2027-01-01T08:05:12Z",
+      "stars": 2
+    },
+    "maintenance": {
+      "basis": "newest qualifying evidence is a release",
+      "days_since_meaningful_activity": 0,
+      "last_meaningful_activity_at": "2027-01-01T08:05:17Z",
+      "status": "active"
+    },
+    "saas_relationships": [
+      {
+        "category": "Uptime monitoring",
+        "excerpt": "only when a failure is confirmed. mit. alternative to pingdom, uptimerobot and better stack.",
+        "field": "description",
+        "matched": "better stack",
+        "saas_id": "better-stack",
+        "saas_name": "Better Stack"
+      },
+      {
+        "category": "Uptime monitoring",
+        "excerpt": "only when a failure is confirmed. mit. alternative to pingdom, uptimerobot and better stack.",
+        "field": "description",
+        "matched": "pingdom",
+        "saas_id": "pingdom",
+        "saas_name": "Pingdom"
+      },
+      {
+        "category": "Uptime monitoring",
+        "excerpt": "only when a failure is confirmed. mit. alternative to pingdom, uptimerobot and better stack.",
+        "field": "description",
+        "matched": "uptimerobot",
+        "saas_id": "uptimerobot",
+        "saas_name": "UptimeRobot"
+      }
+    ],
+    "searched": {
+      "catalogue_products": 571,
+      "description": true,
+      "readme": true,
+      "topics": 5
+    }
+  },
+  "note": "waiting-room batch wr-20270101; 1 observation(s)",
+  "oss_id": "github.com/just-every/run-uptime",
+  "outcome": "accepted",
+  "reasons": [
+    "passes every rule; relationship evidenced"
+  ],
+  "repo_url": "https://github.com/just-every/run-uptime",
+  "request_id": "wr-b1b404f90e35a591",
+  "saas_hint": "uptimerobot",
+  "scores": {
+    "errors": [],
+    "preliminary": true,
+    "project_health": {
+      "band": "Healthy",
+      "confidence": 90.0,
+      "disqualifiers": [],
+      "evaluated_at": "2027-01-02T02:42:27Z",
+      "evidence_insufficient": false,
+      "oss_id": "github.com/just-every/run-uptime",
+      "score": 77.5,
+      "score_version": "1.4.0",
+      "scoring_path": "single_project",
+      "trajectory": "Insufficient history",
+      "watch_outs": [
+        "open_core_markers",
+        "pre_1_0",
+        "single_maintainer_risk"
+      ]
+    },
+    "replacement_fit": [
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 60.0
+        },
+        "evaluated_at": "2027-01-02T02:42:27Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/just-every/run-uptime",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "better-stack",
+        "score": 84.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.9
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 60.0
+        },
+        "evaluated_at": "2027-01-02T02:42:27Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/just-every/run-uptime",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "pingdom",
+        "score": 84.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.9
+      },
+      {
+        "caps": [],
+        "confidence": 85.0,
+        "core_gate": "passed",
+        "corroboration": {
+          "basis": [
+            "self_described",
+            "readme_names_product"
+          ],
+          "corroborated": true,
+          "readme_checked": true
+        },
+        "credible_alternative": true,
+        "dimensions": {
+          "core_use_case_coverage": 100.0,
+          "deployment_ownership": 75.0,
+          "ease_of_adoption": 80.0,
+          "economic_advantage": 60.0,
+          "feature_equivalence": 92.5,
+          "integrations_extensibility": 75.0,
+          "migration_friction": 100.0,
+          "production_commercial_readiness": 60.0
+        },
+        "evaluated_at": "2027-01-02T02:42:27Z",
+        "evidence_families": [
+          "api",
+          "data_ownership",
+          "demo",
+          "import",
+          "multi_user",
+          "plugins",
+          "quickstart",
+          "self_host",
+          "support",
+          "webhook"
+        ],
+        "oss_id": "github.com/just-every/run-uptime",
+        "publish": true,
+        "refusal_reasons": [],
+        "saas_id": "uptimerobot",
+        "score": 84.9,
+        "score_version": "1.4.0",
+        "scoring_path": "single_project",
+        "uncapped_score": 84.9
+      }
+    ]
+  },
+  "submitted_at": "2027-01-01T09:47:16Z",
+  "submitted_by": "waiting-room:grokbot"
+}
