@@ -10,10 +10,10 @@
     ],
     "status": "partial"
   },
-  "dataset_version": "42af8d6cc5e915ae",
+  "dataset_version": "19b0ef54e4e0d1ff",
   "last_checked": {
-    "newest": "2027-01-01T03:43:19Z",
-    "oldest": "2027-01-01T03:43:19Z"
+    "newest": "2027-01-02T01:56:04Z",
+    "oldest": "2027-01-02T01:56:04Z"
   },
   "more_available": 0,
   "provenance": {
@@ -35,10 +35,16 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2027-01-01T03:43:19Z"
+          "validated_as_of": "2027-01-02T01:56:04Z"
         },
         "replacement_fit": {
-          "caps": [],
+          "caps": [
+            {
+              "cap": 80.0,
+              "id": "uncorroborated_pairing",
+              "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name RingCentral as what it replaces"
+            }
+          ],
           "core_gate": "passed",
           "corroboration": {
             "basis": [],
@@ -48,16 +54,17 @@
           "dimensions": {
             "core_use_case_coverage": 100.0,
             "deployment_ownership": 75.0,
-            "ease_of_adoption": 77.8,
+            "ease_of_adoption": 79.8,
             "economic_advantage": 80.0,
             "feature_equivalence": 92.5,
             "integrations_extensibility": 75.0,
-            "migration_friction": 33.3,
+            "migration_friction": 66.7,
             "production_commercial_readiness": 60.0
           },
           "evidence_families": [
             "api",
             "cloud_option",
+            "import",
             "multi_user",
             "plugins",
             "quickstart",
@@ -75,34 +82,38 @@
         "tag": "0.5.2"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2027-01-01T03:43:19Z",
+      "live_checked_at": "2027-01-02T01:56:04Z",
       "maintenance_status": "active",
       "name": "rustpbx",
       "note": {
-        "gaps": [
-          "migration path"
-        ],
+        "gaps": [],
         "origin": "derived",
         "strengths": [
           "core use-case coverage",
           "feature parity"
         ],
-        "text": "Strongest on core use-case coverage and feature parity; weakest on migration path."
+        "text": "Strongest on core use-case coverage and feature parity."
       },
       "oss_id": "github.com/restsend/rustpbx",
       "project_health": {
         "band": "Healthy",
         "confidence": 96.6,
-        "score": 80.9,
+        "score": 81.9,
         "trajectory": "Rising"
       },
       "rank": 1,
       "replacement_fit": {
-        "caps": [],
+        "caps": [
+          {
+            "cap": 80.0,
+            "id": "uncorroborated_pairing",
+            "reason": "Replacement Fit capped at 80: pairing rests on a single upstream source and the project's own README does not name RingCentral as what it replaces"
+          }
+        ],
         "confidence": 84.5,
-        "evaluated_at": "2026-10-18T02:47:20Z",
-        "score": 78.9,
-        "score_version": "1.3.0"
+        "evaluated_at": "2027-01-02T01:56:04Z",
+        "score": 80.0,
+        "score_version": "1.4.0"
       },
       "repo_url": "https://github.com/restsend/rustpbx",
       "self_hosting": {
@@ -112,7 +123,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 882
+      "stars": 884
     }
   ],
   "saas": {
@@ -126,7 +137,7 @@
   "scoring": {
     "methodology": "docs/METHODOLOGY.md",
     "score_version": [
-      "1.3.0"
+      "1.4.0"
     ]
   },
   "status": "insufficient_recommendations"

@@ -40,7 +40,7 @@ SOFTWARE.
 
 ## open-saas-directory/awesome-saas-directory
 
-- Source: https://github.com/open-saas-directory/awesome-saas-directory at commit bce3d3144b245b2146e6e3032d716f27b70a7ef9
+- Source: https://github.com/open-saas-directory/awesome-saas-directory at commit 8baee8f5fb4ba9fc08b58e82ee552eb05461e5b3
 - Licence: MIT
 - Attribution: open-saas-directory/awesome-saas-directory, Copyright (c) 2026 Open SaaS Directory, MIT License
 

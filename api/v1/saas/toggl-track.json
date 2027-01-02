@@ -9,10 +9,10 @@
     ],
     "status": "ok"
   },
-  "dataset_version": "42af8d6cc5e915ae",
+  "dataset_version": "19b0ef54e4e0d1ff",
   "last_checked": {
-    "newest": "2027-01-01T03:43:19Z",
-    "oldest": "2027-01-01T03:43:19Z"
+    "newest": "2027-01-02T01:56:04Z",
+    "oldest": "2027-01-02T01:56:04Z"
   },
   "more_available": 0,
   "provenance": {
@@ -32,13 +32,115 @@
           "evidence_class": "listed",
           "provenance": [
             {
-              "locator": "README.md#L986",
+              "locator": "README.md#L987",
               "source_commit": "5008048500e9a7856862ea87e2be30ac0048e1c8",
               "source_id": "solvohq"
             },
             {
               "locator": "README.md#L1109",
-              "source_commit": "bce3d3144b245b2146e6e3032d716f27b70a7ef9",
+              "source_commit": "8baee8f5fb4ba9fc08b58e82ee552eb05461e5b3",
+              "source_id": "opensaasdirectory"
+            },
+            {
+              "locator": "README.md#L372",
+              "source_commit": "5e019c471bcb398dde3e3dff38fbedc2da2ee2f6",
+              "source_id": "btwso"
+            }
+          ],
+          "validated_as_of": "2027-01-02T01:56:04Z"
+        },
+        "replacement_fit": {
+          "caps": [],
+          "core_gate": "passed",
+          "corroboration": {
+            "basis": [
+              "second_upstream_source"
+            ],
+            "corroborated": true,
+            "readme_checked": true
+          },
+          "dimensions": {
+            "core_use_case_coverage": 100.0,
+            "deployment_ownership": 91.7,
+            "ease_of_adoption": 93.1,
+            "economic_advantage": 60.0,
+            "feature_equivalence": 61.7,
+            "integrations_extensibility": 100.0,
+            "migration_friction": 100.0,
+            "production_commercial_readiness": 75.0
+          },
+          "evidence_families": [
+            "api",
+            "cloud_option",
+            "demo",
+            "import",
+            "multi_user",
+            "self_host",
+            "support"
+          ],
+          "scoring_path": "single_project"
+        }
+      },
+      "github_url": "https://github.com/solidtime-io/solidtime",
+      "last_meaningful_activity_at": "2026-12-17T22:37:52Z",
+      "latest_release": {
+        "published_at": "2026-12-17T22:37:52Z",
+        "tag": "v0.25.0"
+      },
+      "licence_spdx": "AGPL-3.0",
+      "live_checked_at": "2027-01-02T01:56:04Z",
+      "maintenance_status": "active",
+      "name": "Solidtime",
+      "note": {
+        "gaps": [],
+        "origin": "derived",
+        "strengths": [
+          "core use-case coverage",
+          "integrations and extensibility"
+        ],
+        "text": "Strongest on core use-case coverage and integrations and extensibility."
+      },
+      "oss_id": "github.com/solidtime-io/solidtime",
+      "project_health": {
+        "band": "Exceptional",
+        "confidence": 96.6,
+        "score": 88.3,
+        "trajectory": "Rising"
+      },
+      "rank": 1,
+      "replacement_fit": {
+        "caps": [],
+        "confidence": 95.0,
+        "evaluated_at": "2027-01-02T01:56:04Z",
+        "score": 87.9,
+        "score_version": "1.4.0"
+      },
+      "repo_url": "https://github.com/solidtime-io/solidtime",
+      "self_hosting": {
+        "basis": "self-hosting documented in the project's README",
+        "self_hostable": true
+      },
+      "sources": [
+        "solvohq",
+        "opensaasdirectory",
+        "btwso"
+      ],
+      "stars": 9214
+    },
+    {
+      "evidence": {
+        "relationship": {
+          "corroborated": true,
+          "evidence_class": "listed",
+          "provenance": [
+            {
+              "locator": "README.md#L986",
+              "source_commit": "5008048500e9a7856862ea87e2be30ac0048e1c8",
+              "source_id": "solvohq"
+            },
+            {
+              "locator": "README.md#L1118",
+              "source_commit": "8baee8f5fb4ba9fc08b58e82ee552eb05461e5b3",
               "source_id": "opensaasdirectory"
             },
             {
@@ -47,7 +149,7 @@
               "source_id": "btwso"
             }
           ],
-          "validated_as_of": "2027-01-01T03:43:19Z"
+          "validated_as_of": "2027-01-02T01:56:04Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -90,7 +192,7 @@
         "tag": "2.78.0"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2027-01-01T03:43:19Z",
+      "live_checked_at": "2027-01-02T01:56:04Z",
       "maintenance_status": "active",
       "name": "Kimai",
       "note": {
@@ -109,7 +211,7 @@
         "score": 87.6,
         "trajectory": "Rising"
       },
-      "rank": 1,
+      "rank": 2,
       "replacement_fit": {
         "caps": [],
         "confidence": 95.0,
@@ -127,108 +229,7 @@
         "opensaasdirectory",
         "btwso"
       ],
-      "stars": 5244
-    },
-    {
-      "evidence": {
-        "relationship": {
-          "corroborated": true,
-          "evidence_class": "listed",
-          "provenance": [
-            {
-              "locator": "README.md#L987",
-              "source_commit": "5008048500e9a7856862ea87e2be30ac0048e1c8",
-              "source_id": "solvohq"
-            },
-            {
-              "locator": "README.md#L1100",
-              "source_commit": "bce3d3144b245b2146e6e3032d716f27b70a7ef9",
-              "source_id": "opensaasdirectory"
-            },
-            {
-              "locator": "README.md#L372",
-              "source_commit": "5e019c471bcb398dde3e3dff38fbedc2da2ee2f6",
-              "source_id": "btwso"
-            }
-          ],
-          "validated_as_of": "2027-01-01T03:43:19Z"
-        },
-        "replacement_fit": {
-          "caps": [],
-          "core_gate": "passed",
-          "corroboration": {
-            "basis": [
-              "second_upstream_source"
-            ],
-            "corroborated": true,
-            "readme_checked": true
-          },
-          "dimensions": {
-            "core_use_case_coverage": 100.0,
-            "deployment_ownership": 91.7,
-            "ease_of_adoption": 91.4,
-            "economic_advantage": 60.0,
-            "feature_equivalence": 50.0,
-            "integrations_extensibility": null,
-            "migration_friction": 100.0,
-            "production_commercial_readiness": 75.0
-          },
-          "evidence_families": [
-            "cloud_option",
-            "demo",
-            "import",
-            "multi_user",
-            "self_host",
-            "support"
-          ],
-          "scoring_path": "single_project"
-        }
-      },
-      "github_url": "https://github.com/solidtime-io/solidtime",
-      "last_meaningful_activity_at": "2026-12-17T22:37:52Z",
-      "latest_release": {
-        "published_at": "2026-12-17T22:37:52Z",
-        "tag": "v0.25.0"
-      },
-      "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2027-01-01T03:43:19Z",
-      "maintenance_status": "active",
-      "name": "Solidtime",
-      "note": {
-        "gaps": [],
-        "origin": "derived",
-        "strengths": [
-          "core use-case coverage",
-          "migration path"
-        ],
-        "text": "Strongest on core use-case coverage and migration path."
-      },
-      "oss_id": "github.com/solidtime-io/solidtime",
-      "project_health": {
-        "band": "Exceptional",
-        "confidence": 96.6,
-        "score": 86.4,
-        "trajectory": "Rising"
-      },
-      "rank": 2,
-      "replacement_fit": {
-        "caps": [],
-        "confidence": 92.0,
-        "evaluated_at": "2026-11-29T00:26:36Z",
-        "score": 84.3,
-        "score_version": "1.4.0"
-      },
-      "repo_url": "https://github.com/solidtime-io/solidtime",
-      "self_hosting": {
-        "basis": "self-hosting documented in the project's README",
-        "self_hostable": true
-      },
-      "sources": [
-        "solvohq",
-        "opensaasdirectory",
-        "btwso"
-      ],
-      "stars": 9209
+      "stars": 5249
     },
     {
       "evidence": {
@@ -242,7 +243,7 @@
               "source_id": "solvohq"
             }
           ],
-          "validated_as_of": "2027-01-01T03:43:19Z"
+          "validated_as_of": "2027-01-02T01:56:04Z"
         },
         "replacement_fit": {
           "caps": [],
@@ -280,7 +281,7 @@
         "tag": "v26.1.3"
       },
       "licence_spdx": "GPL-3.0",
-      "live_checked_at": "2027-01-01T03:43:19Z",
+      "live_checked_at": "2027-01-02T01:56:04Z",
       "maintenance_status": "active",
       "name": "TimeTagger",
       "note": {
@@ -318,7 +319,7 @@
       "sources": [
         "solvohq"
       ],
-      "stars": 1822
+      "stars": 1823
     },
     {
       "evidence": {
@@ -332,7 +333,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2027-01-01T03:43:19Z"
+          "validated_as_of": "2027-01-02T01:56:04Z"
         },
         "replacement_fit": {
           "caps": [
@@ -378,7 +379,7 @@
         "tag": "v21.0.0"
       },
       "licence_spdx": "MIT",
-      "live_checked_at": "2027-01-01T03:43:19Z",
+      "live_checked_at": "2027-01-02T01:56:04Z",
       "maintenance_status": "active",
       "name": "Super Productivity",
       "note": {
@@ -419,7 +420,7 @@
       "sources": [
         "job_match"
       ],
-      "stars": 25081
+      "stars": 25111
     },
     {
       "evidence": {
@@ -433,7 +434,7 @@
               "source_id": "job_match"
             }
           ],
-          "validated_as_of": "2027-01-01T03:43:19Z"
+          "validated_as_of": "2027-01-02T01:56:04Z"
         },
         "replacement_fit": {
           "caps": [
@@ -479,7 +480,7 @@
         "tag": "v1.3.3"
       },
       "licence_spdx": "AGPL-3.0",
-      "live_checked_at": "2027-01-01T03:43:19Z",
+      "live_checked_at": "2027-01-02T01:56:04Z",
       "maintenance_status": "active",
       "name": "titra",
       "note": {

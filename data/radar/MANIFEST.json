@@ -1,18 +1,18 @@
 {
-  "as_of": "2027-01-01T03:43:19Z",
+  "as_of": "2027-01-02T01:56:04Z",
   "collection": {
-    "as_of": "2027-01-01T03:43:19Z",
+    "as_of": "2027-01-02T01:56:04Z",
     "resolve": {
-      "asked": 11,
+      "asked": 14,
       "deferred": 0,
       "pool_added": [
-        "github.com/davidbellamy/claude-sift-beacon-evidence",
-        "github.com/effessdev/readme-img-border",
-        "github.com/exoharness/firecracker-macos",
-        "github.com/kevinnbass/anthropic-political-money-and-network",
-        "github.com/sunmodza/picgrep"
+        "github.com/dimentary/dino-mp4",
+        "github.com/disposable-email-domains/disposable-email-domains",
+        "github.com/ianchitdas/cadence",
+        "github.com/roanbrand/espix",
+        "github.com/vnymay/manicule"
       ],
-      "resolved": 11,
+      "resolved": 14,
       "transient_failures": []
     },
     "sources": {
@@ -23,16 +23,16 @@
         "http_calls": 2,
         "items_read": 99,
         "listed": 99,
-        "mentions": 51,
+        "mentions": 58,
         "status": "ok"
       },
       "forem": {
         "errors": [],
         "gone": 0,
-        "http_calls": 41,
-        "items_read": 36,
-        "listed": 36,
-        "mentions": 24,
+        "http_calls": 39,
+        "items_read": 33,
+        "listed": 33,
+        "mentions": 23,
         "status": "ok"
       },
       "hn": {
@@ -40,8 +40,8 @@
         "gone": 0,
         "http_calls": 303,
         "items_read": 300,
-        "listed": 363,
-        "mentions": 21,
+        "listed": 354,
+        "mentions": 31,
         "status": "ok"
       },
       "instagram": {
@@ -68,9 +68,9 @@
       }
     },
     "stars": {
-      "asked": 38,
+      "asked": 1,
       "error": null,
-      "found": 38,
+      "found": 1,
       "http_calls": 1,
       "missing_before": 1,
       "not_found": 0,
@@ -79,46 +79,46 @@
   },
   "counts": {
     "candidates": 30,
-    "mentions_held": 528,
-    "mentions_in_window": 176,
+    "mentions_held": 538,
+    "mentions_in_window": 184,
     "mentions_in_window_by_source": {
-      "bluesky": 87,
-      "forem": 28,
+      "bluesky": 97,
+      "forem": 26,
       "hn": 61,
       "instagram": 0,
       "x": 0
     },
     "ranked": 50,
     "ranked_by_status": {
-      "candidate": 36,
+      "candidate": 32,
       "canonical": 0,
       "corpus": 0,
       "not_found": 0,
-      "unresolved": 14
+      "unresolved": 18
     },
-    "repositories_mentioned": 168,
-    "resolutions_held": 940,
+    "repositories_mentioned": 169,
+    "resolutions_held": 954,
     "stars": {
       "radar_only_without_stars": 1,
       "ranked_with_stars": 49,
       "ranked_without_stars": 1,
       "readings_held": 188
     },
-    "truncated": 118
+    "truncated": 119
   },
   "files": {
-    "candidates.jsonl": "6352adeb2bb549ed4aacde4cdfd3e53043e7ee08c8009f25e5f47b9ed49487ca",
-    "collection.json": "00a5af26882f7901a8fc07b607fb0fdd88acda795f8ccb16b33d24e9edd8f371",
-    "mentions.jsonl": "f46c4c18b2bee4f7e71caf9a667f47eb2eaa30e682da61124a8217da83e60f91",
-    "radar.jsonl": "ae7bdcdc8503a30c48e0e12a9571d0fba59f3bd38486f11979d00ae2fab33550",
-    "resolved.jsonl": "fd28e993fa0cb5cc68ef7014c8c1ea2307f97d8b710db2ffbeed94e8d8f3a1e9",
-    "stars.jsonl": "50fa0e9cf0fd649b3a81775010c681ab72d2930a73ad354cdc24a711c886e8bc"
+    "candidates.jsonl": "b904329046ee84aa9c0fad6f353c96b780bd0b3bb57222d6cb57f86965953493",
+    "collection.json": "61fa432b21711eae1cc34c4f05e08d98ca90af320b6ca25cf5001ab3e2984d6d",
+    "mentions.jsonl": "99bd57279124fd608f48935dcc74a27cd905f3b75fb7e6af411e4f25c1521da4",
+    "radar.jsonl": "f244e3ad24a1baca87080152860c42208ed458d8f4317124275521df8a3ef955",
+    "resolved.jsonl": "0949f8fa3958497d88f69e5856a029a49fa6f43c4343c6f0bb521213162dc0eb",
+    "stars.jsonl": "7fd21abd4cedcc2870bf509e18631c7d128cb2273fa3dc9e2b5634d74609bd5a"
   },
   "inputs": {
-    "data/canonical/oss_projects.jsonl": "271919c3e00874cb47c11aef3c799c243605d4fd437f7d9676b9cf724fcb04a5",
-    "data/dataset/oss_projects.jsonl": "408430f59ce492684dc9a918c8ec29a5d09a20b9cbca289b32e8857c38be8f2f",
-    "data/discovery/candidates.jsonl": "09a945311f3ce623d5235a19c13931fd0d5a3e0e4db8f1fd64d045eeee857960",
-    "data/live/snapshot.json": "a392c8609ed8d80833d4c8f19b0dce63a5b991adf3d8cf34c918633efe6537cc"
+    "data/canonical/oss_projects.jsonl": "06b9843a5bcc2d30375e4c0741f4d87ff78c6d0c2fe02fea9b7ff439a4d5d4a0",
+    "data/dataset/oss_projects.jsonl": "68e436db8b7fa1cc5d349864489ba19598fcb1f8fd42196caf907ba0e1bad7c7",
+    "data/discovery/candidates.jsonl": "42c45872c616d7c9ac69029f0fc67c2e45e3a3ab63df85a9965d6f8b96b66c33",
+    "data/live/snapshot.json": "2d5dc99e3120d73efd3b1253e6d82222b84f2f28c685b3fadcdef2d00b113346"
   },
   "methodology": {
     "doc": "docs/RADAR.md",
